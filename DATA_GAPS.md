@@ -5,4 +5,5 @@
 - Census town/ward join not yet tested (villages only so far). Kerala has many census towns, so only 65.5% of SHRUG shapes match a village row.
 - Caste: Bihar 2023 survey has state-level figures only so far; no seat-level counts known. Karnataka: no layer (the 2015 survey is superseded; leaked figures are not used).
 - SHRUG licence page to recheck. Licence for derived all-India data undecided.
-- Per-state C-01 and C-16 tables for the five states still to be added.
+- C-01 religion (state, district, sub-district) for the five states is in `data/census2011/`. C-16 mother-tongue sub-district and town tables are received and reconcile with the Census totals; the compact table is not built yet.
+- C-01 stops at sub-district: no village-level religion. Village polygons get their sub-district's rural mix (the Assam village-join method), with error ranges.
