@@ -1,91 +1,91 @@
-seat,name,max_abs_change_sc,max_abs_change_st
-1,Kalka,3.2,0.0
-2,Panchkula,0.7,0.0
-3,Naraingarh,3.4,0.0
-4,Ambala Cantt.,3.5,0.0
-5,Ambala City,7.5,0.0
-6,Mulana (SC),7.2,0.0
-7,Sadhaura (SC),6.3,0.0
-8,Jagadhri,5.5,0.0
-9,Yamunanagar,11.9,0.0
-10,Radaur,3.9,0.0
-11,Ladwa,3.0,0.0
-12,Shahbad (SC),1.7,0.0
-13,Thanesar,1.9,0.0
-14,Pehowa,1.1,0.0
-15,Guhla (SC),2.1,0.0
-16,Kalayat,1.1,0.0
-17,Kaithal,2.6,0.0
-18,Pundri,1.8,0.0
-19,Nilokheri(SC),1.8,0.0
-20,Indri,2.1,0.0
-21,Karnal,5.4,0.0
-22,Gharaunda,2.7,0.0
-23,Assandh,1.6,0.0
-24,Panipat Rural,4.6,0.0
-25,Panipat City,4.6,0.0
-26,Israna (SC),2.3,0.0
-27,Samalkha,1.1,0.0
-28,Ganaur,0.5,0.0
-29,Rai,2.0,0.0
-30,Kharkhauda (SC),3.7,0.0
-31,Sonipat,0.8,0.0
-32,Gohana,2.5,0.0
-33,Baroda,0.4,0.0
-34,Julana,1.3,0.0
-35,Safidon,0.9,0.0
-36,Jind,2.5,0.0
-37,Uchana Kalan,0.9,0.0
-38,Narwana (SC),2.1,0.0
-39,Tohana,2.9,0.0
-40,Fatehabad,1.2,0.0
-41,Ratia (SC),4.0,0.0
-42,Kalanwali (SC),4.3,0.0
-43,Dabwali,1.7,0.0
-44,Rania,1.3,0.0
-45,Sirsa,2.0,0.0
-46,Ellenabad,1.7,0.0
-47,Adampur,2.0,0.0
-48,Uklana (SC),1.3,0.0
-49,Narnaund,1.2,0.0
-50,Hansi,1.3,0.0
-51,Barwala,7.4,0.0
-52,Hisar,2.1,0.0
-53,Nalwa,2.2,0.0
-54,Loharu,1.0,0.0
-55,Badhra,1.0,0.0
-56,Dadri,0.1,0.0
-57,Bhiwani,1.2,0.0
-58,Tosham,3.4,0.0
-59,Bawani Khera (SC),1.7,0.0
-60,Meham,2.8,0.0
-61,Garhi Sampla-Kilo,0.5,0.0
-62,Rohtak,8.2,0.0
-63,Kalanaur (SC),5.4,0.0
-64,Bahadurgarh,2.4,0.0
-65,Badli,0.3,0.0
-66,Jhajjar (SC),0.8,0.0
-67,Beri,0.8,0.0
-68,Ateli,1.1,0.0
-69,Mahendragarh,0.2,0.0
-70,Narnaul,0.2,0.0
-71,Nangal Chaudhry,0.7,0.0
-72,Bawal (SC),0.9,0.0
-73,Kosli,0.8,0.0
-74,Rewari,1.0,0.0
-75,Pataudi (SC),2.3,0.0
-76,Badshahpur,1.5,0.0
-77,Gurgaon,0.5,0.0
-78,Sohna,2.6,0.0
-79,Nuh,2.7,0.0
-80,Ferozepur Jhirka,0.8,0.0
-81,Punahana,0.5,0.0
-82,Hathin,6.0,0.0
-83,Hodal (SC),3.4,0.0
-84,Palwal,1.0,0.0
-85,Prithla,4.5,0.0
-86,Faridabad NIT,0.8,0.0
-87,Badkhal,0.1,0.0
-88,Ballabhgarh,3.9,0.0
-89,Faridabad,13.4,0.0
-90,Tigaon,2.1,0.0
+seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change_hindu
+1,Kalka,4.7,0.3,3.2,2.1
+2,Panchkula,3.5,0.2,0.7,0.7
+3,Naraingarh,3.7,1.0,3.4,0.7
+4,Ambala Cantt.,1.6,0.1,3.5,0.7
+5,Ambala City,1.6,0.1,7.5,2.7
+6,Mulana (SC),1.8,1.5,7.2,1.5
+7,Sadhaura (SC),12.9,2.7,6.3,1.5
+8,Jagadhri,22.0,7.8,5.5,6.1
+9,Yamunanagar,6.6,9.2,11.9,6.7
+10,Radaur,7.3,0.8,3.9,0.4
+11,Ladwa,1.8,1.6,3.0,0.7
+12,Shahbad (SC),1.8,0.1,1.7,1.3
+13,Thanesar,1.6,0.1,1.9,0.6
+14,Pehowa,1.3,0.1,1.1,3.5
+15,Guhla (SC),0.8,0.0,2.1,3.3
+16,Kalayat,0.8,0.3,1.1,0.3
+17,Kaithal,0.8,0.0,2.6,3.1
+18,Pundri,0.8,0.2,1.8,1.6
+19,Nilokheri(SC),1.2,0.4,1.8,0.5
+20,Indri,2.7,0.8,2.1,0.9
+21,Karnal,1.4,0.5,5.4,0.1
+22,Gharaunda,4.3,1.3,2.7,0.2
+23,Assandh,1.2,0.5,1.6,1.2
+24,Panipat Rural,6.1,1.1,4.6,0.9
+25,Panipat City,7.4,3.3,4.6,4.0
+26,Israna (SC),3.4,2.1,2.3,3.1
+27,Samalkha,11.4,2.4,1.1,1.5
+28,Ganaur,5.1,1.9,0.5,2.0
+29,Rai,3.4,0.3,2.0,0.6
+30,Kharkhauda (SC),2.3,0.8,3.7,1.6
+31,Sonipat,3.7,0.1,0.8,0.8
+32,Gohana,2.6,1.0,2.5,1.6
+33,Baroda,1.6,0.4,0.4,1.0
+34,Julana,1.2,0.3,1.3,1.0
+35,Safidon,1.7,0.2,0.9,1.3
+36,Jind,1.6,0.0,2.5,0.6
+37,Uchana Kalan,1.9,0.1,0.9,0.6
+38,Narwana (SC),2.0,0.3,2.1,3.3
+39,Tohana,1.0,0.1,2.9,2.7
+40,Fatehabad,0.9,0.0,1.2,2.1
+41,Ratia (SC),0.8,0.1,4.0,6.0
+42,Kalanwali (SC),0.9,0.0,4.3,2.4
+43,Dabwali,0.6,0.0,1.7,1.6
+44,Rania,0.5,0.1,1.3,2.7
+45,Sirsa,0.9,0.0,2.0,3.1
+46,Ellenabad,0.7,0.0,1.7,0.8
+47,Adampur,1.1,0.0,2.0,0.8
+48,Uklana (SC),1.3,0.1,1.3,2.2
+49,Narnaund,1.5,0.1,1.2,0.3
+50,Hansi,1.2,0.1,1.3,0.2
+51,Barwala,1.2,0.1,7.4,0.3
+52,Hisar,0.9,0.1,2.1,0.0
+53,Nalwa,1.3,0.1,2.2,0.4
+54,Loharu,0.3,0.2,1.0,0.2
+55,Badhra,1.3,0.3,1.0,0.3
+56,Dadri,1.2,0.2,0.1,0.1
+57,Bhiwani,0.9,0.4,1.2,0.1
+58,Tosham,1.0,0.2,3.4,0.1
+59,Bawani Khera (SC),1.0,0.1,1.7,0.2
+60,Meham,0.5,0.2,2.8,0.9
+61,Garhi Sampla-Kilo,0.9,0.1,0.5,0.5
+62,Rohtak,0.9,0.1,8.2,0.9
+63,Kalanaur (SC),0.9,0.1,5.4,0.6
+64,Bahadurgarh,1.3,0.3,2.4,0.3
+65,Badli,0.5,0.2,0.3,0.2
+66,Jhajjar (SC),0.9,0.1,0.8,0.3
+67,Beri,0.8,0.2,0.8,0.5
+68,Ateli,0.6,0.0,1.1,0.0
+69,Mahendragarh,0.6,0.1,0.2,0.1
+70,Narnaul,0.6,0.0,0.2,0.3
+71,Nangal Chaudhry,0.7,0.0,0.7,0.2
+72,Bawal (SC),0.6,0.1,0.9,0.4
+73,Kosli,0.6,0.0,0.8,0.0
+74,Rewari,0.8,3.2,1.0,3.1
+75,Pataudi (SC),2.1,4.3,2.3,4.2
+76,Badshahpur,4.3,0.6,1.5,0.7
+77,Gurgaon,5.0,0.1,0.5,0.1
+78,Sohna,33.7,13.2,2.6,12.5
+79,Nuh,74.8,13.3,2.7,13.0
+80,Ferozepur Jhirka,84.6,2.5,0.8,2.5
+81,Punahana,85.7,6.6,0.5,6.6
+82,Hathin,49.0,18.2,6.0,18.1
+83,Hodal (SC),8.9,16.6,3.4,16.6
+84,Palwal,5.2,1.6,1.0,1.5
+85,Prithla,8.4,0.9,4.5,1.6
+86,Faridabad NIT,12.9,5.2,0.8,4.1
+87,Badkhal,7.3,0.4,0.1,0.4
+88,Ballabhgarh,7.5,9.0,3.9,7.8
+89,Faridabad,7.3,11.3,13.4,9.9
+90,Tigaon,10.9,1.8,2.1,1.5

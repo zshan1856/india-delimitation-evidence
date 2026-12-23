@@ -30,7 +30,9 @@ HAS_REL=bool(mix)
 def share(k):
     g=mix.get(k); 
     if not g: return None
-    t=sum(g); return [x/t for x in g]
+    t=sum(g)
+    if t<=0: return None   # a row with no people has no mix
+    return [x/t for x in g]
 vil={};twn={}
 with open(CD+'/pca_village.csv') as f:
     rd=csv.reader(f); next(rd)
@@ -42,7 +44,7 @@ with open(CD+'/pca_town.csv') as f:
         if r[0]==st and r[6]=='TOWN' and r[8]=='Urban': twn[(r[1],r[2],r[3])]=(int(r[10]),int(r[16]),int(r[19]))
 import gzip
 LG={}  # (level,district,area) -> {code:(name,total,rural,urban)}
-with gzip.open(RE+'/data/census2011/c16_mother_tongue_2011_wave1.csv.gz','rt') as f:
+with gzip.open(RE+'/data/census2011/c16_mother_tongue_2011.csv.gz','rt') as f:
     rd=csv.reader(f); next(rd)
     for r in rd:
         if r[1]!=st or r[5].endswith('000'): continue
@@ -85,7 +87,7 @@ with open(SH) as f:
         if k not in vil and k not in twn and (k[0],k[2]) in TDT:
             k=TDT[(k[0],k[2])]
             if ('urban',k) in seen: continue
-        if k in vil: pop,sc,stt=vil[k]; kind='rural'; sh=share((k[0],k[1],'Rural'))
+        if k in vil: pop,sc,stt=vil[k]; kind='rural'; sh=share((k[0],k[1],'Rural')) or share((k[0],'00000','Rural'))
         elif k in twn: pop,sc,stt=twn[k]; kind='urban'; sh=share((k[0],'00000','Urban'))
         else: continue
         seen.add((kind,k))

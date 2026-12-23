@@ -4,8 +4,8 @@ A strictly non-commercial, public-source citizens' tool that collects the eviden
 
 **Status: early. Setting up (M1). No state is released yet.** The Assam pilot lives in [assam-delimitation-evidence](https://github.com/zshan1856/assam-delimitation-evidence).
 
-## Wave 2 states (counts only)
-Uttar Pradesh (09), West Bengal (19), Tamil Nadu (33), Madhya Pradesh (23), Rajasthan (08), Odisha (21), Punjab (03), Chhattisgarh (22), Haryana (06), Delhi (07), Uttarakhand (05), Himachal Pradesh (02), Meghalaya (17), Tripura (16), Goa (30), Mizoram (15), Sikkim (11). Each has people, urban, SC and ST shares per seat (99.2 to 100% of the state's Census 2011 people placed). Religion and mother tongue are not included yet (they need the state C-01 and C-16 tables). Not yet in: Jammu and Kashmir, Jharkhand, Assam (own repo), Arunachal Pradesh, Manipur, Nagaland (their outlines are pre-2008 or unverified), Gujarat's 22 city seats, the union territories other than Delhi.
+## Wave 2 states
+Uttar Pradesh (09), West Bengal (19), Tamil Nadu (33), Madhya Pradesh (23), Rajasthan (08), Odisha (21), Punjab (03), Chhattisgarh (22), Haryana (06), Delhi (07), Uttarakhand (05), Himachal Pradesh (02), Meghalaya (17), Tripura (16), Goa (30), Mizoram (15), Sikkim (11). Each has people, urban, SC and ST shares per seat (99.2 to 100% of the state's Census 2011 people placed). Each also has religion and mother tongue (Census 2011 C-01 and C-16); state totals from the seats reproduce the Census within 0.2 points. Not yet in: Jammu and Kashmir, Jharkhand, Assam (own repo), Arunachal Pradesh, Manipur, Nagaland (their outlines are pre-2008 or unverified), Gujarat's 22 city seats, the union territories other than Delhi.
 
 ## Wave 1 states
 Bihar (10), Gujarat (24), Karnataka (29), Kerala (32), Maharashtra (27). Planned release order: Bihar, Kerala, Karnataka, then Maharashtra, then Gujarat. States are published as clearly labelled unreviewed drafts; outside review and corrections follow release.
