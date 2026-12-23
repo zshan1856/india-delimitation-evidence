@@ -1,41 +1,41 @@
 seat,units_listed_in_order
-1,Zawlnuam;W.Phaileng
-2,W.Phaileng;Reiek
-3,Mamit;Zawlnuam;Reiek;W.Phaileng
-4,North Thingdawl;Tlangnuam;Kawnpui
+1,Zawlnuam
+2,Reiek;West Phaileng
+3,Reiek;Zawlnuam
+4,Tlangnuam
 5,North Thingdawl;Kolasib
-6,North Thingdawl;Vairengte;Thingdawl
+6,Bilkhawthlir
 7,Darlawn
-8,Darlawn;Phullen;Thingsulthliah
-9,Thingsulthliah
-10,Aizawl;Tlangnuam
-11,Aizawl;Tlangnuam
-12,Aizawl;Tlangnuam
-13,Aizawl;Tlangnuam
-14,Aizawl;Tlangnuam
-15,Sairang;Aizawl;Tlangnuam
-16,Aizawl;Tlangnuam
-17,Aizawl;Tlangnuam
-18,Aizawl;Tlangnuam
-19,Aizawl;Tlangnuam
-20,Aibawk;Aizawl;Tlangnuam
-21,Ngopa;Khawzawl
-22,Khawzawl;E. Lungdar
-23,Champhai;Khawzawl;Ngopa
+8,Darlawn;Phullen;Thingsulthliah;Tlangnuam
+9,Thingsulthliah;Tlangnuam
+10,Tlangnuam
+11,Tlangnuam
+12,Tlangnuam
+13,Tlangnuam
+14,Tlangnuam
+15,Tlangnuam
+16,Tlangnuam
+17,Tlangnuam
+18,Tlangnuam
+19,Tlangnuam
+20,Aibawk;Champhai;Tlangnuam
+21,Khawzawl;Ngopa
+22,Khawzawl
+23,Champhai;Khawbung;Khawzawl;Ngopa
 24,Champhai;Khawzawl
-25,Khawbung
-26,Serchhip;Thenzawl
+25,Khawbung;Serchhip
+26,Serchhip
 27,Serchhip;Thingsulthliah
-28,E. Lungdar;Serchhip;Champhai
+28,Champhai;East Lungdar;Lunglei;Serchhip
 29,Hnahthial
-30,Lunglei;Hnahthial
-31,Lunglei;Hnahthial
-32,Lunglei;W.Bunghmun
+30,Hnahthial;Lunglei
+31,Hnahthial;Lunglei
+32,Lunglei
 33,Lunglei;Lungsen
-34,W.Bunghmun;Lunglei;Lungsen
-35,W.Bunghmun;Lungsen
+34,Lunglei;Lungsen
+35,Lawngtlai;Lungsen
 36,Chawngte
-37,Lawngtlai
-38,Sangau;Lawngtlai
-39,Tuipang
+37,Chawngte;Lawngtlai;S' Bungtlang
+38,Lawngtlai;Saiha;Sangau
+39,Saiha;Tuipang
 40,Tuipang

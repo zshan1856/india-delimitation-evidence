@@ -154,3 +154,40 @@ All unit lists in `states/*/order_extents_2008_*.csv` were read from the ECI con
 2. **Completeness check** (`core/check_order_lists_complete.py`, no outline needed): how much of each state's rural population sits in Census sub-districts that no seat's list names. Low (a few percent) for Bihar 3.8%, Gujarat 4.0%, Maharashtra 3.0%, Karnataka 1.7%, Kerala 1.3%, Tamil Nadu 3.6%, Rajasthan 3.5%, Uttar Pradesh 4.2%, West Bengal 4.7%. High for Odisha 36% (the order lists blocks and tahasils, Census has "Bhadrak Rural", "Dhenkanal Sadar" and similar), Chhattisgarh 22%, Madhya Pradesh 14% (tehsils created after the order, such as Deosar, Barwaha, Khalwa, Punasa), Himachal 16%, Mizoram 19% and the older-list states Jharkhand 29%, Arunachal 38%, Manipur 43%. High values are mostly naming and vintage differences between the 2008 order and the 2011 Census, but a missed line cannot be ruled out without the original text.
 
 What would settle it: the Gazette or the ECI PDF read as text by a program (pdftotext), not through a summary. The ECI PDF is about 1 MB; this workspace cannot reach eci.gov.in, so someone has to download it and add it to the repository's inputs. With the file, every list can be extracted exactly, and the 2008 order seat lists can be re-run in minutes.
+
+## Exact order text vs summary-based lists (24 Dec)
+
+The full 2008 order PDF (`data/order_2008/`) was read directly and the Census 2011
+sub-district names found in each seat's text were compared with the earlier lists
+(built from web summaries). Share of rural people sitting in a seat that the order lists them under:
+
+| State | earlier list | exact text | exact text + earlier list where none found |
+|---|---|---|---|
+| Madhya Pradesh | 93.7 | 94.3 | 94.1 |
+| Haryana | 95.0 | 95.2 | 95.2 |
+| Himachal Pradesh | 92.2 | 96.3 | 95.7 |
+| Goa | 93.4 | 98.2 | 98.2 |
+| Mizoram | 90.4 | 93.8 | 93.8 |
+| Bihar | 95.4 | 95.3 | 95.0 |
+| Gujarat | 97.2 | 97.2 | 95.3 |
+| Maharashtra | 97.5 | 97.4 | 97.2 |
+| Karnataka | 95.5 | 95.4 | 95.3 |
+| Kerala | 98.6 | 96.2 | 95.5 |
+| Tamil Nadu | 94.1 | 93.2 | 93.0 |
+| Odisha | 89.6 | 87.7 | 86.3 |
+| Rajasthan | 94.9 | 94.9 | 94.3 |
+| Uttar Pradesh | 93.1 | 92.3 | 92.3 |
+| Chhattisgarh | 95.3 | 93.8 | 93.8 |
+| Punjab | 95.8 | 95.5 | 94.8 |
+| Uttarakhand | 92.9 | 93.1 | 91.2 |
+| Meghalaya | 92.9 | 92.0 | 92.0 |
+| Jharkhand | 94.0 | 94.0 | 93.7 |
+| Arunachal Pradesh | 88.7 | 85.4 | 87.4 |
+| Manipur | 81.1 | 59.8 | 65.1 |
+
+Findings:
+- The earlier summary-based lists were already close to the order text (for Bihar only 1 of 622 listed names was absent from the text).
+- Scores barely move, because the limit is matching the order's village, circle and ward names to Census 2011 sub-districts, not the lists themselves. In Manipur, Orissa, West Bengal, Karnataka and Maharashtra many seats name only tehsil parts, circles or wards that Census 2011 does not carry as units.
+- The lists were replaced only where the exact text scored at least as well (Madhya Pradesh, Haryana, Himachal Pradesh, Goa, Mizoram; exact text with the earlier list as fallback). Other states keep their earlier lists.
+- West Bengal's merged run produced no score and is left unchanged.
+- Next: match village and ward names directly (as done for Nagaland and Delhi) for the seats with no Census-named unit.
