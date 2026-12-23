@@ -97,6 +97,18 @@ function draw(){
 function scaleStroke(){const svg=$('map'),k=D.viewBox[2]/(svg.clientWidth||600);svg.style.setProperty('--sw',(0.7*k).toFixed(5));svg.style.setProperty('--sws',(2*k).toFixed(5))}
 window.addEventListener('resize',()=>{if(D)scaleStroke()});
 function mark(){document.querySelectorAll('#map path').forEach(p=>p.classList.toggle('sel',+p.dataset.n===sel))}
+function pickW(n){
+  sel=null; mark(); $('seatpick').value='w'+n;
+  const s=D.wseats.find(x=>x.n===n);
+  let h='<h2>'+s.name+'<span class="chip">seat '+s.n+'</span>'+(s.res?'<span class="chip">reserved '+s.res+'</span>':'')+'<span class="chip">built from wards</span></h2>';
+  h+='<p class="note">This seat has no shape on the map. Its counts are the 2011 Census counts of '+s.city+' municipal wards '+s.wards.split(' ').join(', ')+', the wards the 2008 order lists for it (matched by ward number, not by boundary).</p>';
+  const avg=D.seats.reduce((a,x)=>a+x.people,0)/D.seats.length;
+  h+='<p class="note">2011 Census people in those wards: '+fmt(s.people)+' (state average per seat: '+fmt(Math.round(avg))+')</p>';
+  h+='<table><tr><th>Group</th><th class="num">This seat</th><th class="num">People</th></tr><tr><td>Scheduled Caste</td><td class="num">'+s.sc.toFixed(1)+'%</td><td class="num">'+fmt(s.scn)+'</td></tr><tr><td>Scheduled Tribe</td><td class="num">'+s.st.toFixed(1)+'%</td><td class="num">'+fmt(s.stn)+'</td></tr></table>';
+  if(s.note) h+='<p class="warn"><b>Limit:</b> '+s.note+'.</p>';
+  h+='<p class="note">Religion and mother tongue by ward are not published by the Census, so none is shown. These are counts, not estimates, but ward numbers were matched by number only. Details: docs/ORDER_CHECKS.md.</p>';
+  $('panel').innerHTML=h;
+}
 function pick(n){
   sel=n; mark(); $('seatpick').value=n;
   const s=D.seats.find(x=>x.n===n), rr=D.range_religion, rs=D.range_sc_st;
@@ -125,9 +137,9 @@ async function load(code){
   const relOpts=['muslim','hindu','christian'];
   [...$('ind').options].forEach(o=>{o.hidden=o.disabled=(!D.has_rel&&relOpts.includes(o.value))});
   if(!D.has_rel&&relOpts.includes($('ind').value))$('ind').value='sc';
-  $('panel').innerHTML='<p class="note">'+D.name+': '+D.seats.length+' of '+D.seats_expected+' seats shown.'+(D.note?' '+D.note:'')+' Click a seat on the map.</p>';
-  const sp=$('seatpick'); sp.innerHTML='<option value="">Choose a seat…</option>'+D.seats.map(s=>'<option value="'+s.n+'">'+s.n+' '+s.name+'</option>').join('');
-  sp.onchange=()=>{if(sp.value)pick(+sp.value)};
+  $('panel').innerHTML='<p class="note">'+D.name+': '+D.seats.length+' of '+D.seats_expected+' seats shown.'+(D.note?' '+D.note:'')+' Click a seat on the map.'+((D.wseats&&D.wseats.length)?' '+D.wseats.length+' more city seats are built from ward tables: choose them in the list.':'')+'</p>';
+  const sp=$('seatpick'); sp.innerHTML='<option value="">Choose a seat…</option>'+D.seats.map(s=>'<option value="'+s.n+'">'+s.n+' '+s.name+'</option>').join('')+((D.wseats&&D.wseats.length)?'<optgroup label="City seats built from Census wards (no map shape)">'+D.wseats.map(s=>'<option value="w'+s.n+'">'+s.n+' '+s.name+'</option>').join('')+'</optgroup>':'');
+  sp.onchange=()=>{if(!sp.value)return; if(sp.value[0]==='w')pickW(+sp.value.slice(1)); else pick(+sp.value)};
   draw();
 }
 (async()=>{

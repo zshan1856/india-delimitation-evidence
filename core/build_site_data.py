@@ -65,10 +65,16 @@ for code,nm in sorted(NAMES.items(),key=lambda x:json.load(open(f'{RE}/states/{x
           people=int(float(e['people_est'])),urban=float(e['urban_pct']),sc=float(e['sc_pct']),st=float(e['st_pct']),
           hindu=float(e['hindu_pct']) if has_rel else None,muslim=float(e['muslim_pct']) if has_rel else None,christian=float(e['christian_pct']) if has_rel else None,other=float(e['other_pct']) if has_rel else None,
           covers=e.get('covers_seats',''),langs=langs,ext=(round(ext[no][0],1) if no in ext else None),extp=(ext[no][1] if no in ext else None)))
+    wseats=[]   # seats built from Census ward tables, no map shape (states/<code>/city_seats_from_wards_2011.csv)
+    _wf=f'{RE}/states/{code}/city_seats_from_wards_2011.csv'
+    if os.path.exists(_wf):
+        for r in csv.DictReader(open(_wf)):
+            od=order.get(int(r['seat'])); pp=int(r['people_2011'])
+            wseats.append(dict(n=int(r['seat']),name=r['name'].replace(' (SC)','').replace(' (ST)',''),res=(od['reserved'] if od and od['reserved']!='GEN' else ''),city=r['city'],wards=r['wards_in_order'],people=pp,sc=round(100*int(r['sc_2011'])/pp,1),st=round(100*int(r['st_2011'])/pp,1),scn=int(r['sc_2011']),stn=int(r['st_2011']),note=r['note']))
     vb=[round(minx*k[0],3),round(-maxy,3),round((maxx-minx)*k[0],3),round(maxy-miny,3)]
     tot=sum(s['people'] for s in seats)
     ref={g:round(sum(s['people']*s[g] for s in seats)/tot,1) for g in(('urban','sc','st','hindu','muslim','christian','other') if has_rel else ('urban','sc','st'))}
-    json.dump(dict(code=code,name=cfg['name'],seats_expected=cfg['assembly_seats'],range_religion=cfg['range_religion'],has_rel=has_rel,range_sc_st=cfg['range_sc_st'],viewBox=vb,ref=ref,has_ext=bool(ext),seats=seats,note=cfg.get('notes','')),open(f'{RE}/site/data/{code}.json','w'),separators=(',',':'))
+    json.dump(dict(code=code,name=cfg['name'],seats_expected=cfg['assembly_seats'],range_religion=cfg['range_religion'],has_rel=has_rel,range_sc_st=cfg['range_sc_st'],viewBox=vb,ref=ref,has_ext=bool(ext),wseats=wseats,seats=seats,note=cfg.get('notes','')),open(f'{RE}/site/data/{code}.json','w'),separators=(',',':'))
     index.append(dict(code=code,name=cfg['name'],seats=len(seats),has_rel=has_rel))
     print(code,cfg['name'],len(seats),'seats',os.path.getsize(f'{RE}/site/data/{code}.json')//1024,'KB')
 json.dump(index,open(f'{RE}/site/data/index.json','w'))
