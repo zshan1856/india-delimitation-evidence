@@ -6,8 +6,11 @@ Method: SHRUG village polygons carry Census village counts (population, SC, ST) 
 Checks passed: 104,070,043 of 104,099,452 people placed (99.97%); state-weighted shares reproduce Census (Muslim 16.9, Hindu 82.7, SC 15.9, ST 1.3).
 
 Known limits (do not publish numbers without these):
-- No error range has been measured for Bihar. The Assam village-join test gave about ±9 points; treat that as a placeholder until a Bihar test is run.
+- Error tests for Bihar (see `core/test_district_fallback.py`, `TEST_outline_shift_5km.csv`):
+  - Giving a sub-district the mix of the rest of its district misses by a population-weighted median of 4.1 points (Muslim) and 4.0 (Hindu), 90th percentile 12.4 and 12.6. This is an upper bound on the within-sub-district error, since the real mix inside a sub-district is probably less uneven than between sub-districts.
+  - Moving the outlines 5 km in four directions changes a seat's shares by a median 2.2 points (Muslim), 1.5 (SC), 90th percentile 6.4 and 4.1. The largest changes (up to about 18) are mostly seats near the state edge, where shifted outlines lose villages; read those with care.
+  - Working range for Bihar until a seat-level test exists: about ±10 points on religion shares (about ±5 on SC and ST, whose counts are exact at village level). Placeholder, not a confidence interval.
 - Towns use the district urban mix (town-level religion not in the downloaded files).
 - The outline file is DataMeet's scrape of the ECI site; the 2008 order has not yet been checked against it for Bihar.
 - 2011 people on the current map. Seat population differences here reflect 2011 counts, not the 2001 counts the 2008 order used.
-- Mother tongue (C-16) not yet included.
+- Mother tongue: table is in `data/census2011/c16_mother_tongue_2011_wave1.csv.gz` but not yet applied to seats. In Bihar, Maithili, Bhojpuri and Magahi sit inside the Hindi group, so the layer must use the mother-tongue rows.

@@ -7,6 +7,7 @@ import sys,os,csv,json,collections
 import shapefile
 from shapely.geometry import shape
 from shapely.strtree import STRtree
+from shapely.affinity import translate
 from shapely import make_valid
 import warnings; warnings.filterwarnings('ignore')
 from shapely.ops import transform,unary_union
@@ -44,7 +45,8 @@ by=collections.defaultdict(list); nm={}
 for sr in rd.iterShapeRecords():
     a=dict(zip(F,sr.record))
     if a['ST_NAME']==dm and a['AC_NO']>0: by[a['AC_NO']].append(make_valid(shape(sr.shape.__geo_interface__))); nm[a['AC_NO']]=a['AC_NAME']
-keys=sorted(by); seats=[transform(T,unary_union(by[k])) for k in keys]; tree=STRtree(seats)
+DX,DY=[float(x) for x in os.environ.get('SHIFT_M','0,0').split(',')]  # test only: move outlines
+keys=sorted(by); seats=[translate(transform(T,unary_union(by[k])),DX,DY) for k in keys]; tree=STRtree(seats)
 acc={k:dict(pop=0.0,sc=0.0,st=0.0,rel=[0.0]*4,rural=0.0,urban=0.0,fallback=0.0) for k in keys}
 used=collections.Counter(); lost=collections.Counter(); nomix=collections.Counter(); seen=set()
 with open(SH) as f:
