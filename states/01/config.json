@@ -1,0 +1,12 @@
+{
+ "state_code": "01",
+ "name": "Jammu and Kashmir",
+ "assembly_seats": 90,
+ "datameet_name": "JAMMU & KASHMIR (2022)",
+ "outline_file": "data/outlines/jk_assembly_2022.geojson",
+ "status": "draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
+ "range_religion": 20,
+ "range_sc_st": 30,
+ "notes": "2022 Delimitation Order maps (90 seats). Census 2011 counts the old state including Ladakh, so the Leh and Kargil people are not in any seat. Hazratbal (about 611,000) and Ganderbal (+43% against its district total) show the one-polygon town spread: Srinagar city is spread evenly by area over the seats it overlaps.",
+ "seats_in_outline_file": 90
+}

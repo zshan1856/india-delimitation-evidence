@@ -1,0 +1,9 @@
+# Jammu and Kashmir (01) – seat estimates (DRAFT, not released)
+People, urban share, SC, ST, religion and mother tongue for each of the 90 assembly seats of the 2022 order, from Census 2011. Method as Bihar (`states/10/README.md`): `core/estimate_seats.py`, SHRUG 2011 village polygons joined to Census village and town counts, split across seats by area overlap; each village takes its sub-district's rural religion mix (C-01) and mother tongue (C-16), towns take their own mother-tongue table and the district urban religion mix.
+Files: `seat_estimates_census2011_on_datameet_map.csv`, `seat_languages_census2011_on_datameet_map.csv`, `TEST_outline_shift_5km.csv`.
+- **Outlines are not from DataMeet.** DataMeet's file still has the old 87-seat map. These are the 2022 outlines made by @shijithpk from the J&K election office's map PDF (Unlicense); credit and caveats in `data/outlines/SOURCE.md`.
+- Census 2011 is older than the 2019 split: Leh and Kargil (274,289 people) are now the UT of Ladakh and sit in no seat. Seats: 90 of 90. People placed: 12.08 million of 12.27 million in the 20 districts that remain (98.4%). State shares from the seats: SC 7.5%, ST 10.5%, Hindu 28.3%, Muslim 69.3%, Christian 0.3%.
+- District totals from the seats are within 10% of the Census for 19 of 20 districts; Ganderbal is +43% because Srinagar city is one polygon spread by area (Hazratbal comes out at about 611,000, Habbakadal 5,800). Seats in and next to Srinagar should be read with the Caution note.
+- Outline-shift test (5 km): Muslim median 1.6, p90 5.6, max 17.4; Hindu median 1.4, p90 5.1; SC median 0.2, p90 6.1, max 29.0; ST median 3.2, p90 8.5, max 24.5 points.
+- Working ranges, placeholders not confidence intervals: about ±20 on religion shares, about ±30 on SC and ST shares (the largest change in the shift test, rounded up to 5).
+- Not yet checked: seat-by-seat match with the order text; the district-mix fallback test.

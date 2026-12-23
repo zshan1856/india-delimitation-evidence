@@ -1,0 +1,91 @@
+seat,name,district,reserved
+1,Karnah,Kupwara,GEN
+2,Trehgam,Kupwara,GEN
+3,Kupwara,Kupwara,GEN
+4,Lolab,Kupwara,GEN
+5,Handwara,Kupwara,GEN
+6,Langate,Kupwara,GEN
+7,Sopore,Baramulla,GEN
+8,Rohama,Baramulla,GEN
+9,Uri,Baramulla,GEN
+10,Baramulla,Baramulla,GEN
+11,Tangmarg,Baramulla,GEN
+12,Kunzer,Baramulla,GEN
+13,Pattan,Baramulla,GEN
+14,Sonawari,Bandipora,GEN
+15,Bandipora,Bandipora,GEN
+16,Gurez,Bandipora,ST
+17,Kangan,Ganderbal,ST
+18,Ganderbal,Ganderbal,GEN
+19,Hazratbal,Srinagar,GEN
+20,Khanyar,Srinagar,GEN
+21,Habbakadal,Srinagar,GEN
+22,Sonwar,Srinagar,GEN
+23,Channapora,Srinagar,GEN
+24,Zoonimar,Srinagar,GEN
+25,Eidgah,Srinagar,GEN
+26,Central Shalteng,Srinagar,GEN
+27,Budgam,Budgam,GEN
+28,Beerwah,Budgam,GEN
+29,Khansahib,Budgam,GEN
+30,Chrar-i-Sharief,Budgam,GEN
+31,Chadoora,Budgam,GEN
+32,Pampore,Pulwama,GEN
+33,Tral,Pulwama,GEN
+34,Pulwama,Pulwama,GEN
+35,Rajpora,Pulwama,GEN
+36,Zainapora,Shopian,GEN
+37,Shopian,Shopian,GEN
+38,D.H. Pora,Kulgam,GEN
+39,Kulgam,Kulgam,GEN
+40,Devsar,Kulgam,GEN
+41,Dooru,Anantnag,GEN
+42,Kokernag,Anantnag,ST
+43,Anantnag West,Anantnag,GEN
+44,Anantnag,Anantnag,GEN
+45,Bijbehra,Anantnag,GEN
+46,Shangus-Anantnag East,Anantnag,GEN
+47,Pahalgam,Anantnag,GEN
+48,Inderwal,Kishtwar,GEN
+49,Kishtwar,Kishtwar,GEN
+50,Padder,Kishtwar,GEN
+51,Bhaderwah,Doda,GEN
+52,Doda,Doda,GEN
+53,Doda West,Doda,GEN
+54,Ramban,Ramban,GEN
+55,Banihal,Ramban,GEN
+56,Mahore,Reasi,ST
+57,Reasi,Reasi,GEN
+58,Shri Mata Vaishno Devi,Reasi,GEN
+59,Udhampur West,Udhampur,GEN
+60,Udhampur East,Udhampur,GEN
+61,Chenani,Udhampur,GEN
+62,Ramnagar,Udhampur,SC
+63,Bani,Kathua,GEN
+64,Billawar,Kathua,GEN
+65,Basohli,Kathua,GEN
+66,Kathua North,Kathua,GEN
+67,Kathua South,Kathua,SC
+68,Hiranagar,Kathua,GEN
+69,Ramgarh,Samba,SC
+70,Samba,Samba,GEN
+71,Vijaypur,Samba,GEN
+72,Bishnah,Jammu,SC
+73,Suchetgarh,Jammu,SC
+74,R.S. Pura-Jammu South,Jammu,GEN
+75,Bahu,Jammu,GEN
+76,Jammu East,Jammu,GEN
+77,Bhalwal-Nagrota,Jammu,GEN
+78,Jammu West,Jammu,GEN
+79,Jammu North,Jammu,GEN
+80,Marh,Jammu,SC
+81,Akhnoor,Jammu,SC
+82,Khour,Jammu,GEN
+83,Kalakote/Sunderbani,Rajouri,GEN
+84,Nowshera,Rajouri,GEN
+85,Rajouri,Rajouri,ST
+86,Darhal,Rajouri,ST
+87,Thana Mandi,Rajouri,ST
+88,Suran Kote,Poonch,ST
+89,Poonch Haveli,Poonch,GEN
+90,Mendhar,Poonch,ST

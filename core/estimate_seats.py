@@ -65,11 +65,17 @@ def lshare(key,col):
     tot=sum(x[col] for x in m.values())
     return [x/tot for x in v] if tot>0 else None
 T=Transformer.from_crs(4326,'+proj=aea +lat_1=12 +lat_2=28 +lat_0=20 +lon_0=78 +datum=WGS84 +units=m',always_xy=True).transform
-rd=shapefile.Reader(AC); F=[f[0] for f in rd.fields[1:]]
+def outlines():
+    # DataMeet shapefile, or a GeoJSON with AC_NO and AC_NAME for one state (set DM_AC to its path), e.g. data/outlines/jk_assembly_2022.geojson
+    if AC.endswith('.geojson'):
+        for f in json.load(open(AC))['features']:
+            p=f['properties']; yield dict(ST_NAME=dm,AC_NO=p['AC_NO'],AC_NAME=p['AC_NAME']),f['geometry']
+    else:
+        rd=shapefile.Reader(AC); F=[f[0] for f in rd.fields[1:]]
+        for sr in rd.iterShapeRecords(): yield dict(zip(F,sr.record)),sr.shape.__geo_interface__
 by=collections.defaultdict(list); nm={}
-for sr in rd.iterShapeRecords():
-    a=dict(zip(F,sr.record))
-    if a['ST_NAME']==dm and a['AC_NO']>0: by[a['AC_NO']].append(make_valid(shape(sr.shape.__geo_interface__))); nm[a['AC_NO']]=a['AC_NAME']
+for a,gj in outlines():
+    if a['ST_NAME']==dm and a['AC_NO']>0: by[a['AC_NO']].append(make_valid(shape(gj))); nm[a['AC_NO']]=a['AC_NAME']
 DX,DY=[float(x) for x in os.environ.get('SHIFT_M','0,0').split(',')]  # test only: move outlines
 keys=sorted(by); seats=[translate(transform(T,unary_union(by[k])),DX,DY) for k in keys]; tree=STRtree(seats)
 LA={k:[0.0]*len(LANGS) for k in sorted(by)}

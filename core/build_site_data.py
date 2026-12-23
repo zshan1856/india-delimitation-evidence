@@ -19,6 +19,12 @@ for sr in rd.iterShapeRecords():
     for code,nm in NAMES.items():
         if a['ST_NAME']==nm and a['AC_NO']>0:
             geo[code][a['AC_NO']].append(make_valid(shape(sr.shape.__geo_interface__))); meta[(code,a['AC_NO'])]=a
+for _f in sorted(glob.glob(RE+'/states/*/config.json')):   # states whose outlines come from their own GeoJSON (Jammu and Kashmir 2022)
+    _c=json.load(open(_f))
+    if _c.get('outline_file'):
+        for ft in json.load(open(RE+'/'+_c['outline_file']))['features']:
+            pr=ft['properties']; geo[_c['state_code']][pr['AC_NO']].append(make_valid(shape(ft['geometry'])))
+            meta[(_c['state_code'],pr['AC_NO'])]=dict(AC_NAME=pr['AC_NAME']+(' ('+pr['RESERVED']+')' if pr.get('RESERVED') in('SC','ST') else ''))
 def paths(g,k,tol):
     g=g.simplify(tol,preserve_topology=True); out=[]
     polys=[g] if g.geom_type=='Polygon' else [p for p in getattr(g,'geoms',[]) if p.geom_type=='Polygon']
