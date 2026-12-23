@@ -120,3 +120,8 @@ We looked at DataMeet's municipal ward files (github.com/datameet/Municipal_Spat
 - Delhi: the file has 290 features (the 272 MCD wards of the 2007 delimitation plus cantonment charges). The 2008 order defines Delhi's seats by 2001 Census wards and enumeration blocks, not MCD wards, so the two cannot be matched without a crosswalk we do not have. Not used.
 - Ahmedabad: the file has 48 wards with a different numbering from the 43 AMC wards the order uses for seats 44-56 (`states/24/order_city_seats_wards_2008.csv`), so seats cannot be built from it. Not used. Surat is not in the repository.
 - Still open: Delhi, Puducherry, Jharkhand, Arunachal Pradesh, Manipur, Nagaland, and the Gujarat city seats. Each needs a ward or census-ward crosswalk, or the older 1976 unit lists, which we do not have.
+
+## Update, 24 Dec 2026: flagged mismatches followed up
+- Bihar seats 199 to 202: re-read Table A (windows 100,000 to 200,000 of the ECI PDF); our unit lists were right, and Wikipedia's pages for Brahampur, Buxar and Rajpur quote the same blocks. So this is an outline error, not a misreading. In the DataMeet outline, Simri sits 98% in seat 200, Chausa 98% in 202, Itarhi 96% in 201, and Chaugain, Kesath and Chakki 97 to 100% in 199.
+- Madhya Pradesh seats 91 to 102: re-read (window 300,000 to 400,000); lists correct. The outline's seat 94 contains the Bahoriband, Rithi, Majholi and Sihora blocks (626,459 rural people). The order puts Majholi in seat 95 and Sihora in seat 102. Outline error.
+- Both are recorded in `DATA_GAPS.md`. The Tamil Nadu "Tirupathur" mismatch is partly a name clash (Vellore seat 50 vs Sivaganga seat 185); the rest of the list was not re-read and stays open.
