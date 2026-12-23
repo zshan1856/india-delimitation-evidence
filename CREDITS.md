@@ -1,5 +1,5 @@
 # Credits
-Written by @zshan1856.
+Written by @zshan1856 (https://github.com/zshan1856).
 
 Built on the work of:
 - **Census of India 2011** (Office of the Registrar General and Census Commissioner, India): Primary Census Abstract, C-01 religion, C-16 mother tongue, Location Code Directory.
