@@ -114,3 +114,9 @@ Unit lists read from Table A of the 2008 order and saved as `order_extents_2008_
 - Mizoram (blocks): 22 of 29 matched; 90.4%; only 8 seats have enough matched people to score, so this is a thin check. North Thingdawl block splits between seats 4 and 6 in the order, but the outline puts 85% in seat 4.
 - Sikkim: the order lists sub-divisions and towns, so only 9 units and 3 scored seats; 84.7%. Ravong splits 43% seat 9, 35% seat 15 on our outlines. Not a meaningful check.
 - Tripura: the order lists gram panchayats and village committees inside sub-divisions, not Census blocks. We reduced each seat to its sub-division, so only 4 of 40 Census units matched and the 98.7% figure covers 7 seats; treat it as no check. A real check needs the village-level lists matched to Census village codes.
+
+## Update, 24 Dec 2026: Delhi and Ahmedabad ward files tried, no check possible
+We looked at DataMeet's municipal ward files (github.com/datameet/Municipal_Spatial_Data, CC BY-SA 2.5 India for Delhi, CC BY 4.0 for the rest) as a way to check the ward-based city seats.
+- Delhi: the file has 290 features (the 272 MCD wards of the 2007 delimitation plus cantonment charges). The 2008 order defines Delhi's seats by 2001 Census wards and enumeration blocks, not MCD wards, so the two cannot be matched without a crosswalk we do not have. Not used.
+- Ahmedabad: the file has 48 wards with a different numbering from the 43 AMC wards the order uses for seats 44-56 (`states/24/order_city_seats_wards_2008.csv`), so seats cannot be built from it. Not used. Surat is not in the repository.
+- Still open: Delhi, Puducherry, Jharkhand, Arunachal Pradesh, Manipur, Nagaland, and the Gujarat city seats. Each needs a ward or census-ward crosswalk, or the older 1976 unit lists, which we do not have.
