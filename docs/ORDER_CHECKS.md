@@ -7,6 +7,15 @@ Assembly seats: Gujarat official 182 = 142 general + 13 SC + 27 ST (Ahmedabad di
 
 Not yet done: the assembly-level reserved counts for the other four states, and the seat-by-seat definitions in the orders.
 
+## Update, 23 Dec 2026 (afternoon): all 22 states
+Official Lok Sabha seats / SC / ST (same MEA table, 2008 columns): UP 80/17/0; West Bengal 42/10/2; Tamil Nadu 39/7/0; Madhya Pradesh 29/4/6; Rajasthan 25/4/3; Orissa 21/3/5; Punjab 13/4/0; Chhattisgarh 11/1/4; Haryana 10/2/0; Delhi 7/1/0; Uttarakhand 5/1/0; Himachal 4/1/0; Meghalaya 2/0/2; Tripura 2/0/1; Goa 2/0/0; Mizoram 1/0/1; Sikkim 1/0/0.
+
+Result of `core/check_reserved_seats.py`: parliamentary seat count, SC count and ST count match in all 22 states once two file quirks are allowed for: names cut off before the closing bracket (Punjab "FATEHGARH SAHIB (SC", Chhattisgarh "JANJGIR-CHAMPA (SC": the script now counts "(SC" and "(ST") and Maharashtra's Gadchiroli-Chimur, which has no tag at all and is counted by hand as ST. What this shows: the file's parliamentary groupings and reserved seats follow the 2008 order. What it does not show: that each assembly outline is in the right place.
+
+Second check, `core/check_pc_population.py` (output `data/audit/pc_population_spread_2011_on_2008_outlines.csv`): Lok Sabha seats drawn in 2008 should hold roughly equal people (on 2001 counts, so 2011 drift is expected). Grouping our estimates by parliamentary seat: Bihar, Odisha, Madhya Pradesh, Chhattisgarh, Kerala and Himachal all sit within about ±20% of their state average; Uttar Pradesh 75 of 80, West Bengal 41 of 42, Maharashtra 42 of 48, Tamil Nadu 36 of 39. Large gaps are mostly big cities that grew fast between 2001 and 2011 (Bangalore North +72, Bangalore South -76, Mumbai North +48, Surat -56 because Surat city seats are missing, Kolkata Uttar -52). A pre-2008 map would not look like this. Still to look at: Kanpur (-54), Alwar (-52) and Bharatpur (+56) in Rajasthan, and Delhi, where two different seats carry the label "SOUTH DELHI" in the file, so Delhi's parliamentary labels cannot be trusted.
+
+Not done: seat-by-seat definitions of the orders for the 17 wave 2 states, and the assembly-level reserved counts.
+
 ## Where the orders are
 - Gujarat final order, reproduced as text with ward lists for the Ahmedabad and Surat city seats: https://deshgujarat.com/2012/08/11/sharing-the-final-delimitation-order-of-gujarat-and-its-background/ (a news site copy; get the Gazette original before relying on it).
 - Bihar: the Chief Electoral Officer, Bihar, publishes an AC-wise comparison of pre- and post-2008 constituencies (PDF under ceoelection.bihar.gov.in, "Special Intensive Revision 2025").
