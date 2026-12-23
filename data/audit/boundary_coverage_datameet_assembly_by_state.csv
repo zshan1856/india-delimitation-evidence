@@ -1,0 +1,31 @@
+state_in_file,shapes,distinct_seat_numbers,highest_seat_number,missing_numbers_count,missing_numbers,shapes_with_number_0,extra_shapes_for_numbered_seats,file_note,pct_sampled_villages_90pct_in_one_seat,pct_at_99pct
+ANDHRA PRADESH,296,294,294,0,,2,0,Telangana seats still under Andhra Pradesh (README),,
+ARUNACHAL PRADESH,61,60,60,0,,0,1,README: pre-delimitation boundaries,,
+ASSAM,133,126,126,0,,0,7,file is the pre-2023 map; 2023 order not in this file,,
+BIHAR,243,243,243,0,,0,0,,87.4,77.6
+CHHATTISGARH,90,90,90,0,,0,0,,,
+DELHI,70,70,70,0,,0,0,,,
+GOA,41,40,40,0,,1,0,,,
+GUJARAT,172,162,182,20,45;46;47;48;49;50;51;52;53;54;55;56;160;161;162;163;164;165;166;167,10,0,,87.1,72.4
+HARYANA,90,90,90,0,,0,0,,,
+HIMACHAL PRADESH,68,68,68,0,,0,0,,,
+JAMMU & KASHMIR,107,87,87,0,,2,18,pre-2022 map (README),,
+JHARKHAND,95,81,81,0,,0,14,README: pre-delimitation boundaries,,
+KARNATAKA,225,224,224,0,,1,0,,91.6,77.4
+KERALA,141,140,140,0,,0,1,,92.6,39.3
+MADHYA PRADESH,226,226,230,4,205;206;207;208,0,0,,,
+MAHARASHTRA,302,288,288,0,,14,0,,91.8,79.2
+MANIPUR,68,60,60,0,,0,8,README: pre-delimitation boundaries,,
+MEGHALAYA,60,60,60,0,,0,0,,,
+MIZORAM,40,40,40,0,,0,0,,,
+NAGALAND,60,60,60,0,,0,0,README: pre-delimitation boundaries,,
+ORISSA,147,147,147,0,,0,0,,,
+PUDUCHERRY,30,30,30,0,,0,0,,,
+PUNJAB,117,117,117,0,,0,0,,,
+RAJASTHAN,201,200,200,0,,0,1,,,
+SIKKIM,38,31,31,0,,4,3,,,
+TAMIL NADU,234,234,234,0,,0,0,,,
+TRIPURA,60,60,60,0,,0,0,,,
+UTTAR PRADESH,403,403,403,0,,0,0,,,
+UTTARKHAND,70,70,70,0,,0,0,,,
+WEST BENGAL,294,294,294,0,,0,0,,,

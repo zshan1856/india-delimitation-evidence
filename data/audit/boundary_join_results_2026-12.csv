@@ -1,0 +1,6 @@
+state,state_id,villages_in_file,villages_tested,seats_in_datameet,pct_villages_in_one_seat_90,pct_villages_in_one_seat_99,pct_village_area_in_one_seat_90,pct_village_area_outside_any_seat,village_area_km2,seat_area_km2
+KERALA,32,1555,1555,140,92.6,39.3,90.5,0.4,38529,38833
+BIHAR,10,45107,15035,243,87.4,77.6,84.2,0.4,30949,94190
+GUJARAT,24,18702,6234,162,87.0,72.3,85.2,1.5,54174,161681
+MAHARASHTRA,27,44200,11050,288,91.8,79.1,90.3,0.4,75807,306902
+KARNATAKA,29,29740,9913,224,91.6,77.4,91.1,0.4,63634,191790

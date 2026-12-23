@@ -1,0 +1,6 @@
+state_code,state,census_villages,shrug_shapes,shapes_matched,pct_shapes_matched,pct_rural_people_covered
+10,Bihar,44874,45107,44870,99.5,100.0
+24,Gujarat,18225,18702,18222,97.4,100.0
+27,Maharashtra,43665,44200,43662,98.8,100.0
+29,Karnataka,29340,29740,29340,98.7,100.0
+32,Kerala,1018,1555,1018,65.5,100.0

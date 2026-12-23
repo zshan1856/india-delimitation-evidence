@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it, and cite the sources it builds on (see CREDITS.md)."
+title: "India delimitation evidence"
+type: software
+authors:
+  - name: "zshan1856"
+    alias: "zshan1856"
+repository-code: "https://github.com/zshan1856/india-delimitation-evidence"
+license: MIT
+version: 0.0.1
