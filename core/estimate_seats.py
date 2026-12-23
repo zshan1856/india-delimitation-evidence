@@ -10,6 +10,8 @@ from shapely.strtree import STRtree
 from shapely.affinity import translate
 from shapely import make_valid
 import warnings; warnings.filterwarnings('ignore')
+import numpy as np, shapely
+TOWN_K=float(os.environ.get('TOWN_SPREAD','0') or 0)   # 0 = even spread (default, the published method)
 from shapely.ops import transform,unary_union
 from pyproj import Transformer
 st,dm,out=sys.argv[1:4]
@@ -110,6 +112,22 @@ with open(SH) as f:
         for j in tree.query(g,predicate='intersects'):
             x=g.intersection(seats[j]).area
             if x>0: parts.append((keys[j],x)); tot+=x
+        if kind=='urban' and TOWN_K and len(parts)>1:
+            # optional test: people thin out from the town's centre (Gaussian, scale TOWN_K x the town's equal-area radius)
+            # instead of being spread evenly over its polygon. Falls back to the even split if the grid misses a seat.
+            x0,y0,x1,y1=g.bounds; N=40
+            gx,gy=np.meshgrid(x0+(np.arange(N)+.5)*(x1-x0)/N,y0+(np.arange(N)+.5)*(y1-y0)/N); gx=gx.ravel(); gy=gy.ravel()
+            ins=shapely.contains_xy(g,gx,gy)
+            if ins.sum()>=20:
+                gx=gx[ins]; gy=gy[ins]; c=g.centroid; R=(ar/np.pi)**.5*TOWN_K
+                wt=np.exp(-((gx-c.x)**2+(gy-c.y)**2)/(2*R*R)); owner=np.full(len(gx),-1)
+                for j in tree.query(g,predicate='intersects'):
+                    m=shapely.contains_xy(seats[j],gx,gy); owner[m&(owner<0)]=j
+                tw=collections.defaultdict(float)
+                for o,ww in zip(owner,wt):
+                    if o>=0: tw[keys[o]]+=ww
+                T_=sum(tw.values())
+                if T_>0: parts=[(sk,v) for sk,v in tw.items()]; tot=T_
         if tot<=0: lost[kind]+=pop; continue
         for s,x in parts:
             w=x/tot; a=acc[s]
