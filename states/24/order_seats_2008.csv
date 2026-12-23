@@ -1,0 +1,183 @@
+seat,name,reserved
+1,Abdasa,GEN
+2,Mandvi,GEN
+3,Bhuj,GEN
+4,Anjar,GEN
+5,Gandhidham,SC
+6,Rapar,GEN
+7,Vav,GEN
+8,Tharad,GEN
+9,Dhanera,GEN
+10,Danta,ST
+11,Vadgam,SC
+12,Palanpur,GEN
+13,Deesa,GEN
+14,Deodar,GEN
+15,Kankrej,GEN
+16,Radhanpur,GEN
+17,Chanasma,GEN
+18,Patan,GEN
+19,Sidhpur,GEN
+20,Kheralu,GEN
+21,Unjha,GEN
+22,Visnagar,GEN
+23,Becharaji,GEN
+24,Kadi,SC
+25,Mahesana,GEN
+26,Vijapur,GEN
+27,Himatnagar,GEN
+28,Idar,SC
+29,Khedbrahma,ST
+30,Bhiloda,ST
+31,Modasa,GEN
+32,Bayad,GEN
+33,Prantij,GEN
+34,Dahegam,GEN
+35,Gandhinagar South,GEN
+36,Gandhinagar North,GEN
+37,Mansa,GEN
+38,Kalol,GEN
+39,Viramgam,GEN
+40,Sanand,GEN
+41,Ghatlodia,GEN
+42,Vejalpur,GEN
+43,Vatva,GEN
+44,Ellisbridge,GEN
+45,Naranpura,GEN
+46,Nikol,GEN
+47,Naroda,GEN
+48,Thakkarbapa Nagar,GEN
+49,Bapunagar,GEN
+50,Amraiwadi,GEN
+51,Dariapur,GEN
+52,Jamalpur-Khadia,GEN
+53,Maninagar,GEN
+54,Danilimda,SC
+55,Sabarmati,GEN
+56,Asarwa,SC
+57,Daskroi,GEN
+58,Dholka,GEN
+59,Dhandhuka,GEN
+60,Dasada,SC
+61,Limbdi,GEN
+62,Wadhwan,GEN
+63,Chotila,GEN
+64,Dhrangadhra,GEN
+65,Morbi,GEN
+66,Tankara,GEN
+67,Wankaner,GEN
+68,Rajkot East,GEN
+69,Rajkot West,GEN
+70,Rajkot South,GEN
+71,Rajkot Rural,SC
+72,Jasdan,GEN
+73,Gondal,GEN
+74,Jetpur,GEN
+75,Dhoraji,GEN
+76,Kalavad,SC
+77,Jamnagar Rural,GEN
+78,Jamnagar North,GEN
+79,Jamnagar South,GEN
+80,Jamjodhpur,GEN
+81,Khambhalia,GEN
+82,Dwarka,GEN
+83,Porbandar,GEN
+84,Kutiyana,GEN
+85,Manavadar,GEN
+86,Junagadh,GEN
+87,Visavadar,GEN
+88,Keshod,GEN
+89,Mangrol,GEN
+90,Somnath,GEN
+91,Talala,GEN
+92,Kodinar,SC
+93,Una,GEN
+94,Dhari,GEN
+95,Amreli,GEN
+96,Lathi,GEN
+97,Savarkundla,GEN
+98,Rajula,GEN
+99,Mahuva,GEN
+100,Talaja,GEN
+101,Gariadhar,GEN
+102,Palitana,GEN
+103,Bhavnagar Rural,GEN
+104,Bhavnagar East,GEN
+105,Bhavnagar West,GEN
+106,Gadhada,SC
+107,Botad,GEN
+108,Khambhat,GEN
+109,Borsad,GEN
+110,Anklav,GEN
+111,Umreth,GEN
+112,Anand,GEN
+113,Petlad,GEN
+114,Sojitra,GEN
+115,Matar,GEN
+116,Nadiad,GEN
+117,Mehmedabad,GEN
+118,Mahudha,GEN
+119,Thasra,GEN
+120,Kapadvanj,GEN
+121,Balasinor,GEN
+122,Lunawada,GEN
+123,Santrampur,ST
+124,Shehra,GEN
+125,Morva Hadaf,ST
+126,Godhra,GEN
+127,Kalol,GEN
+128,Halol,GEN
+129,Fatepura,ST
+130,Jhalod,ST
+131,Limkheda,ST
+132,Dahod,ST
+133,Garbada,ST
+134,Devgadhbaria,GEN
+135,Savli,GEN
+136,Vaghodia,GEN
+137,Chhota Udaipur,ST
+138,Jetpur,ST
+139,Sankheda,ST
+140,Dabhoi,GEN
+141,Vadodara City,SC
+142,Sayajigunj,GEN
+143,Akota,GEN
+144,Raopura,GEN
+145,Manjalpur,GEN
+146,Padra,GEN
+147,Karjan,GEN
+148,Nandod,ST
+149,Dediapada,ST
+150,Jambusar,GEN
+151,Vagra,GEN
+152,Jhagadia,ST
+153,Bharuch,GEN
+154,Ankleshwar,GEN
+155,Olpad,GEN
+156,Mangrol,ST
+157,Mandvi,ST
+158,Kamrej,GEN
+159,Surat East,GEN
+160,Surat North,GEN
+161,Varachha Road,GEN
+162,Karanj,GEN
+163,Limbayat,GEN
+164,Udhna,GEN
+165,Majura,GEN
+166,Katargam,GEN
+167,Surat West,GEN
+168,Choryasi,GEN
+169,Bardoli,SC
+170,Mahuva,ST
+171,Vyara,ST
+172,Nizar,ST
+173,Dangs,ST
+174,Jalalpore,GEN
+175,Navsari,GEN
+176,Gandevi,ST
+177,Bansda,ST
+178,Dharampur,ST
+179,Valsad,GEN
+180,Pardi,GEN
+181,Kaprada,ST
+182,Umbergaon,ST

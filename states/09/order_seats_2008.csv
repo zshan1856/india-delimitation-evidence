@@ -1,0 +1,404 @@
+seat,name,reserved
+1,Behat,GEN
+2,Nakur,GEN
+3,Saharanpur Nagar,GEN
+4,Saharanpur,GEN
+5,Deoband,GEN
+6,Rampur Maniharan,SC
+7,Gangoh,GEN
+8,Kairana,GEN
+9,Thana Bhawan,GEN
+10,Shamli,GEN
+11,Budhana,GEN
+12,Charthawal,GEN
+13,Purqazi,SC
+14,Muzaffar Nagar,GEN
+15,Khatauli,GEN
+16,Meerapur,GEN
+17,Najibabad,GEN
+18,Nagina,SC
+19,Barhapur,GEN
+20,Dhampur,GEN
+21,Nehtaur,SC
+22,Bijnor,GEN
+23,Chandpur,GEN
+24,Noorpur,GEN
+25,Kanth,GEN
+26,Thakurdwara,GEN
+27,Moradabad Rural,GEN
+28,Moradabad Nagar,GEN
+29,Kundarki,GEN
+30,Bilari,GEN
+31,Chandausi,SC
+32,Asmoli,GEN
+33,Sambhal,GEN
+34,Suar,GEN
+35,Chamraua,GEN
+36,Bilaspur,GEN
+37,Rampur,GEN
+38,Milak,SC
+39,Dhanaura,SC
+40,Naugawan Sadat,GEN
+41,Amroha,GEN
+42,Hasanpur,GEN
+43,Siwalkhas,GEN
+44,Sardhana,GEN
+45,Hastinapur,SC
+46,Kithore,GEN
+47,Meerut Cantt.,GEN
+48,Meerut,GEN
+49,Meerut South,GEN
+50,Chhaprauli,GEN
+51,Baraut,GEN
+52,Baghpat,GEN
+53,Loni,GEN
+54,Muradnagar,GEN
+55,Sahibabad,GEN
+56,Ghaziabad,GEN
+57,Modi Nagar,GEN
+58,Dhaulana,GEN
+59,Hapur,SC
+60,Garhmukteshwar,GEN
+61,Noida,GEN
+62,Dadri,GEN
+63,Jewar,GEN
+64,Sikandrabad,GEN
+65,Bulandshahr,GEN
+66,Syana,GEN
+67,Anupshahr,GEN
+68,Debai,GEN
+69,Shikarpur,GEN
+70,Khurja,SC
+71,Khair,SC
+72,Barauli,GEN
+73,Atrauli,GEN
+74,Chharra,GEN
+75,Koil,GEN
+76,Aligarh,GEN
+77,Iglas,SC
+78,Hathras,SC
+79,Sadabad,GEN
+80,Sikandra Rao,GEN
+81,Chhata,GEN
+82,Mant,GEN
+83,Goverdhan,GEN
+84,Mathura,GEN
+85,Baldev,SC
+86,Etmadpur,GEN
+87,Agra Cantt.,SC
+88,Agra South,GEN
+89,Agra North,GEN
+90,Agra Rural,SC
+91,Fatehpur Sikri,GEN
+92,Kheragarh,GEN
+93,Fatehabad,GEN
+94,Bah,GEN
+95,Tundla,SC
+96,Jasrana,GEN
+97,Firozabad,GEN
+98,Shikohabad,GEN
+99,Sirsaganj,GEN
+100,Kasganj,GEN
+101,Amanpur,GEN
+102,Patiyali,GEN
+103,Aliganj,GEN
+104,Etah,GEN
+105,Marhara,GEN
+106,Jalesar,SC
+107,Mainpuri,GEN
+108,Bhongaon,GEN
+109,Kishni,SC
+110,Karhal,GEN
+111,Gunnaur,GEN
+112,Bisauli,SC
+113,Sahaswan,GEN
+114,Bilsi,GEN
+115,Badaun,GEN
+116,Shekhupur,GEN
+117,Dataganj,GEN
+118,Baheri,GEN
+119,Meerganj,GEN
+120,Bhojipura,GEN
+121,Nawabganj,GEN
+122,Faridpur,SC
+123,Bithari Chainpur,GEN
+124,Bareilly,GEN
+125,Bareilly Cantt.,GEN
+126,Aonla,GEN
+127,Pilibhit,GEN
+128,Barkhera,GEN
+129,Puranpur,SC
+130,Bisalpur,GEN
+131,Katra,GEN
+132,Jalalabad,GEN
+133,Tilhar,GEN
+134,Powayan,SC
+135,Shahjahanpur,GEN
+136,Dadraul,GEN
+137,Palia,GEN
+138,Nighasan,GEN
+139,Gola Gokrannath,GEN
+140,Sri Nagar,SC
+141,Dhaurahra,GEN
+142,Lakhimpur,GEN
+143,Kasta,SC
+144,Mohammdi,GEN
+145,Maholi,GEN
+146,Sitapur,GEN
+147,Hargaon,SC
+148,Laharpur,GEN
+149,Biswan,GEN
+150,Sevata,GEN
+151,Mahmoodabad,GEN
+152,Sidhauli,SC
+153,Misrikh,SC
+154,Sawayazpur,GEN
+155,Shahabad,GEN
+156,Hardoi,GEN
+157,Gopamau,SC
+158,Sandi,SC
+159,Bilgram-Mallanwan,GEN
+160,Balamau,SC
+161,Sandila,GEN
+162,Bangermau,GEN
+163,Safipur,SC
+164,Mohan,SC
+165,Unnao,GEN
+166,Bhagwantnagar,GEN
+167,Purwa,GEN
+168,Malihabad,SC
+169,Bakshi Kaa Talab,GEN
+170,Sarojini Nagar,GEN
+171,Lucknow West,GEN
+172,Lucknow North,GEN
+173,Lucknow East,GEN
+174,Lucknow Central,GEN
+175,Lucknow Cantt.,GEN
+176,Mohanlalganj,SC
+177,Bachhrawan,SC
+178,Tiloi,GEN
+179,Harchandpur,GEN
+180,Rae Bareli,GEN
+181,Salon,SC
+182,Sareni,GEN
+183,Unchahar,GEN
+184,Jagdishpur,SC
+185,Gauriganj,GEN
+186,Amethi,GEN
+187,Isauli,GEN
+188,Sultanpur,GEN
+189,Sadar,GEN
+190,Lambhua,GEN
+191,Kadipur,SC
+192,Kaimganj,SC
+193,Amritpur,GEN
+194,Farrukhabad,GEN
+195,Bhojpur,GEN
+196,Chhibramau,GEN
+197,Tirwa,GEN
+198,Kannauj,SC
+199,Jaswantnagar,GEN
+200,Etawah,GEN
+201,Bharthana,SC
+202,Bidhuna,GEN
+203,Dibiyapur,GEN
+204,Auraiya,SC
+205,Rasulabad,SC
+206,Akbarpur-Raniya,GEN
+207,Sikandra,GEN
+208,Bhognipur,GEN
+209,Bilhaur,SC
+210,Bithoor,GEN
+211,Kalyanpur,GEN
+212,Govindnagar,GEN
+213,Sishamau,GEN
+214,Arya Nagar,GEN
+215,Kidwai Nagar,GEN
+216,Kanpur Cantt.,GEN
+217,Maharajpur,GEN
+218,Ghatampur,SC
+219,Madhaugarh,GEN
+220,Kalpi,GEN
+221,Orai,SC
+222,Babina,GEN
+223,Jhansi Nagar,GEN
+224,Mauranipur,SC
+225,Garautha,GEN
+226,Lalitpur,GEN
+227,Mehroni,SC
+228,Hamirpur,GEN
+229,Rath,SC
+230,Mahoba,GEN
+231,Charkhari,GEN
+232,Tindwari,GEN
+233,Baberu,GEN
+234,Naraini,SC
+235,Banda,GEN
+236,Chitrakoot,GEN
+237,Manikpur,GEN
+238,Jahanabad,GEN
+239,Bindki,GEN
+240,Fatehpur,GEN
+241,Ayah Shah,GEN
+242,Husainganj,GEN
+243,Khaga,SC
+244,Rampur Khas,GEN
+245,Babaganj,SC
+246,Kunda,GEN
+247,Vishwanath Ganj,GEN
+248,Pratapgarh,GEN
+249,Patti,GEN
+250,Raniganj,GEN
+251,Sirathu,GEN
+252,Manjhanpur,SC
+253,Chail,GEN
+254,Phaphamau,GEN
+255,Soraon,SC
+256,Phulpur,GEN
+257,Pratappur,GEN
+258,Handia,GEN
+259,Meja,GEN
+260,Karachhana,GEN
+261,Allahabad West,GEN
+262,Allahabad North,GEN
+263,Allahabad South,GEN
+264,Bara,SC
+265,Koraon,SC
+266,Kursi,GEN
+267,Ram Nagar,GEN
+268,Barabanki,GEN
+269,Zaidpur,SC
+270,Dariyabad,GEN
+271,Rudauli,GEN
+272,Haidergarh,SC
+273,Milkipur,SC
+274,Bikapur,GEN
+275,Ayodhya,GEN
+276,Goshainganj,GEN
+277,Katehari,GEN
+278,Tanda,GEN
+279,Alapur,SC
+280,Jalalpur,GEN
+281,Akbarpur,GEN
+282,Balha,SC
+283,Nanpara,GEN
+284,Matera,GEN
+285,Mahasi,GEN
+286,Bahraich,GEN
+287,Payagpur,GEN
+288,Kaiserganj,GEN
+289,Bhinga,GEN
+290,Shrawasti,GEN
+291,Tulsipur,GEN
+292,Gainsari,GEN
+293,Utraula,GEN
+294,Balrampur,SC
+295,Mehnaun,GEN
+296,Gonda,GEN
+297,Katra Bazar,GEN
+298,Colonelganj,GEN
+299,Tarabganj,GEN
+300,Mankapur,SC
+301,Gaura,GEN
+302,Shohratgarh,GEN
+303,Kapilvastu,SC
+304,Bansi,GEN
+305,Itwa,GEN
+306,Domariyaganj,GEN
+307,Harraiya,GEN
+308,Kaptanganj,GEN
+309,Rudhauli,GEN
+310,Basti Sadar,GEN
+311,Mahadewa,SC
+312,Menhdawal,GEN
+313,Khalilabad,GEN
+314,Dhanghata,SC
+315,Pharenda,GEN
+316,Nautanwa,GEN
+317,Siswa,GEN
+318,Maharajganj,SC
+319,Paniyra,GEN
+320,Caimpiyarganj,GEN
+321,Pipraich,GEN
+322,Gorakhpur Urban,GEN
+323,Gorakhpur Rural,GEN
+324,Sahajanwa,GEN
+325,Khajani,SC
+326,Chauri-Chaura,GEN
+327,Bansgaon,SC
+328,Chillupar,GEN
+329,Khadda,GEN
+330,Padrauna,GEN
+331,Tamkuhi Raj,GEN
+332,Fazilnagar,GEN
+333,Kushinagar,GEN
+334,Hata,GEN
+335,Ramkola,SC
+336,Rudrapur,GEN
+337,Deoria,GEN
+338,Pathardeva,GEN
+339,Rampur Karkhana,GEN
+340,Bhatpar Rani,GEN
+341,Salempur,SC
+342,Barhaj,GEN
+343,Atrauliya,GEN
+344,Gopalpur,GEN
+345,Sagri,GEN
+346,Mubarakpur,GEN
+347,Azamgarh,GEN
+348,Nizamabad,GEN
+349,Phoolpur-Pawai,GEN
+350,Didarganj,GEN
+351,Lalganj,SC
+352,Mehnagar,SC
+353,Madhuban,GEN
+354,Ghosi,GEN
+355,Muhammadabad-Gohna,SC
+356,Mau,GEN
+357,Belthara Road,SC
+358,Rasara,GEN
+359,Sikanderpur,GEN
+360,Phephana,GEN
+361,Ballia Nagar,GEN
+362,Bansdih,GEN
+363,Bairia,GEN
+364,Badlapur,GEN
+365,Shahganj,GEN
+366,Jaunpur,GEN
+367,Malhani,GEN
+368,Mungra Badshahpur,GEN
+369,Machhlishahr,SC
+370,Mariyahu,GEN
+371,Zafrabad,GEN
+372,Kerakat,SC
+373,Jakhanian,SC
+374,Saidpur,SC
+375,Ghazipur,GEN
+376,Jangipur,GEN
+377,Zahoorabad,GEN
+378,Mohammadabad,GEN
+379,Zamania,GEN
+380,Mughalsarai,GEN
+381,Sakaldiha,GEN
+382,Saiyadraja,GEN
+383,Chakia,SC
+384,Pindra,GEN
+385,Ajagara,SC
+386,Shivpur,GEN
+387,Rohaniya,GEN
+388,Varanasi North,GEN
+389,Varanasi South,GEN
+390,Varanasi Cantt.,GEN
+391,Sevapuri,GEN
+392,Bhadohi,GEN
+393,Gyanpur,GEN
+394,Aurai,SC
+395,Chhanbey,SC
+396,Mirzapur,GEN
+397,Majhawan,GEN
+398,Chunar,GEN
+399,Marihan,GEN
+400,Ghorawal,GEN
+401,Robertsganj,GEN
+402,Obra,GEN
+403,Duddhi,SC

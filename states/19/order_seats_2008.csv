@@ -1,0 +1,295 @@
+seat,name,reserved
+1,Mekliganj,SC
+2,Mathabhanga,SC
+3,Cooch Behar Uttar,SC
+4,Cooch Behar Dakshin,GEN
+5,Sitalkuchi,SC
+6,Sitai,SC
+7,Dinhata,GEN
+8,Natabari,GEN
+9,Tufanganj,GEN
+10,Kumargram,ST
+11,Kalchini,ST
+12,Alipurduars,GEN
+13,Falakata,SC
+14,Madarihat,ST
+15,Dhupguri,SC
+16,Maynaguri,SC
+17,Jalpaiguri,SC
+18,Rajganj,SC
+19,Abgram-Fulbari,GEN
+20,Mal,ST
+21,Nagrakata,ST
+22,Kalimpong,GEN
+23,Darjeeling,GEN
+24,Kurseong,GEN
+25,Matigara-Naxalbari,SC
+26,Siliguri,GEN
+27,Phansidewa,ST
+28,Chopra,GEN
+29,Islampur,GEN
+30,Goalpokhar,GEN
+31,Chakulia,GEN
+32,Karandighi,GEN
+33,Hemtabad,SC
+34,Kaliaganj,SC
+35,Raiganj,GEN
+36,Itahar,GEN
+37,Kushmandi,SC
+38,Kumarganj,GEN
+39,Balurghat,GEN
+40,Tapan,ST
+41,Gangarampur,SC
+42,Harirampur,GEN
+43,Habibpur,ST
+44,Gazole,SC
+45,Chanchal,GEN
+46,Harischandrapur,GEN
+47,Malatipur,GEN
+48,Ratua,GEN
+49,Manikchak,GEN
+50,Maldaha,SC
+51,English Bazar,GEN
+52,Mothabari,GEN
+53,Sujapur,GEN
+54,Baisnabnagar,GEN
+55,Farakka,GEN
+56,Samserganj,GEN
+57,Suti,GEN
+58,Jangipur,GEN
+59,Raghunathganj,GEN
+60,Sagardighi,GEN
+61,Lalgola,GEN
+62,Bhagawangola,GEN
+63,Raninagar,GEN
+64,Murshidabad,GEN
+65,Nabagram,SC
+66,Kharagram,SC
+67,Burwan,SC
+68,Kandi,GEN
+69,Bharatpur,GEN
+70,Rejinagar,GEN
+71,Beldanga,GEN
+72,Baharampur,GEN
+73,Hariharpara,GEN
+74,Nowda,GEN
+75,Domkal,GEN
+76,Jalangi,GEN
+77,Karimpur,GEN
+78,Tehatta,GEN
+79,Palashipara,GEN
+80,Kaliganj,GEN
+81,Nakashipara,GEN
+82,Chapra,GEN
+83,Krishnanagar Uttar,GEN
+84,Nabadwip,GEN
+85,Krishnanagar Dakshin,GEN
+86,Santipur,GEN
+87,Ranaghat Uttar Paschim,GEN
+88,Krishnaganj,SC
+89,Ranaghat Uttar Purba,SC
+90,Ranaghat Dakshin,SC
+91,Chakdaha,GEN
+92,Kalyani,SC
+93,Haringhata,SC
+94,Bagda,SC
+95,Bangaon Uttar,SC
+96,Bangaon Dakshin,SC
+97,Gaighata,SC
+98,Swarupnagar,SC
+99,Baduria,GEN
+100,Habra,GEN
+101,Ashoknagar,GEN
+102,Amdanga,GEN
+103,Bijpur,GEN
+104,Naihati,GEN
+105,Bhatpara,GEN
+106,Jagatdal,GEN
+107,Noapara,GEN
+108,Barrackpur,GEN
+109,Khardaha,GEN
+110,Dum Dum Uttar,GEN
+111,Panihati,GEN
+112,Kamarhati,GEN
+113,Baranagar,GEN
+114,Dum Dum,GEN
+115,Rajarhat New Town,GEN
+116,Bidhannagar,GEN
+117,Rajarhat Gopalpur,GEN
+118,Madhyamgram,GEN
+119,Barasat,GEN
+120,Deganga,GEN
+121,Haroa,GEN
+122,Minakhan,SC
+123,Sandeshkhali,ST
+124,Basirhat Dakshin,GEN
+125,Basirhat Uttar,GEN
+126,Hingalganj,SC
+127,Gosaba,SC
+128,Basanti,SC
+129,Kultali,SC
+130,Patharpratima,GEN
+131,Kakdwip,GEN
+132,Sagar,GEN
+133,Kulpi,GEN
+134,Raidighi,GEN
+135,Mandirbazar,SC
+136,Jaynagar,SC
+137,Baruipur Purba,SC
+138,Canning Paschim,SC
+139,Canning Purba,GEN
+140,Baruipur Paschim,GEN
+141,Magrahat Purba,SC
+142,Magrahat Paschim,GEN
+143,Diamond Harbour,GEN
+144,Falta,GEN
+145,Satgachhia,GEN
+146,Bishnupur,SC
+147,Sonarpur Dakshin,GEN
+148,Bhangar,GEN
+149,Kasba,GEN
+150,Jadavpur,GEN
+151,Sonarpur Uttar,GEN
+152,Tollygunge,GEN
+153,Behala Purba,GEN
+154,Behala Paschim,GEN
+155,Maheshtala,GEN
+156,Budge Budge,GEN
+157,Metiaburuz,GEN
+158,Kolkata Port,GEN
+159,Bhabanipur,GEN
+160,Rashbehari,GEN
+161,Ballygunge,GEN
+162,Chowrangee,GEN
+163,Entally,GEN
+164,Beleghata,GEN
+165,Jorasanko,GEN
+166,Shyampukur,GEN
+167,Maniktala,GEN
+168,Kashipur-Belgachhia,GEN
+169,Bally,GEN
+170,Howrah Uttar,GEN
+171,Howrah Madhya,GEN
+172,Shibpur,GEN
+173,Howrah Dakshin,GEN
+174,Sankrail,SC
+175,Panchla,GEN
+176,Uluberia Purba,GEN
+177,Uluberia Uttar,SC
+178,Uluberia Dakshin,GEN
+179,Shyampur,GEN
+180,Bagnan,GEN
+181,Amta,GEN
+182,Udaynarayanpur,GEN
+183,Jagatballavpur,GEN
+184,Domjur,GEN
+185,Uttarpara,GEN
+186,Sreerampur,GEN
+187,Champdani,GEN
+188,Singur,GEN
+189,Chandannagar,GEN
+190,Chunchura,GEN
+191,Balagarh,SC
+192,Pandua,GEN
+193,Saptagram,GEN
+194,Chanditala,GEN
+195,Jangipara,GEN
+196,Haripal,GEN
+197,Dhanekhali,SC
+198,Tarakeswar,GEN
+199,Pursurah,GEN
+200,Arambag,SC
+201,Goghat,SC
+202,Khanakul,GEN
+203,Tamluk,GEN
+204,Panskura Purba,GEN
+205,Panskura Paschim,GEN
+206,Moyna,GEN
+207,Nandakumar,GEN
+208,Mahisadal,GEN
+209,Haldia,SC
+210,Nandigram,GEN
+211,Chandipur,GEN
+212,Patashpur,GEN
+213,Kanthi Uttar,GEN
+214,Bhagabanpur,GEN
+215,Khejuri,SC
+216,Kanthi Dakshin,GEN
+217,Ramnagar,GEN
+218,Egra,GEN
+219,Dantan,GEN
+220,Nayagram,ST
+221,Gopiballavpur,GEN
+222,Jhargram,GEN
+223,Keshiary,ST
+224,Kharagpur Sadar,GEN
+225,Narayangarh,GEN
+226,Sabang,GEN
+227,Pingla,GEN
+228,Kharagpur,GEN
+229,Debra,GEN
+230,Daspur,GEN
+231,Ghatal,SC
+232,Chandrakona,SC
+233,Garbeta,GEN
+234,Salboni,GEN
+235,Keshpur,SC
+236,Medinipur,GEN
+237,Binpur,ST
+238,Bandwan,ST
+239,Balarampur,GEN
+240,Baghmundi,GEN
+241,Joypur,GEN
+242,Purulia,GEN
+243,Manbazar,ST
+244,Kashipur,GEN
+245,Para,SC
+246,Raghunathpur,SC
+247,Saltora,SC
+248,Chhatna,GEN
+249,Ranibandh,ST
+250,Raipur,ST
+251,Taldangra,GEN
+252,Bankura,GEN
+253,Barjora,GEN
+254,Onda,GEN
+255,Bishnupur,GEN
+256,Katulpur,SC
+257,Indus,SC
+258,Sonamukhi,SC
+259,Khandaghosh,SC
+260,Bardhaman Dakshin,GEN
+261,Raina,SC
+262,Jamalpur,SC
+263,Monteswar,GEN
+264,Kalna,SC
+265,Memari,GEN
+266,Bardhaman Uttar,SC
+267,Bhatar,GEN
+268,Purbasthali Dakshin,GEN
+269,Purbasthali Uttar,GEN
+270,Katwa,GEN
+271,Ketugram,GEN
+272,Mangalkot,GEN
+273,Ausgram,SC
+274,Galsi,SC
+275,Pandabeswar,GEN
+276,Durgapur Purba,GEN
+277,Durgapur Paschim,GEN
+278,Raniganj,GEN
+279,Jamuria,GEN
+280,Asansol Dakshin,GEN
+281,Asansol Uttar,GEN
+282,Kulti,GEN
+283,Barabani,GEN
+284,Dubrajpur,SC
+285,Suri,GEN
+286,Bolpur,GEN
+287,Nanoor,SC
+288,Labpur,GEN
+289,Sainthia,SC
+290,Mayureswar,GEN
+291,Rampurhat,GEN
+292,Hansan,GEN
+293,Nalhati,GEN
+294,Murarai,GEN

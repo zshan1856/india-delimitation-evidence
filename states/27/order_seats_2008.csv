@@ -1,0 +1,289 @@
+seat,name,reserved
+1,Akkalkuwa,ST
+2,Shahada,ST
+3,Nandurbar,ST
+4,Nawapur,ST
+5,Sakri,ST
+6,Dhule Rural,GEN
+7,Dhule City,GEN
+8,Sindkheda,GEN
+9,Shirpur,ST
+10,Chopda,ST
+11,Raver,GEN
+12,Bhusawal,SC
+13,Jalgaon City,GEN
+14,Jalgaon Rural,GEN
+15,Amalner,GEN
+16,Erandol,GEN
+17,Chalisgaon,GEN
+18,Pachora,GEN
+19,Jamner,GEN
+20,Muktainagar,GEN
+21,Malkapur,GEN
+22,Buldhana,GEN
+23,Chikhli,GEN
+24,Sindkhed Raja,GEN
+25,Mehkar,SC
+26,Khamgaon,GEN
+27,Jalgaon (Jamod),GEN
+28,Akot,GEN
+29,Balapur,GEN
+30,Akola West,GEN
+31,Akola East,GEN
+32,Murtizapur,SC
+33,Risod,GEN
+34,Washim,SC
+35,Karanja,GEN
+36,Dhamangaon Railway,GEN
+37,Badnera,GEN
+38,Amravati,GEN
+39,Teosa,GEN
+40,Daryapur,SC
+41,Melghat,ST
+42,Achalpur,GEN
+43,Morshi,GEN
+44,Arvi,GEN
+45,Deoli,GEN
+46,Hinganghat,GEN
+47,Wardha,GEN
+48,Katol,GEN
+49,Savner,GEN
+50,Hingna,GEN
+51,Umred,SC
+52,Nagpur South West,GEN
+53,Nagpur South,GEN
+54,Nagpur East,GEN
+55,Nagpur Central,GEN
+56,Nagpur West,GEN
+57,Nagpur North,SC
+58,Kamthi,GEN
+59,Ramtek,GEN
+60,Tumsar,GEN
+61,Bhandara,SC
+62,Sakoli,GEN
+63,Arjuni Morgaon,SC
+64,Tirora,GEN
+65,Gondiya,GEN
+66,Amgaon,ST
+67,Armori,ST
+68,Gadchiroli,ST
+69,Aheri,ST
+70,Rajura,GEN
+71,Chandrapur,SC
+72,Ballarpur,GEN
+73,Brahmapuri,GEN
+74,Chimur,GEN
+75,Warora,GEN
+76,Wani,GEN
+77,Ralegaon,ST
+78,Yavatmal,GEN
+79,Digras,GEN
+80,Arni,ST
+81,Pusad,GEN
+82,Umarkhed,SC
+83,Kinwat,GEN
+84,Hadgaon,GEN
+85,Bhokar,GEN
+86,Nanded North,GEN
+87,Nanded South,GEN
+88,Loha,GEN
+89,Naigaon,GEN
+90,Deglur,SC
+91,Mukhed,GEN
+92,Basmath,GEN
+93,Kalamnuri,GEN
+94,Hingoli,GEN
+95,Jintur,GEN
+96,Parbhani,GEN
+97,Gangakhed,GEN
+98,Pathri,GEN
+99,Partur,GEN
+100,Ghansawangi,GEN
+101,Jalna,GEN
+102,Badnapur,SC
+103,Bhokardan,GEN
+104,Sillod,GEN
+105,Kannad,GEN
+106,Phulambri,GEN
+107,Aurangabad Central,GEN
+108,Aurangabad West,SC
+109,Aurangabad East,GEN
+110,Paithan,GEN
+111,Gangapur,GEN
+112,Vaijapur,GEN
+113,Nandgaon,GEN
+114,Malegaon Central,GEN
+115,Malegaon Outer,GEN
+116,Baglan,ST
+117,Kalwan,ST
+118,Chandvad,GEN
+119,Yevla,GEN
+120,Sinnar,GEN
+121,Niphad,GEN
+122,Dindori,ST
+123,Nashik East,GEN
+124,Nashik Central,GEN
+125,Nashik West,GEN
+126,Deolali,SC
+127,Igatpuri,ST
+128,Dahanu,ST
+129,Vikramgad,ST
+130,Palghar,ST
+131,Boisar,ST
+132,Nalasopara,GEN
+133,Vasai,GEN
+134,Bhiwandi Rural,ST
+135,Shahapur,ST
+136,Bhiwandi West,GEN
+137,Bhiwandi East,GEN
+138,Kalyan West,GEN
+139,Murbad,GEN
+140,Ambernath,SC
+141,Ulhasnagar,GEN
+142,Kalyan East,GEN
+143,Dombivali,GEN
+144,Kalyan Rural,GEN
+145,Mira Bhayandar,GEN
+146,Ovala-Majiwada,GEN
+147,Kopri-Pachpakhadi,GEN
+148,Thane,GEN
+149,Mumbra-Kalwa,GEN
+150,Airoli,GEN
+151,Belapur,GEN
+152,Borivali,GEN
+153,Dahisar,GEN
+154,Magathane,GEN
+155,Mulund,GEN
+156,Vikhroli,GEN
+157,Bhandup West,GEN
+158,Jogeshwari East,GEN
+159,Dindoshi,GEN
+160,Kandivali East,GEN
+161,Charkop,GEN
+162,Malad West,GEN
+163,Goregaon,GEN
+164,Versova,GEN
+165,Andheri West,GEN
+166,Andheri East,GEN
+167,Vile Parle,GEN
+168,Chandivali,GEN
+169,Ghatkopar West,GEN
+170,Ghatkopar East,GEN
+171,Mankhurd Shivaji Nagar,GEN
+172,Anushakti Nagar,GEN
+173,Chembur,GEN
+174,Kurla,SC
+175,Kalina,GEN
+176,Vandre East,GEN
+177,Vandre West,GEN
+178,Dharavi,SC
+179,Sion Koliwada,GEN
+180,Wadala,GEN
+181,Mahim,GEN
+182,Worli,GEN
+183,Shivadi,GEN
+184,Byculla,GEN
+185,Malabar Hill,GEN
+186,Mumbadevi,GEN
+187,Colaba,GEN
+188,Panvel,GEN
+189,Karjat,GEN
+190,Uran,GEN
+191,Pen,GEN
+192,Alibag,GEN
+193,Shrivardhan,GEN
+194,Mahad,GEN
+195,Junnar,GEN
+196,Ambegaon,GEN
+197,Khed Alandi,GEN
+198,Shirur,GEN
+199,Daund,GEN
+200,Indapur,GEN
+201,Baramati,GEN
+202,Purandar,GEN
+203,Bhor,GEN
+204,Maval,GEN
+205,Chinchwad,GEN
+206,Pimpri,SC
+207,Bhosari,GEN
+208,Vadgaon Sheri,GEN
+209,Shivajinagar,GEN
+210,Kothrud,GEN
+211,Khadakwasala,GEN
+212,Parvati,GEN
+213,Hadapsar,GEN
+214,Pune Cantonment,SC
+215,Kasba Peth,GEN
+216,Akole,ST
+217,Sangamner,GEN
+218,Shirdi,GEN
+219,Kopargaon,GEN
+220,Shrirampur,SC
+221,Nevasa,GEN
+222,Shevgaon,GEN
+223,Rahuri,GEN
+224,Parner,GEN
+225,Ahmednagar City,GEN
+226,Shrigonda,GEN
+227,Karjat Jamkhed,GEN
+228,Georai,GEN
+229,Majalgaon,GEN
+230,Beed,GEN
+231,Ashti,GEN
+232,Kaij,SC
+233,Parli,GEN
+234,Latur Rural,GEN
+235,Latur City,GEN
+236,Ahmadpur,GEN
+237,Udgir,SC
+238,Nilanga,GEN
+239,Ausa,GEN
+240,Umarga,SC
+241,Tuljapur,GEN
+242,Osmanabad,GEN
+243,Paranda,GEN
+244,Karmala,GEN
+245,Madha,GEN
+246,Barshi,GEN
+247,Mohol,SC
+248,Solapur City North,GEN
+249,Solapur City Central,GEN
+250,Akkalkot,GEN
+251,Solapur South,GEN
+252,Pandharpur,GEN
+253,Sangole,GEN
+254,Malshiras,SC
+255,Phaltan,SC
+256,Wai,GEN
+257,Koregaon,GEN
+258,Man,GEN
+259,Karad North,GEN
+260,Karad South,GEN
+261,Patan,GEN
+262,Satara,GEN
+263,Dapoli,GEN
+264,Guhagar,GEN
+265,Chiplun,GEN
+266,Ratnagiri,GEN
+267,Rajapur,GEN
+268,Kankavli,GEN
+269,Kudal,GEN
+270,Sawantwadi,GEN
+271,Chandgad,GEN
+272,Radhanagari,GEN
+273,Kagal,GEN
+274,Kolhapur South,GEN
+275,Karvir,GEN
+276,Kolhapur North,GEN
+277,Shahuwadi,GEN
+278,Hatkanangle,SC
+279,Ichalkaranji,GEN
+280,Shirol,GEN
+281,Miraj,SC
+282,Sangli,GEN
+283,Islampur,GEN
+284,Shirala,GEN
+285,Palus-Kadegaon,GEN
+286,Khanapur,GEN
+287,Tasgaon-Kavathe Mahankal,GEN
+288,Jat,GEN

@@ -1,0 +1,225 @@
+seat,name,reserved
+1,Nippani,GEN
+2,Chikkodi-Sadalga,GEN
+3,Athani,GEN
+4,Kagwad,GEN
+5,Kudachi,SC
+6,Raybag,SC
+7,Hukkeri,GEN
+8,Arabhavi,GEN
+9,Gokak,GEN
+10,Yemkanmardi,ST
+11,Belgaum Uttar,GEN
+12,Belgaum Dakshin,GEN
+13,Belgaum Rural,GEN
+14,Khanapur,GEN
+15,Kittur,GEN
+16,Bailhongal,GEN
+17,Saundatti Yellamma,GEN
+18,Ramdurg,GEN
+19,Mudhol,SC
+20,Terdal,GEN
+21,Jamkhandi,GEN
+22,Bilgi,GEN
+23,Badami,GEN
+24,Bagalkot,GEN
+25,Hungund,GEN
+26,Muddebihal,GEN
+27,Devar Hippargi,GEN
+28,Basavana Bagevadi,GEN
+29,Babaleshwar,GEN
+30,Bijapur City,GEN
+31,Nagthan,SC
+32,Indi,GEN
+33,Sindgi,GEN
+34,Afzalpur,GEN
+35,Jewargi,GEN
+36,Shorapur,ST
+37,Shahapur,GEN
+38,Yadgir,GEN
+39,Gurmitkal,GEN
+40,Chittapur,SC
+41,Sedam,GEN
+42,Chincholi,SC
+43,Gulbarga Rural,SC
+44,Gulbarga Dakshin,GEN
+45,Gulbarga Uttar,GEN
+46,Aland,GEN
+47,Basavakalyan,GEN
+48,Homnabad,GEN
+49,Bidar South,GEN
+50,Bidar,GEN
+51,Bhalki,GEN
+52,Aurad,SC
+53,Raichur Rural,ST
+54,Raichur,GEN
+55,Manvi,ST
+56,Devadurga,ST
+57,Lingsugur,SC
+58,Sindhanur,GEN
+59,Maski,ST
+60,Kushtagi,GEN
+61,Kanakagiri,SC
+62,Gangawati,GEN
+63,Yelburga,GEN
+64,Koppal,GEN
+65,Shirahatti,SC
+66,Gadag,GEN
+67,Ron,GEN
+68,Nargund,GEN
+69,Navalgund,GEN
+70,Kundgol,GEN
+71,Dharwad,GEN
+72,Hubli-Dharwad-East,SC
+73,Hubli-Dharwad-Central,GEN
+74,Hubli-Dharwad-West,GEN
+75,Kalghatgi,GEN
+76,Haliyal,GEN
+77,Karwar,GEN
+78,Kumta,GEN
+79,Bhatkal,GEN
+80,Sirsi,GEN
+81,Yellapur,GEN
+82,Hangal,GEN
+83,Shiggaon,GEN
+84,Haveri,SC
+85,Byadgi,GEN
+86,Hirekerur,GEN
+87,Ranibennur,GEN
+88,Hadagalli,SC
+89,Hagaribommanahalli,SC
+90,Vijayanagara,GEN
+91,Kampli,ST
+92,Siruguppa,ST
+93,Bellary,ST
+94,Bellary City,GEN
+95,Sandur,ST
+96,Kudligi,ST
+97,Molakalmuru,ST
+98,Challakere,ST
+99,Chitradurga,GEN
+100,Hiriyur,GEN
+101,Hosadurga,GEN
+102,Holalkere,SC
+103,Jagalur,ST
+104,Harapanahalli,GEN
+105,Harihar,GEN
+106,Davanagere North,GEN
+107,Davanagere South,GEN
+108,Mayakonda,SC
+109,Channagiri,GEN
+110,Honnali,GEN
+111,Shimoga Rural,SC
+112,Bhadravati,GEN
+113,Shimoga,GEN
+114,Tirthahalli,GEN
+115,Shikaripura,GEN
+116,Sorab,GEN
+117,Sagar,GEN
+118,Byndoor,GEN
+119,Kundapura,GEN
+120,Udupi,GEN
+121,Kapu,GEN
+122,Karkal,GEN
+123,Sringeri,GEN
+124,Mudigere,SC
+125,Chikmagalur,GEN
+126,Tarikere,GEN
+127,Kadur,GEN
+128,Chikkanayakanahalli,GEN
+129,Tiptur,GEN
+130,Turuvekere,GEN
+131,Kunigal,GEN
+132,Tumkur City,GEN
+133,Tumkur Rural,GEN
+134,Koratagere,SC
+135,Gubbi,GEN
+136,Sira,GEN
+137,Pavagada,SC
+138,Madhugiri,GEN
+139,Gauribidanur,GEN
+140,Bagepalli,GEN
+141,Chikkaballapur,GEN
+142,Sidlaghatta,GEN
+143,Chintamani,GEN
+144,Srinivaspur,GEN
+145,Mulbagal,SC
+146,Kolar Gold Field,SC
+147,Bangarapet,SC
+148,Kolar,GEN
+149,Malur,GEN
+150,Yelahanka,GEN
+151,K.R.Pura,GEN
+152,Byatarayanapura,GEN
+153,Yeshvanthapura,GEN
+154,Rajarajeshwarinagar,GEN
+155,Dasarahalli,GEN
+156,Mahalakshmi Layout,GEN
+157,Malleshwaram,GEN
+158,Hebbal,GEN
+159,Pulakeshinagar,SC
+160,Sarvagnanagar,GEN
+161,C.V. Raman Nagar,SC
+162,Shivajinagar,GEN
+163,Shanti Nagar,GEN
+164,Gandhi Nagar,GEN
+165,Rajaji Nagar,GEN
+166,Govindraj Nagar,GEN
+167,Vijay Nagar,GEN
+168,Chamrajpet,GEN
+169,Chickpet,GEN
+170,Basavanagudi,GEN
+171,Padmanaba Nagar,GEN
+172,B.T.M Layout,GEN
+173,Jayanagar,GEN
+174,Mahadevapura,SC
+175,Bommanahalli,GEN
+176,Bangalore South,GEN
+177,Anekal,SC
+178,Hosakote,GEN
+179,Devanahalli,SC
+180,Doddaballapur,GEN
+181,Nelamangala,SC
+182,Magadi,GEN
+183,Ramanagaram,GEN
+184,Kanakapura,GEN
+185,Channapatna,GEN
+186,Malavalli,SC
+187,Maddur,GEN
+188,Melukote,GEN
+189,Mandya,GEN
+190,Srirangapatna,GEN
+191,Nagamangala,GEN
+192,Krishnarajpet,GEN
+193,Shravanabelagola,GEN
+194,Arsikere,GEN
+195,Belur,GEN
+196,Hassan,GEN
+197,Holenarasipur,GEN
+198,Arkalgud,GEN
+199,Sakleshpur,SC
+200,Belthangady,GEN
+201,Moodabidri,GEN
+202,Mangalore City North,GEN
+203,Mangalore City South,GEN
+204,Mangalore,GEN
+205,Bantval,GEN
+206,Puttur,GEN
+207,Sullia,SC
+208,Madikeri,GEN
+209,Virajpet,GEN
+210,Piriyapatna,GEN
+211,Krishnarajanagara,GEN
+212,Hunsur,GEN
+213,Heggadadevankote,ST
+214,Nanjangud,SC
+215,Chamundeshwari,GEN
+216,Krishnaraja,GEN
+217,Chamaraja,GEN
+218,Narasimharaja,GEN
+219,Varuna,GEN
+220,T.Narasipur,SC
+221,Hanur,GEN
+222,Kollegal,SC
+223,Chamarajanagar,GEN
+224,Gundlupet,GEN

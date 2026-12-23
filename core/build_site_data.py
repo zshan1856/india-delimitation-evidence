@@ -45,14 +45,17 @@ for code,nm in sorted(NAMES.items(),key=lambda x:json.load(open(f'{RE}/states/{x
     geo[code]={n:g for n,g in geo[code].items() if str(n) in est}   # a state estimated together with another (Andhra Pradesh and Telangana) keeps only its own seats
     allg=unary_union([g for v in geo[code].values() for g in v]); minx,miny,maxx,maxy=allg.bounds
     k=(math.cos(math.radians((miny+maxy)/2)),); tol=0.004 if (maxx-minx)<8 else 0.01
+    _of=f'{RE}/states/{code}/order_seats_2008.csv'
+    order={int(r['seat']):r for r in csv.DictReader(open(_of))} if os.path.exists(_of) else {}
     seats=[]
     for no,gl in sorted(geo[code].items()):
         e=est.get(str(no)); l=lan.get(str(no))
         if not e: continue
-        tags=re.search(r'\((SC|ST)',meta[(code,no)]['AC_NAME'].upper())
+        tags=re.search(r'\((SC|ST)(\)|$)',meta[(code,no)]['AC_NAME'].upper().strip())
+        od=order.get(no)   # the order's own name and SC/ST tag, where we have its text (states/<code>/order_seats_2008.csv)
         langs=[(h,float(v)) for h,v in l.items() if h not in('seat','name','all_other_mother_tongues_pct') and float(v)>=1] if l else []
         langs=sorted(langs,key=lambda x:-x[1])[:4]
-        seats.append(dict(n=no,name=meta[(code,no)]['AC_NAME'].strip(),res=tags.group(1) if tags else '',d=paths(unary_union(gl),k,tol),
+        seats.append(dict(n=no,name=od['name'] if od else meta[(code,no)]['AC_NAME'].strip(),res=(od['reserved'] if od['reserved']!='GEN' else '') if od else (tags.group(1) if tags else ''),d=paths(unary_union(gl),k,tol),
           people=int(float(e['people_est'])),urban=float(e['urban_pct']),sc=float(e['sc_pct']),st=float(e['st_pct']),
           hindu=float(e['hindu_pct']) if has_rel else None,muslim=float(e['muslim_pct']) if has_rel else None,christian=float(e['christian_pct']) if has_rel else None,other=float(e['other_pct']) if has_rel else None,
           covers=e.get('covers_seats',''),langs=langs))

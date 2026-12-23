@@ -1,0 +1,201 @@
+seat,name,reserved
+1,Sadulshahar,GEN
+2,Ganganagar,GEN
+3,Karanpur,GEN
+4,Suratgarh,GEN
+5,Raisinghnagar,SC
+6,Anupgarh,SC
+7,Sangaria,GEN
+8,Hanumangarh,GEN
+9,Pilibanga,SC
+10,Nohar,GEN
+11,Bhadra,GEN
+12,Khajuwala,SC
+13,Bikaner West,GEN
+14,Bikaner East,GEN
+15,Kolayat,GEN
+16,Lunkaransar,GEN
+17,Dungargarh,GEN
+18,Nokha,GEN
+19,Sadulpur,GEN
+20,Taranagar,GEN
+21,Sardarshahar,GEN
+22,Churu,GEN
+23,Ratangarh,GEN
+24,Sujangarh,SC
+25,Pilani,SC
+26,Surajgarh,GEN
+27,Jhunjhunu,GEN
+28,Mandawa,GEN
+29,Nawalgarh,GEN
+30,Udaipurwati,GEN
+31,Khetri,GEN
+32,Fatehpur,GEN
+33,Lachhmangarh,GEN
+34,Dhod,SC
+35,Sikar,GEN
+36,Danta Ramgarh,GEN
+37,Khandela,GEN
+38,Neema Ka Thana,GEN
+39,Srimadhopur,GEN
+40,Kotputli,GEN
+41,Viratnagar,GEN
+42,Shahpura,GEN
+43,Chomu,GEN
+44,Phulera,GEN
+45,Dudu,SC
+46,Jhotwara,GEN
+47,Amber,GEN
+48,Jamwa Ramgarh,ST
+49,Hawa Mahal,GEN
+50,Vidhyadhar Nagar,GEN
+51,Civil Lines,GEN
+52,Kishan Pole,GEN
+53,Adarsh Nagar,GEN
+54,Malviya Nagar,GEN
+55,Sanganer,GEN
+56,Bagru,SC
+57,Bassi,ST
+58,Chaksu,SC
+59,Tijara,GEN
+60,Kishangarh Bas,GEN
+61,Mundawar,GEN
+62,Behror,GEN
+63,Bansur,GEN
+64,Thanagazi,GEN
+65,Alwar Rural,SC
+66,Alwar Urban,GEN
+67,Ramgarh,GEN
+68,Rajgarh-Laxmangarh,ST
+69,Kathumar,SC
+70,Kaman,GEN
+71,Nagar,GEN
+72,Deeg-Kumher,GEN
+73,Bharatpur,GEN
+74,Nadbai,GEN
+75,Weir,SC
+76,Bayana,SC
+77,Baseri,SC
+78,Bari,GEN
+79,Dholpur,GEN
+80,Rajakhera,GEN
+81,Todabhim,ST
+82,Hindaun,SC
+83,Karauli,GEN
+84,Sapotra,ST
+85,Bandikui,GEN
+86,Mahuwa,GEN
+87,Sikrai,SC
+88,Dausa,GEN
+89,Lalsot,ST
+90,Gangapur,GEN
+91,Bamanwas,ST
+92,Sawai Madhopur,GEN
+93,Khandar,SC
+94,Malpura,GEN
+95,Niwai,SC
+96,Tonk,GEN
+97,Deoli-Uniara,GEN
+98,Kishangarh,GEN
+99,Pushkar,GEN
+100,Ajmer North,GEN
+101,Ajmer South,SC
+102,Nasirabad,GEN
+103,Beawar,GEN
+104,Masuda,GEN
+105,Kekri,GEN
+106,Ladnun,GEN
+107,Deedwana,GEN
+108,Jayal,SC
+109,Nagaur,GEN
+110,Khinwsar,GEN
+111,Merta,SC
+112,Degana,GEN
+113,Makrana,GEN
+114,Parbatsar,GEN
+115,Nawan,GEN
+116,Jaitaran,GEN
+117,Sojat,SC
+118,Pali,GEN
+119,Marwar Junction,GEN
+120,Bali,GEN
+121,Sumerpur,GEN
+122,Phalodi,GEN
+123,Lohawat,GEN
+124,Shergarh,GEN
+125,Osian,GEN
+126,Bhopalgarh,SC
+127,Sardarpura,GEN
+128,Jodhpur,GEN
+129,Soorsagar,GEN
+130,Luni,GEN
+131,Bilara,SC
+132,Jaisalmer,GEN
+133,Pokaran,GEN
+134,Sheo,GEN
+135,Barmer,GEN
+136,Baytoo,GEN
+137,Pachpadra,GEN
+138,Siwana,GEN
+139,Gudha Malani,GEN
+140,Chohtan,SC
+141,Ahore,GEN
+142,Jalore,SC
+143,Bhinmal,GEN
+144,Sanchore,GEN
+145,Raniwara,GEN
+146,Sirohi,GEN
+147,Pindwara Abu,ST
+148,Reodar,SC
+149,Gogunda,ST
+150,Jhadol,ST
+151,Kherwara,ST
+152,Udaipur Rural,ST
+153,Udaipur,GEN
+154,Mavli,GEN
+155,Vallabhnagar,GEN
+156,Salumber,ST
+157,Dhariawad,ST
+158,Dungarpur,ST
+159,Aspur,ST
+160,Sagwara,ST
+161,Chorasi,ST
+162,Ghatol,ST
+163,Garhi,ST
+164,Banswara,ST
+165,Bagidora,ST
+166,Kushalgarh,ST
+167,Kapasan,SC
+168,Begun,GEN
+169,Chittorgarh,GEN
+170,Nimbahera,GEN
+171,Bari Sadri,GEN
+172,Pratapgarh,ST
+173,Bhim,GEN
+174,Kumbhalgarh,GEN
+175,Rajsamand,GEN
+176,Nathdwara,GEN
+177,Asind,GEN
+178,Mandal,GEN
+179,Sahara,GEN
+180,Bhilwara,GEN
+181,Shahpura,SC
+182,Jahazpur,GEN
+183,Mandalgarh,GEN
+184,Hindoli,GEN
+185,Keshoraipatan,SC
+186,Bundi,GEN
+187,Pipalda,GEN
+188,Sangod,GEN
+189,Kota North,GEN
+190,Kota South,GEN
+191,Ladpura,GEN
+192,Ramganj Mandi,SC
+193,Anta,GEN
+194,Kishanganj,ST
+195,Baran-Atru,SC
+196,Chhabra,GEN
+197,Dag,SC
+198,Jhalrapatan,GEN
+199,Khanpur,GEN
+200,Manohar Thana,GEN

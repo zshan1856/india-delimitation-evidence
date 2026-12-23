@@ -1,0 +1,176 @@
+seat,name,reserved
+120,Ichchapuram,GEN
+121,Palasa,GEN
+122,Tekkali,GEN
+123,Pathapatnam,GEN
+124,Srikakulam,GEN
+125,Amadalavalasa,GEN
+126,Etcherla,GEN
+127,Narasannapeta,GEN
+128,Rajam,SC
+129,Palakonda,ST
+130,Kurupam,ST
+131,Parvathipuram,SC
+132,Salur,ST
+133,Bobbili,GEN
+134,Cheepurupalli,GEN
+135,Gajapathinagaram,GEN
+136,Nellimarla,GEN
+137,Vizianagaram,GEN
+138,Srungavarapukota,GEN
+139,Bhimili,GEN
+140,Visakhapatnam East,GEN
+141,Visakhapatnam South,GEN
+142,Visakhapatnam North,GEN
+143,Visakhapatnam West,GEN
+144,Gajuwaka,GEN
+145,Chodavaram,GEN
+146,Madugula,GEN
+147,Araku Valley,ST
+148,Paderu,ST
+149,Anakapalle,GEN
+150,Pendurthi,GEN
+151,Yelamanchili,GEN
+152,Payakaraopet,SC
+153,Narsipatnam,GEN
+154,Tuni,GEN
+155,Prathipadu,GEN
+156,Pithapuram,GEN
+157,Kakinada Rural,GEN
+158,Peddapuram,GEN
+159,Anaparthy,GEN
+160,Kakinada City,GEN
+161,Ramachandrapuram,GEN
+162,Mummidivaram,GEN
+163,Amalapuram,SC
+164,Razole,SC
+165,Gannavaram,SC
+166,Kothapeta,GEN
+167,Mandapeta,GEN
+168,Rajanagaram,GEN
+169,Rajahmundry City,GEN
+170,Rajahmundry Rural,GEN
+171,Jaggampeta,GEN
+172,Rampachodavaram,ST
+173,Kovvur,SC
+174,Nidadavole,GEN
+175,Achanta,GEN
+176,Palacole,GEN
+177,Narasapuram,GEN
+178,Bhimavaram,GEN
+179,Undi,GEN
+180,Tanuku,GEN
+181,Tadepalligudem,GEN
+182,Unguturu,GEN
+183,Denduluru,GEN
+184,Eluru,GEN
+185,Gopalapuram,SC
+186,Polavaram,ST
+187,Chintalapudi,SC
+188,Tiruvuru,SC
+189,Nuzvid,GEN
+190,Gannavaram,GEN
+191,Gudivada,GEN
+192,Kaikalur,GEN
+193,Pedana,GEN
+194,Machilipatnam,GEN
+195,Avanigadda,GEN
+196,Pamarru,SC
+197,Penamaluru,GEN
+198,Vijayawada West,GEN
+199,Vijayawada Central,GEN
+200,Vijayawada East,GEN
+201,Mylavaram,GEN
+202,Nandigama,SC
+203,Jaggayyapeta,GEN
+204,Pedakurapadu,GEN
+205,Tadikonda,SC
+206,Mangalagiri,GEN
+207,Ponnuru,GEN
+208,Vemuru,SC
+209,Repalle,GEN
+210,Tenali,GEN
+211,Bapatla,GEN
+212,Prathipadu,SC
+213,Guntur West,GEN
+214,Guntur East,GEN
+215,Chilakaluripet,GEN
+216,Narasaraopet,GEN
+217,Sattenapalle,GEN
+218,Vinukonda,GEN
+219,Gurajala,GEN
+220,Macherla,GEN
+221,Yerragondapalem,SC
+222,Darsi,GEN
+223,Parchur,GEN
+224,Addanki,GEN
+225,Chirala,GEN
+226,Santhanuthalapadu,SC
+227,Ongole,GEN
+228,Kandukur,GEN
+229,Kondapi,SC
+230,Markapuram,GEN
+231,Giddalur,GEN
+232,Kanigiri,GEN
+233,Kavali,GEN
+234,Atmakur,GEN
+235,Kovur,GEN
+236,Nellore City,GEN
+237,Nellore Rural,GEN
+238,Sarvepalli,GEN
+239,Gudur,SC
+240,Sullurpeta,SC
+241,Venkatagiri,GEN
+242,Udayagiri,GEN
+243,Badvel,SC
+244,Rajampet,GEN
+245,Kadapa,GEN
+246,Kodur,SC
+247,Rayachoti,GEN
+248,Pulivendla,GEN
+249,Kamalapuram,GEN
+250,Jammalamadugu,GEN
+251,Proddatur,GEN
+252,Mydukur,GEN
+253,Allagadda,GEN
+254,Srisailam,GEN
+255,Nandikotkur,SC
+256,Kurnool,GEN
+257,Panyam,GEN
+258,Nandyal,GEN
+259,Banaganapalle,GEN
+260,Dhone,GEN
+261,Pattikonda,GEN
+262,Kodumur,SC
+263,Yemmiganur,GEN
+264,Mantralayam,GEN
+265,Adoni,GEN
+266,Alur,GEN
+267,Rayadurg,GEN
+268,Uravakonda,GEN
+269,Guntakal,GEN
+270,Tadpatri,GEN
+271,Singanamala,SC
+272,Anantapur Urban,GEN
+273,Kalyandurg,GEN
+274,Raptadu,GEN
+275,Madakasira,SC
+276,Hindupur,GEN
+277,Penukonda,GEN
+278,Puttaparthi,GEN
+279,Dharmavaram,GEN
+280,Kadiri,GEN
+281,Thamballapalle,GEN
+282,Pileru,GEN
+283,Madanapalle,GEN
+284,Punganur,GEN
+285,Chandragiri,GEN
+286,Tirupati,GEN
+287,Srikalahasti,GEN
+288,Satyavedu,SC
+289,Nagari,GEN
+290,Gangadhara Nellore,SC
+291,Chittoor,GEN
+292,Puthalapattu,SC
+293,Palamaner,GEN
+294,Kuppam,GEN
