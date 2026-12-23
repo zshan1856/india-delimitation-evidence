@@ -92,4 +92,18 @@ Things to know:
 - Uttar Pradesh: seats 349-403 were not read (the fetch cut off), and Lucknow, Kanpur, Agra, Allahabad and other city seats are ward-based. The tehsils that the order splits between several seats ("Sadar" tehsils such as Gorakhpur, Sultanpur, Pratapgarh; Saharanpur; Rampur Maniharan) show low agreement because the order lists them under only some of their seats, so those flags are mostly a limit of the method.
 - West Bengal: Kolkata and other municipality seats are not checkable; Midnapore block splits 47/46 between seats 228 and 236 on our outlines.
 - The unit lists come from a web fetch that summarised the order; treat each figure as a first pass and recheck against the Gazette.
-Not yet done: Haryana, Punjab, Himachal Pradesh, Uttarakhand, Chhattisgarh, Jharkhand, Assam (2023 order), the north-east states, Delhi, Goa, Puducherry, and Uttar Pradesh seats 349-403.
+
+## Update, 24 Dec 2026 (third batch): Haryana, Punjab, Himachal Pradesh, Uttarakhand, Chhattisgarh, Goa, and Uttar Pradesh completed
+| State | Units matched / not matched | Rural people in a listed seat | Median seat | Seats under 90% / under 70% |
+|---|---|---|---|---|
+| Punjab | 60 / 17 | 95.8% | 97.0% | 7 / 0 (of 88) |
+| Chhattisgarh | 97 / 51 | 95.3% | 97.7% | 5 / 1 (of 78) |
+| Haryana | 58 / 16 | 95.0% | 96.9% | 10 / 1 (of 76) |
+| Goa | 11 / 0 | 93.4% | 98.5% | 1 / 1 (of 12) |
+| Uttarakhand | 69 / 9 | 92.9% | 97.9% | 11 / 3 (of 65) |
+| Himachal Pradesh | 87 / 29 | 92.2% | 98.4% | 7 / 5 (of 62) |
+| Uttar Pradesh (all 403 seats read) | 287 / 25 | 93.1% | 96.4% | 53 / 18 (of 362) |
+
+Possible real differences to look at: Pangi (HP, order seat 2, outline seat 1), Shimla (HP, order seat 63, outline 64 and 62), Ghansali (Uttarakhand, order seat 12, outline seat 9), Kotdwara (order 41, outline 36). Seat 16 of Chhattisgarh (Maem) had no extent in the text we could read. Punjab, Haryana and Uttarakhand lists were read in one pass and look plausible but are unverified.
+
+Not checked, and why: Delhi and Puducherry (wards and communes, not sub-district units); Jharkhand, Arunachal Pradesh, Manipur and Nagaland (the order carries the older 1976 lists, which are in a different unit system from Census 2011); Tripura, Meghalaya, Mizoram and Sikkim (not read yet); Assam (the 2023 order is a separate document, checked in the Assam repo).
