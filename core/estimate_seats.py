@@ -1,0 +1,78 @@
+"""Seat-level estimate of Census 2011 population mix over the current DataMeet seat outlines (village join).
+Usage: estimate_seats.py STATE_CODE DATAMEET_STATE_NAME OUT_CSV  (env: CENSUS_DIR, SHRUG, DM_AC)
+Method: each SHRUG village polygon carries its Census village population, SC and ST counts and takes its
+sub-district's RURAL religion mix (C-01). Each town polygon takes its district's URBAN mix (town-level C-01 not
+available, flagged). People are split across seats by polygon area overlap. Estimates are ranges, not counts."""
+import sys,os,csv,json,collections
+import shapefile
+from shapely.geometry import shape
+from shapely.strtree import STRtree
+from shapely import make_valid
+import warnings; warnings.filterwarnings('ignore')
+from shapely.ops import transform,unary_union
+from pyproj import Transformer
+st,dm,out=sys.argv[1:4]
+CD=os.environ.get('CENSUS_DIR','/home/claude/census'); RE=os.environ.get('REPO','/home/claude/india-delimitation-evidence')
+SH=os.environ.get('SHRUG','/home/claude/dl.bd4rDm/data/shrug-village-pc11.geojsonl')
+AC=os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC')
+G=['hindu','muslim','christian','other']
+def grp(r): # total,hindu,muslim,christian,sikh,buddhist,jain,other,ns
+    t,h,m,c=r[0],r[1],r[2],r[3]; return [h,m,c,t-h-m-c]
+mix={}
+with open(RE+'/data/census2011/c01_religion_2011_subdistrict.csv') as f:
+    rd=csv.reader(f); next(rd)
+    for r in rd:
+        if r[0]!=st: continue
+        v=[int(x) for x in r[5:14]]
+        mix[(r[1],r[2],r[4])]=grp(v)
+def share(k):
+    g=mix.get(k); 
+    if not g: return None
+    t=sum(g); return [x/t for x in g]
+vil={};twn={}
+with open(CD+'/pca_village.csv') as f:
+    rd=csv.reader(f); next(rd)
+    for r in rd:
+        if r[0]==st and r[6]=='VILLAGE': vil[(r[1],r[2],r[3])]=(int(r[10]),int(r[16]),int(r[19]))
+with open(CD+'/pca_town.csv') as f:
+    rd=csv.reader(f); next(rd)
+    for r in rd:
+        if r[0]==st and r[6]=='TOWN' and r[8]=='Urban': twn[(r[1],r[2],r[3])]=(int(r[10]),int(r[16]),int(r[19]))
+T=Transformer.from_crs(4326,'+proj=aea +lat_1=12 +lat_2=28 +lat_0=20 +lon_0=78 +datum=WGS84 +units=m',always_xy=True).transform
+rd=shapefile.Reader(AC); F=[f[0] for f in rd.fields[1:]]
+by=collections.defaultdict(list); nm={}
+for sr in rd.iterShapeRecords():
+    a=dict(zip(F,sr.record))
+    if a['ST_NAME']==dm and a['AC_NO']>0: by[a['AC_NO']].append(make_valid(shape(sr.shape.__geo_interface__))); nm[a['AC_NO']]=a['AC_NAME']
+keys=sorted(by); seats=[transform(T,unary_union(by[k])) for k in keys]; tree=STRtree(seats)
+acc={k:dict(pop=0.0,sc=0.0,st=0.0,rel=[0.0]*4,rural=0.0,urban=0.0,fallback=0.0) for k in keys}
+used=collections.Counter(); lost=collections.Counter(); nomix=collections.Counter(); seen=set()
+with open(SH) as f:
+    for l in f:
+        if '"pc11_s_id": "%s"'%st not in l[:80]: continue
+        d=json.loads(l); p=d['properties']
+        k=(str(p['pc11_d_id']).zfill(3),str(p['pc11_sd_id']).zfill(5),str(p['pc11_tv_id']).zfill(6))
+        if k in vil: pop,sc,stt=vil[k]; kind='rural'; sh=share((k[0],k[1],'Rural'))
+        elif k in twn: pop,sc,stt=twn[k]; kind='urban'; sh=share((k[0],'00000','Urban'))
+        else: continue
+        seen.add((kind,k)); 
+        if sh is None: sh=share(('000','00000','Total')) or [0.25]*4; nomix[kind]+=1
+        g=make_valid(transform(T,shape(d['geometry'])))
+        if g.is_empty or g.area<=0: lost[kind]+=pop; continue
+        ar=g.area; tot=0.0; parts=[]
+        for j in tree.query(g,predicate='intersects'):
+            x=g.intersection(seats[j]).area
+            if x>0: parts.append((keys[j],x)); tot+=x
+        if tot<=0: lost[kind]+=pop; continue
+        for s,x in parts:
+            w=x/tot; a=acc[s]; a['pop']+=pop*w; a['sc']+=sc*w; a['st']+=stt*w; a[kind]+=pop*w
+            for i in range(4): a['rel'][i]+=pop*w*sh[i]
+        used[kind]+=pop
+cenpop={'rural':sum(v[0] for v in vil.values()),'urban':sum(v[0] for v in twn.values())}
+w=csv.writer(open(out,'w',newline=''))
+w.writerow(['seat','name','people_est','urban_pct','sc_pct','st_pct']+[g+'_pct' for g in G])
+for s in keys:
+    a=acc[s]; P=a['pop'] or 1
+    w.writerow([s,nm[s],round(a['pop']),round(100*a['urban']/P,1),round(100*a['sc']/P,1),round(100*a['st']/P,1)]+[round(100*x/sum(a['rel']),1) for x in a['rel']])
+print('rural people placed %.2f%% of census villages; urban placed %.2f%% of census towns'%(100*used['rural']/cenpop['rural'],100*used['urban']/max(cenpop['urban'],1)),
+      '| lost',dict(lost),'| used default mix',dict(nomix),'| seats',len(keys),'| total placed',round(sum(a['pop'] for a in acc.values())))
