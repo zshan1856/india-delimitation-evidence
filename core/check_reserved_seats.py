@@ -4,7 +4,9 @@ missing in the file, so a mismatch is a prompt to look, not proof."""
 import sys,re,collections,shapefile
 OFFICIAL={'BIHAR':(40,6,0),'GUJARAT':(26,2,4),'KARNATAKA':(28,5,2),'KERALA':(20,2,0),'MAHARASHTRA':(48,5,4),
   # wave 2 (same MEA table)
-  'UTTAR PRADESH':(80,17,0),'WEST BENGAL':(42,10,2),'TAMIL NADU':(39,7,0),'MADHYA PRADESH':(29,4,6),'RAJASTHAN':(25,4,3),'ORISSA':(21,3,5),'PUNJAB':(13,4,0),'CHHATTISGARH':(11,1,4),'HARYANA':(10,2,0),'DELHI':(7,1,0),'UTTARKHAND':(5,1,0),'HIMACHAL PRADESH':(4,1,0),'MEGHALAYA':(2,0,2),'TRIPURA':(2,0,1),'GOA':(2,0,0),'MIZORAM':(1,0,1),'SIKKIM':(1,0,0)}
+  'UTTAR PRADESH':(80,17,0),'WEST BENGAL':(42,10,2),'TAMIL NADU':(39,7,0),'MADHYA PRADESH':(29,4,6),'RAJASTHAN':(25,4,3),'ORISSA':(21,3,5),'PUNJAB':(13,4,0),'CHHATTISGARH':(11,1,4),'HARYANA':(10,2,0),'DELHI':(7,1,0),'UTTARKHAND':(5,1,0),'HIMACHAL PRADESH':(4,1,0),'MEGHALAYA':(2,0,2),'TRIPURA':(2,0,1),'GOA':(2,0,0),'MIZORAM':(1,0,1),'SIKKIM':(1,0,0),
+  # wave 3 (undivided Andhra Pradesh incl. Telangana)
+  'ANDHRA PRADESH':(42,7,3),'JHARKHAND':(14,1,5),'ARUNACHAL PRADESH':(2,0,0),'MANIPUR':(2,0,1),'NAGALAND':(1,0,0),'PUDUCHERRY':(1,0,0)}
 rd=shapefile.Reader(sys.argv[1]); F=[f[0] for f in rd.fields[1:]]
 pc=collections.defaultdict(dict)
 for r in rd.iterRecords():

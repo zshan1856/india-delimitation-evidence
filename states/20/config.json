@@ -1,0 +1,11 @@
+{
+ "state_code": "20",
+ "name": "Jharkhand",
+ "assembly_seats": 81,
+ "datameet_name": "JHARKHAND",
+ "status": "wave 3 draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
+ "range_religion": 25,
+ "range_sc_st": 15,
+ "notes": "Jharkhand: the 2008 order was nullified (section 10B), so the 1976-order maps still apply; this is the map now in force.",
+ "seats_in_outline_file": 81
+}

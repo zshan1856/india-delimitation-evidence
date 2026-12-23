@@ -1,0 +1,11 @@
+{
+ "state_code": "13",
+ "name": "Nagaland",
+ "assembly_seats": 60,
+ "datameet_name": "NAGALAND",
+ "status": "wave 3 draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
+ "range_religion": 10,
+ "range_sc_st": 20,
+ "notes": "The 2008 order did not cover Nagaland; the pre-2008 maps are still in force. Delimitation is pending.",
+ "seats_in_outline_file": 60
+}

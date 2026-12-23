@@ -12,7 +12,7 @@ for p,_ in procs: p.wait()
 b={r['seat']:r for r in csv.DictReader(open(base))}
 S=[{r['seat']:r for r in csv.DictReader(open(f))} for _,f in procs]
 REL=next(iter(b.values()))['muslim_pct']!=''
-G=['muslim','sc','hindu'] if REL else ['sc','st']
+G=['muslim','sc','st','hindu'] if REL else ['sc','st']
 w=csv.writer(open(out,'w',newline='')); w.writerow(['seat','name']+(['muslim_pct_base'] if REL else [])+['max_abs_change_'+g for g in G])
 D={g:[] for g in G}
 for k,r in b.items():

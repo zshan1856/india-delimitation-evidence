@@ -36,6 +36,7 @@ for code,nm in sorted(NAMES.items(),key=lambda x:json.load(open(f'{RE}/states/{x
     has_rel=cfg.get('range_religion') is not None
     _lf=f'{RE}/states/{code}/seat_languages_census2011_on_datameet_map.csv'
     lan={r['seat']:r for r in csv.DictReader(open(_lf))} if os.path.exists(_lf) else {}
+    geo[code]={n:g for n,g in geo[code].items() if str(n) in est}   # a state estimated together with another (Andhra Pradesh and Telangana) keeps only its own seats
     allg=unary_union([g for v in geo[code].values() for g in v]); minx,miny,maxx,maxy=allg.bounds
     k=(math.cos(math.radians((miny+maxy)/2)),); tol=0.004 if (maxx-minx)<8 else 0.01
     seats=[]

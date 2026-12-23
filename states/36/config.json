@@ -1,0 +1,11 @@
+{
+ "state_code": "36",
+ "name": "Telangana",
+ "assembly_seats": 119,
+ "datameet_name": "ANDHRA PRADESH",
+ "status": "wave 3 draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
+ "range_religion": 10,
+ "range_sc_st": 5,
+ "notes": "Census 2011 and the 2008 order are for undivided Andhra Pradesh (code 28, 294 seats). Split into Andhra Pradesh (175) and Telangana (119) by each seat's district in the outline file. Seats keep their 2008 numbers. In 2014 seven mandals of Khammam district moved to Andhra Pradesh; the outlines here do not show that.",
+ "seats_in_outline_file": 119
+}
