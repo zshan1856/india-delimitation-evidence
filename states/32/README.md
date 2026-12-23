@@ -1,4 +1,5 @@
 # Kerala (32) – first seat estimates (DRAFT, not released)
 Same method as Bihar (see `states/10/README.md`): `core/estimate_seats.py`, SHRUG village polygons plus Census 2011 village and town counts, sub-district rural religion mix and mother tongue, town-level mother tongue, district urban religion mix for towns.
 Files: `seat_estimates_census2011_on_datameet_map.csv` (people, urban, SC, ST, religion shares) and `seat_languages_census2011_on_datameet_map.csv` (mother-tongue shares).
-No error test run for this state yet. Do not use the Bihar range here without running `core/test_district_fallback.py 32` and a shift test.
+- Error tests (Kerala): giving a taluk the mix of the rest of its district misses by a weighted median of 8.1 points (Muslim), 7.6 (Hindu), 90th percentile 20.4 and 18.6 (only 63 units, so rough). Moving outlines 5 km changes a seat's shares by a median 2.8 (Muslim), 1.9 (SC), p90 7.7 and 3.4; the largest changes are at the coast and state edge. Working range, placeholder: about ±15 on religion shares (Kerala's religion mix changes sharply within districts), about ±5 on SC and ST.
+(`core/test_district_fallback.py`, `core/test_outline_shift.py`, `TEST_outline_shift_5km.csv`.) Placeholders until a seat-level check exists.
