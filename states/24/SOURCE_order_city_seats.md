@@ -1,0 +1,1 @@
+Source: Gujarat final delimitation order (2008), as reproduced by DeshGujarat, https://deshgujarat.com/2012/08/11/sharing-the-final-delimitation-order-of-gujarat-and-its-background/ (retrieved 23 Dec 2026). Ward numbers are the municipal corporations' numbers used in the order. Check against the Gazette original before use.

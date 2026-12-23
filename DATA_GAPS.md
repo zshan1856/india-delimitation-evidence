@@ -9,3 +9,4 @@
 - C-01 stops at sub-district: no village-level religion. Village polygons get their sub-district's rural mix (the Assam village-join method), with error ranges.
 - Kerala: town rows in the Population Finder town file sum to 18.07M but the state urban total is 15.93M; 98.83% of Kerala people placed. Cause not yet found (overlapping town rows?). Check before release.
 - Layout: one folder per state in `states/<code>/` holds config, estimates, tests and README.
+- Gujarat city seats: the order's ward lists are saved in states/24/order_city_seats_wards_2008.csv. They cannot yet be turned into seat estimates: Census 2011 numbers the Ahmedabad urban area in 63 wards and Surat in 107, while the order uses the corporations' 2008 numbering (Ahmedabad up to 43 plus one outgrowth ward, Surat up to 66). Needed: a ward-to-ward crosswalk or the corporations' 2008 ward boundaries.

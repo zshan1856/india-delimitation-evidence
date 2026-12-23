@@ -1,0 +1,22 @@
+seat,name,city,municipal_wards_in_order,extra
+44,Ellisbridge,Ahmedabad,"7,8,9,10",
+45,Naranpura,Ahmedabad,"11,12,13,14",
+46,Nikol,Ahmedabad,"31,34,35",
+47,Naroda,Ahmedabad,"23,24,27",plus Ahmedabad Cantonment
+48,Thakkarbapa Nagar,Ahmedabad,"22,25,26",
+49,Bapunagar,Ahmedabad,"21,28,29",
+50,Amraiwadi,Ahmedabad,"32,33,41",
+51,Dariapur,Ahmedabad,"2,3,4,16",
+52,Jamalpur-Khadia,Ahmedabad,"1,5,6,39",
+53,Maninagar,Ahmedabad,"36,37,43",
+54,Danilimda (SC),Ahmedabad,"30,38,40",plus villages Piplaj; Shahwadi; Saijpur-Gopalpur
+55,Sabarmati,Ahmedabad,15,plus villages Kali; Ranip; Chandlodiya
+56,Asarwa (SC),Ahmedabad,"17,18,19,20",plus Asarva (OG) ward 44
+160,Surat North,Surat,"4,6,7,29,31,32",
+161,Varachha Road,Surat,"28,43,44,45",
+162,Karanj,Surat,"36,46,47,48",
+163,Limbayat,Surat,"35,49,50,51,52",
+164,Udhna,Surat,"53,54,55,56,66",
+165,Majura,Surat,"13,33,34,37,57,58,59,60,61,62",
+166,Katargam,Surat,"38,39,40,41,42",
+167,Surat West,Surat,"14,15,16,17,18,19,20,21,22,23,24,25,26,27,63,64,65",
