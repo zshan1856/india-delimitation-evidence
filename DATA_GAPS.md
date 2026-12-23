@@ -27,3 +27,4 @@
 
 - Resolved 24 Dec: Bihar seats 199-202 now use Susewind 2014 shapes (patch in data/outlines/patches/); Bihar order-check score 94.6% to 95.4%. Seats 197, 198, 203, 209 and 210 changed slightly because they border the corrected area. Madhya Pradesh seat 94 is still open.
 - 24 Dec: checked Arunachal (circles, 88.7%), Manipur hills (81.1%), Nagaland seats 43-60 (villages, 71.2%) and Delhi fringe villages (89.7%). Not checkable: Manipur valley seats 1-39, Nagaland seats 1-42 (no village names kept), Delhi's ward seats (2001 ward and enumeration-block numbers, no polygons). See docs/ORDER_CHECKS.md.
+- Resolved 24 Dec: Madhya Pradesh seat 94 split (patch mp_94_95_102_split.geojson); seats 94, 95 and 102 now hold about 328,000, 333,000 and 313,000 people. MP seats 205-208 outlines are still missing.
