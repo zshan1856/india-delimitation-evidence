@@ -1,0 +1,195 @@
+seat,units_listed_in_order
+1,Sadulshahar;Ganganagar
+2,Ganganagar
+3,Karanpur;Padampur
+4,Suratgarh;Vijaynagar
+5,Raisinghnagar;Vijaynagar;Anupgarh
+6,Gharsana;Anupgarh
+7,Sangaria;Tibi
+8,Hanumangarh
+9,Pilibanga;Rawatsar;Hanumangarh
+10,Nohar;Rawatsar
+11,Bhadra;Nohar
+12,Khajuwala;Poogal;Chhatargarh;Bikaner
+13,Bikaner
+14,Bikaner
+15,Kolayat;Bikaner;Deshnoke
+16,Lunkaransar;Bikaner
+17,Dungargarh;Nokha
+18,Nokha
+19,Rajgarh
+20,Taranagar;Rajgarh;Sardarshahar
+21,Sardarshahar;Ratangarh
+22,Churu
+23,Ratangarh;Sujangarh;Chhapar
+24,Sujangarh;Bidasar
+25,Chirawa;Pilani;Sultana;Surajgarh
+26,Buhana;Chirawa;Surajgarh
+27,Jhunjhunu;Bagar;Chirawa;Sultana
+28,Jhunjhunu;Mandawa;Bisau
+29,Nawalgarh
+30,Udaipurwati
+31,Khetri
+32,Fatehpur
+33,Lachhmangarh
+34,Sikar;Danta Ramgarh;Losal
+35,Sikar
+36,Danta Ramgarh
+37,Srimadhopur;Khandela;Reengus
+38,Neem Ka Thana
+39,Srimadhopur;Neem Ka Thana
+40,Kotputli
+41,Viratnagar;Kotputli;Shahpura
+42,Shahpura;Chomu
+43,Chomu;Govindgarh;Kaladera;Khejroli
+44,Phulera;Sambhar;Renwal;Kishangarh Renwal;Narayana
+45,Mauzmabad;Phagi
+46,Jaipur;Jobner;Phulera
+47,Amber
+48,Jamwa Ramgarh
+55,Jaipur;Sanganer
+56,Sanganer;Bagru;Jaipur
+57,Bassi;Chaksu
+58,Chaksu;Phagi
+59,Tijara
+60,Kishangarh Bas;Kotkasim
+61,Mundawar;Behror
+62,Behror
+63,Bansur;Thanagazi
+64,Thanagazi;Rajgarh
+65,Alwar
+66,Alwar
+67,Ramgarh;Laxmangarh;Govindgarh
+68,Rajgarh;Laxmangarh
+69,Kathumar;Laxmangarh
+70,Kaman;Pahari
+71,Nagar;Deeg
+72,Kumher;Deeg
+73,Bharatpur
+74,Nadbai;Bharatpur;Rupbas
+75,Weir;Bayana
+76,Bayana;Rupbas
+77,Baseri;Bari
+78,Bari;Saipau
+79,Dholpur;Saipau
+80,Rajakhera;Dholpur
+81,Nadoti;Todabhim
+82,Hindaun;Todabhim
+83,Karauli;Hindaun
+84,Sapotra;Mandrail;Karauli
+85,Baswa;Bandikui
+86,Mahuwa;Baswa
+87,Sikrai;Dausa
+88,Dausa
+89,Lalsot
+90,Gangapur
+91,Bamanwas;Bonli
+92,Malarna Dungar;Sawai Madhopur
+93,Khandar;Choth Ka Barwara;Sawai Madhopur
+94,Malpura;Todaraisingh
+95,Niwai;Peeplu
+96,Tonk;Todaraisingh
+97,Deoli;Uniara
+98,Kishangarh;Sarwar
+99,Ajmer;Kishangarh
+100,Ajmer
+101,Ajmer
+102,Nasirabad;Pisangan
+103,Beawar
+104,Masuda;Bhinay
+105,Kekri;Sarwar
+106,Ladnun;Deedwana
+107,Deedwana
+108,Jayal;Nagaur
+109,Nagaur;Mundwa
+110,Khinwsar;Nagaur;Kuchera;Merta
+111,Merta
+112,Degana
+113,Makrana
+114,Parbatsar;Nawan;Kuchaman City
+115,Nawan;Kuchaman City;Maroth
+116,Jaitaran;Raipur
+117,Sojat;Raipur
+118,Pali;Rohat
+119,Marwar Junction;Desuri;Rani
+120,Bali;Desuri;Sadri
+121,Sumerpur;Pali
+122,Phalodi
+123,Phalodi;Osian;Shergarh
+124,Shergarh
+125,Osian
+126,Bhopalgarh;Jodhpur
+127,Jodhpur
+128,Jodhpur
+129,Jodhpur
+130,Luni;Mandor;Jodhpur
+131,Bilara;Jodhpur
+132,Jaisalmer;Fatehgarh
+133,Pokaran
+134,Sheo;Ramsar;Chohtan
+135,Barmer
+136,Baytoo;Pachpadra
+137,Pachpadra;Balotra
+138,Siwana;Gudha Malani
+139,Gudha Malani
+140,Chohtan
+141,Ahore;Jalore
+142,Sayla;Jalore
+143,Bagora;Bhinmal
+144,Sanchore
+145,Raniwara;Sanchore;Bhinmal
+146,Sirohi;Sheoganj
+147,Pindwara;Abu Road;Mount Abu
+148,Reodar;Abu Road;Mount Abu
+149,Gogunda;Kotra;Girwa
+150,Jhadol;Kotra
+151,Kherwara;Sarada
+152,Girwa;Udaipur
+153,Girwa;Udaipur
+154,Mavli;Girwa
+155,Vallabhnagar;Girwa
+156,Salumber;Sarada
+157,Dhariawad;Salumber
+158,Dungarpur;Genji
+159,Aspur;Dungarpur
+160,Sagwara
+161,Simalwara;Dungarpur
+162,Ghatol
+163,Garhi;Banswara
+164,Banswara
+165,Bagidora
+166,Kushalgarh
+167,Kapasan;Rashmi;Bhadesar
+168,Begun;Rawatbhata;Gangrar
+169,Chittorgarh;Gangrar;Bhadesar
+170,Nimbahera;Chhoti Sadri
+171,Bari Sadri;Dungla;Bhadesar;Pratapgarh
+172,Arnod;Pratapgarh
+173,Bhim;Deogarh
+174,Kumbhalgarh;Amet
+175,Rajsamand;Railmagra
+176,Nathdwara;Railmagra
+177,Asind;Hurda
+178,Mandal;Bhilwara
+179,Sahara;Raipur;Bhilwara
+180,Bhilwara
+181,Shahpura;Banera
+182,Jahazpur;Kotri
+183,Mandalgarh;Bijoliya;Kotri
+184,Hindoli;Nainwa
+185,Keshoraipatan;Indergarh;Nainwa
+186,Bundi
+187,Pipalda;Digod
+188,Sangod;Digod
+189,Ladpura;Kota
+190,Ladpura;Kota
+191,Ladpura;Kaithoon;Kota
+192,Ramganj Mandi;Ladpura
+193,Anta;Mangrol;Baran
+194,Kishanganj;Shahbad
+195,Atru;Baran
+196,Chhabra;Chhipabarod
+197,Pachpahar;Gangdhar
+198,Pirawa;Jhalrapatan;Jhalawar
+199,Khanpur;Jhalrapatan;Jhalawar
+200,Manohar Thana;Aklera;Jhalrapatan

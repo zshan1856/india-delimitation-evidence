@@ -1,0 +1,324 @@
+seat,units_listed_in_order
+1,Behat
+2,Nakur;Sarsawa;Chilkana Sultanpur
+3,Saharanpur
+4,Saharanpur
+5,Deoband
+6,Deoband;Rampur Maniharan
+7,Nakur;Ambehta;Gangoh;Titron;Deoband;Nanauta
+8,Kairana;Un;Jhinjhana
+9,Shamli;Garhipukhta;Thana Bhawan;Jalalabad;Kairana
+10,Shamli;Ailum;Banat;Kairana;Budhana
+11,Budhana
+12,Muzaffarnagar;Charthawal
+13,Muzaffarnagar;Purqazi
+14,Muzaffarnagar
+15,Jansath;Khatauli
+16,Jansath;Meerapur;Bhokerheri
+17,Najibabad;Sahanpur;Jalalabad
+18,Najibabad;Nagina
+19,Nagina;Barhapur;Dhampur;Afzalgarh
+20,Seohara;Dhampur;Sherkot
+21,Dhampur;Haldaur;Bijnor;Nehtaur
+22,Bijnor;Mandawar;Jhalu
+23,Phoona;Chandpur
+24,Phoona;Chandpur;Noorpur;Seohara;Sahaspur;Dhampur
+25,Thakurdwara;Moradabad;Kanth
+26,Thakurdwara;Moradabad
+27,Moradabad;Bhojpur Dharampur
+28,Moradabad
+29,Moradabad;Bilari;Kundarki
+30,Bilari;Chandausi
+31,Chandausi;Narauli;Bahjoi
+32,Sambhal;Chandausi
+33,Sambhal;Sirsi
+34,Suar;Tanda;Maswasi
+35,Suar;Rampur
+36,Bilaspur;Milak
+37,Rampur
+38,Shahabad;Milak
+39,Dhanaura
+40,Amroha;Hasanpur;Naugawan Sadat
+41,Amroha;Joya
+42,Hasanpur;Ujhari
+43,Meerut;Siwalkhas;Sardhana;Karnawal
+44,Sardhana;Daurala;Lawar;Mawana
+45,Mawana;Hastinapur;Parikshatgarh;Bahsooma
+46,Mawana;Kithore;Meerut;Kharkhauda
+50,Baraut;Doghat;Tikri;Chhaprauli
+51,Baraut;Baghpat
+52,Khekra;Baghpat;Aminagar Sarai;Agarwal Mandi
+53,Ghaziabad;Loni
+54,Modinagar;Muradnagar;Ghaziabad
+55,Loni;Ghaziabad
+57,Modinagar;Faridnagar;Patla;Niwari
+58,Hapur;Dhaulana;Ghaziabad;Dasna;Pilkhuwa
+59,Hapur;Babugarh
+60,Garhmukteshwar;Babugarh;Hapur
+61,Dadri;Noida
+62,Dadri;Gautam Buddh Nagar
+63,Jewar;Dankaur;Bilaspur
+64,Bulandshahr;Sikandrabad;Gulaothi
+65,Bulandshahr
+66,Syana
+67,Anupshahr;Jahangirabad;Bulandshahr
+68,Debai;Anupshahr
+69,Shikarpur;Anupshahr
+70,Khurja
+71,Khair;Gabhana
+72,Gabhana;Barauli;Koil;Harduaganj
+73,Atrauli
+74,Atrauli;Chharra;Koil;Jalali;Pilkhana;Kodiaganj;Vijaygarh
+75,Koil;Aligarh
+76,Aligarh
+77,Iglas;Koil
+78,Sasni;Hathras;Mendu
+79,Sadabad;Mursan;Hathras
+80,Sikandra Rao;Hathras
+81,Chhata;Kosi Kalan;Nandgaon;Chaumuhan;Barsana
+82,Chhata;Mant;Bajana
+83,Goverdhan;Mathura;Radhakund;Sonkh
+84,Mathura;Vrindaban
+85,Mant;Mathura;Mahaban;Baldev;Gokul;Farah
+86,Etmadpur;Agra
+90,Agra;Azizpur;Dhanauli;Nainana Jat
+91,Kiraoli
+92,Kheragarh
+93,Fatehabad
+94,Bah
+95,Tundla;Firozabad
+96,Jasrana
+97,Firozabad;Sukhmalpur Nizamabad
+98,Firozabad;Shikohabad
+99,Firozabad;Shikohabad;Sirsaganj
+100,Kasganj;Soron;Bilram
+101,Kasganj;Sahawar;Amanpur;Mohanpur;Patiyali
+102,Patiyali;Ganjdundwara;Sidhpura;Bhargain
+103,Aliganj
+104,Etah;Sakit
+105,Marhara;Nidholikalan;Etah
+106,Jalesar;Nidholikalan
+107,Mainpuri;Kuraoli;Jyoti Khuria
+108,Bhongaon;Bewar
+109,Bhongaon;Kusmara;Kishni;Mainpuri;Karhal
+110,Karhal;Mainpuri;Ghiror
+111,Gunnaur
+112,Bisauli;Mudia;Saidpur;Faizganj
+113,Sahaswan;Bilsi;Rudyan;Islamnagar
+114,Sahaswan;Ujhani;Kachhla;Bilsi
+115,Budaun;Kunwargaon;Wazirganj;Bisauli
+116,Kakrala;Budaun;Sakhanoo;Gulariya;Dataganj
+117,Dataganj;Alapur;Usawan;Usehat
+118,Baheri;Richha;Faridpur
+119,Meerganj
+120,Baheri;Bareilly;Rithora;Dhaura Tanda;Pipalsana Chaudhdhari;Shergarh;Devraniya
+121,Nawabganj
+122,Faridpur
+123,Bareilly;Aonla;Thiriya Nizabat Khan;Kargaina;Bisharatganj
+126,Aonla;Aliganj;Siroli
+127,Pilibhit;Gularia Bhindara;Jahanabad
+128,Pilibhit;Barkhera;Bisalpur;Neoria;Nyoria Husainpur
+129,Puranpur;Kalinagar
+130,Bisalpur;Bilsanda
+131,Tilhar;Jalalabad;Khudaganj;Katra
+132,Jalalabad;Allahganj
+133,Tilhar;Powayan
+134,Powayan;Khutar
+135,Shahjahanpur;Roza
+136,Shahjahanpur;Dadraul;Kant
+137,Palia;Gola Gokrannath
+138,Nighasan;Dhaurahra
+139,Gola Gokrannath;Mailani
+140,Sri Nagar;Lakhimpur
+141,Dhaurahra
+142,Lakhimpur;Oel Dhakhawa;Kheri
+143,Mohammdi;Lakhimpur
+144,Mohammdi;Barbar
+145,Maholi;Mishrikh;Sitapur
+146,Sitapur;Khairabad
+147,Hargaon;Sitapur;Laharpur
+148,Laharpur;Tambaur-Ahamadabad
+149,Biswan;Sidhauli
+150,Sevata;Biswan;Mahmoodabad
+151,Mahmoodabad;Paitepur
+152,Sidhauli
+153,Misrikh
+154,Sawayazpur
+155,Shahabad
+156,Hardoi
+157,Gopamau;Shahabad;Hardoi
+158,Sandi;Bilgram;Hardoi
+159,Bilgram;Mallanwan
+160,Balamau;Sandila;Beniganj;Kachhona
+161,Sandila
+162,Bangermau;Ganjmuradabad;Fatehpur Chaurasi;Safipur;Kursath;Ugu
+163,Safipur;Hasanganj;Rasoolabad;Haiderabad
+164,Mohan;Auras;Hasanganj;Nawabganj;Nyotini;Mohan NP
+165,Unnao;Gangaghat
+166,Bhagwantnagar;Bighapur;Harha
+167,Purwa;Bichhiya
+168,Malihabad;Kakori;Lucknow
+169,Bakshi Ka Talab;Lucknow
+170,Sarojini Nagar;Lucknow
+176,Mohanlalganj
+177,Maharajganj;Rae Bareli
+178,Tiloi
+179,Rae Bareli;Lalganj
+180,Rae Bareli
+181,Salon
+182,Lalganj;Dalmau
+183,Unchahar;Dalmau
+184,Musafirkhana;Gauriganj
+185,Gauriganj;Musafirkhana
+186,Amethi
+187,Sadar;Musafirkhana
+188,Sadar;Sultanpur
+189,Sadar;Kadipur
+190,Lambhua
+191,Kadipur;Dostpur
+192,Kaimganj;Shamsabad;Kampil
+193,Amritpur;Kaimganj;Farrukhabad
+194,Farrukhabad;Fatehgarh
+195,Farrukhabad;Mohammadabad;Kamalganj
+196,Chhibramau;Gursahayganj;Sikandarpur;Samdhan;Talgram
+197,Chhibramau;Saurikh;Tirwa;Tirwaganj
+198,Kannauj;Tirwa
+199,Jaswantnagar;Saifai;Bharthana;Etawah
+200,Etawah;Ekdil
+201,Chakarnagar;Bharthana;Bakewar;Lakhana
+202,Bidhuna;Achhalda
+203,Dibiyapur;Auraiya;Achhalda;Phaphund
+204,Auraiya;Ajitmal;Atsu
+205,Rasulabad;Derapur;Jhinjhak
+206,Akbarpur;Raniya;Rura;Shiwali
+207,Sikandra;Derapur
+208,Bhognipur;Akbarpur
+209,Bilhaur
+210,Bithoor;Ghatampur;Kanpur Sadar
+218,Ghatampur
+219,Madhaugarh;Konch;Nadigaon
+220,Kalpi;Jalaun;Kuthaund
+221,Orai;Konch;Jalaun
+222,Jhansi;Moth;Babina;Baragaon;Baruwa Sagar;Chirgaon
+224,Mauranipur;Tahrauli;Todi Fatehpur
+225,Garautha;Moth;Samthar
+226,Talbehat;Lalitpur
+227,Mehroni;Lalitpur;Pali
+228,Hamirpur;Maudaha
+229,Rath;Sarila;Maudaha
+230,Mahoba;Charkhari;Kharela
+231,Kulpahar;Charkhari
+232,Banda;Tindwari;Mataundh
+233,Baberu
+234,Naraini;Atarra;Oran
+235,Banda;Atarra;Naraini
+236,Karwi;Chitrakoot Dham
+237,Mau;Karwi;Manikpur Sarhat
+238,Bindki;Jahanabad;Kora Jahanabad
+239,Bindki;Fatehpur
+240,Fatehpur;Bahua
+241,Fatehpur
+242,Fatehpur;Khaga
+243,Khaga;Kishunpur
+244,Lalganj;Kunda
+245,Kunda;Lalganj
+246,Kunda;Manikpur
+247,Sadar;Lalganj
+248,Sadar;Patti;Pratapgarh;Katra Medniganj;Antu
+249,Patti
+250,Raniganj
+251,Sirathu
+252,Manjhanpur
+253,Chail
+254,Soraon
+255,Soraon;Phulpur
+256,Phulpur
+257,Handia;Phulpur
+258,Handia
+259,Meja
+260,Karachhana
+264,Bara;Karachhana
+265,Koraon;Meja
+266,Fatehpur
+267,Ram Nagar;Sirauligauspur;Fatehpur
+268,Nawabganj
+269,Haidergarh;Nawabganj
+270,Ram Sanehi Ghat;Sirauligauspur;Dariyabad
+271,Rudauli;Ram Sanehi Ghat
+272,Haidergarh
+273,Milkipur
+274,Sohawal;Bikapur
+275,Faizabad;Ayodhya
+276,Faizabad;Bikapur
+277,Akbarpur;Tanda
+278,Tanda
+279,Alapur
+280,Jalalpur
+281,Akbarpur
+282,Nanpara
+283,Nanpara
+284,Nanpara;Bahraich;Mahasi
+285,Mahasi
+286,Bahraich;Kaiserganj;Mahasi
+287,Bahraich;Kaiserganj
+288,Kaiserganj
+289,Bhinga
+290,Ekauna;Bhinga
+291,Balrampur;Tulsipur
+292,Tulsipur;Pachperwa
+293,Utraula
+294,Balrampur;Utraula
+295,Gonda
+296,Gonda
+297,Colonelganj;Gonda
+298,Colonelganj
+299,Tarabganj
+300,Mankapur;Tarabganj
+301,Mankapur
+302,Shohratgarh;Itwa
+303,Naugarh
+304,Bansi
+305,Itwa;Domariyaganj
+306,Domariyaganj;Bansi
+307,Harraiya
+308,Harraiya;Bhanpur
+309,Rudhauli;Bhanpur
+310,Basti Sadar
+311,Basti Sadar
+312,Menhdawal;Khalilabad
+313,Khalilabad
+314,Dhanghata
+315,Pharenda
+316,Nautanwa
+317,Nichlaul
+318,Maharajganj
+319,Maharajganj
+320,Caimpiyarganj;Sadar
+321,Sadar
+322,Sadar;Gorakhpur
+323,Sadar;Gorakhpur
+324,Sahajanwa;Khajani
+325,Khajani
+326,Chauri-Chaura
+327,Bansgaon
+328,Gola
+329,Padrauna
+330,Padrauna
+331,Tamkuhi Raj
+332,Tamkuhi Raj;Kasia
+333,Padrauna;Kasia;Kushinagar
+334,Hata
+335,Hata;Ramkola;Kaptanganj
+336,Rudrapur
+337,Deoria
+338,Deoria
+339,Deoria;Salempur
+340,Bhatpar Rani
+341,Salempur
+342,Barhaj;Deoria
+343,Burhanpur
+344,Sagri
+345,Sagri
+346,Azamgarh
+347,Azamgarh
+348,Nizamabad

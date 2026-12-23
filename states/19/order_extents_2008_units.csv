@@ -1,0 +1,259 @@
+seat,units_listed_in_order
+1,Haldibari;Mekliganj
+2,Mathabhanga-II;Mathabhanga;Mathabhanga-I
+3,Cooch Behar-II
+4,Cooch Behar;Cooch Behar-I
+5,Sitalkuchi;Mathabhanga-I
+6,Sitai;Dinhata-I
+7,Dinhata-II;Dinhata-I;Dinhata
+8,Cooch Behar-I;Tufanganj-I
+9,Tufanganj-II;Tufanganj;Tufanganj-I
+10,Kumargram;Alipurduar-II
+11,Kalchini;Alipurduar-II
+12,Alipurduar-I;Alipurduar;Alipurduar-II
+13,Falakata;Alipurduar-I
+14,Madarihat;Dhupguri
+15,Dhupguri
+16,Maynaguri
+17,Jalpaiguri
+18,Rajganj;Jalpaiguri
+19,Siliguri;Rajganj
+20,Mal
+21,Nagrakata;Matiali;Dhupguri
+22,Kalimpong-I;Kalimpong;Kalimpong-II;Gorubathan
+23,Darjeeling-Pulbazar;Darjeeling;Jorebunglow Sukiapokhri
+24,Jorebunglow Sukiapokhri;Mirik;Kurseong;Matigara;Rangli Rangliot
+25,Naxalbari;Matigara
+26,Siliguri
+27,Phansidewa;Kharibari
+28,Chopra;Islampur
+29,Islampur
+30,Goalpokhar-I
+31,Goalpokhar-II;Karandighi
+32,Karandighi
+33,Hemtabad;Raiganj
+34,Kaliaganj;Raiganj
+35,Raiganj
+36,Itahar
+37,Kushmandi;Gangarampur
+38,Kumarganj;Gangarampur
+39,Hilli;Balurghat
+40,Balurghat;Tapan
+41,Gangarampur;Tapan
+42,Harirampur;Banshihari
+43,Bamangola;Habibpur
+44,Gazole
+45,Chanchal-I;Harischandrapur-I
+46,Harischandrapur-II;Harischandrapur-I
+47,Chanchal-II;Ratua-II
+48,Ratua-I;Ratua-II
+49,Manikchak;English Bazar
+50,Maldaha;Old Maldaha;English Bazar;Habibpur
+51,English Bazar
+52,Kaliachak-II;Kaliachak-I
+53,Kaliachak-I
+54,Kaliachak-III
+55,Farakka;Samserganj
+56,Dhulian;Samserganj
+57,Suti-II;Suti-I
+58,Jangipur;Raghunathganj-I;Suti-I
+59,Raghunathganj-II;Suti-I;Lalgola
+60,Sagardighi
+61,Lalgola;Bhagawangola-I
+62,Bhagawangola-II;Bhagawangola-I
+63,Raninagar-I;Raninagar-II;Domkal
+64,Murshidabad Jiaganj;Jiaganj Azimganj;Murshidabad
+65,Nabagram;Baharampur
+66,Khargram;Burwan
+67,Burwan;Bharatpur-I
+68,Kandi;Baharampur
+69,Bharatpur-II;Bharatpur-I
+70,Beldanga-II;Beldanga-I
+71,Beldanga;Beldanga-I;Baharampur
+72,Baharampur
+73,Hariharpara;Baharampur
+74,Nowda;Beldanga-I
+75,Domkal
+76,Jalangi;Raninagar-II
+77,Karimpur-I;Karimpur-II
+78,Tehatta-I;Karimpur-II
+79,Tehatta-I;Tehatta-II;Nakashipara
+80,Kaliganj
+81,Nakashipara;Kaliganj
+82,Chapra
+83,Krishnanagar;Krishnanagar-I
+84,Nabadwip;Krishnanagar-I
+85,Krishnanagar-I;Krishnanagar-II
+86,Santipur
+87,Taherpur;Birnagar;Ranaghat;Ranaghat-I;Santipur
+88,Krishnaganj;Hanskhali
+89,Ranaghat-II;Hanskhali
+90,Ranaghat-II;Ranaghat-I;Cooper's Camp
+91,Chakdaha
+92,Chakdaha;Kalyani;Gayespur
+93,Haringhata;Chakdaha
+94,Bagda;Bangaon
+95,Bangaon
+96,Bangaon;Gaighata
+97,Gaighata;Habra-I;Gobardanga
+98,Swarupnagar;Baduria
+99,Baduria
+100,Habra-I;Habra
+101,Habra-II;Ashoknagar Kalyangarh
+102,Amdanga;Barasat-I
+118,Madhyamgram;Barasat-II;Barasat-I
+119,Barasat;Barasat-I
+120,Barasat-I;Deganga
+121,Barasat-II;Deganga;Haroa
+122,Minakhan;Haroa
+123,Sandeshkhali-I;Sandeshkhali-II
+124,Basirhat;Basirhat-I;Taki
+125,Hasnabad;Basirhat-II
+126,Hingalganj;Hasnabad;Sandeshkhali-II
+127,Gosaba;Basanti
+128,Basanti;Canning-II
+129,Kultali;Jaynagar-II
+130,Patharpratima
+131,Kakdwip;Namkhana
+132,Sagar;Namkhana
+133,Kulpi
+134,Mathurapur-II;Mathurapur-I
+135,Mandirbazar;Mathurapur-I
+136,Jaynagar Mazilpur;Jaynagar-II;Jaynagar-I
+137,Jaynagar-I;Baruipur
+138,Canning-I;Canning-II
+139,Canning-II;Bhangar-I
+140,Baruipur
+141,Magrahat-II
+142,Magrahat-I;Diamond Harbour-I
+143,Diamond Harbour-II;Diamond Harbour;Diamond Harbour-I
+144,Falta;Diamond Harbour-II
+145,Bishnupur-II;Budge Budge-II
+146,Bishnupur-I;Thakurpukur Mahestola
+147,Rajpur Sonarpur;Sonarpur
+148,Bhangar-II;Bhangar-I
+151,Rajpur Sonarpur;Sonarpur
+155,Maheshtala
+156,Budge Budge-I;Budge Budge;Pujali;Budge Budge-II
+173,Howrah;Sankrail
+174,Sankrail;Domjur
+175,Panchla;Jagatballavpur
+176,Uluberia;Uluberia-II
+177,Amta-I;Uluberia-II
+178,Uluberia-I;Shyampur-I
+179,Shyampur-I;Shyampur-II
+180,Bagnan-II;Bagnan-I
+181,Amta-II;Bagnan-I
+182,Udaynarayanpur;Amta-I
+183,Jagatballavpur;Domjur
+184,Bally Jagachha;Domjur
+185,Uttarpara-Kotrang;Konnagar;Sreerampur-Uttarpara
+186,Rishra;Sreerampur;Sreerampur-Uttarpara
+187,Baidyabati;Champdani;Sreerampur;Sreerampur-Uttarpara
+188,Singur;Chanditala-II
+189,Chandannagar;Bhadreswar
+190,Chunchura;Chunchura-Mogra;Polba Dadpur
+191,Balagarh;Chunchura-Mogra
+192,Pandua
+193,Polba Dadpur;Chunchura-Mogra;Bansberia
+194,Chanditala-I;Chanditala-II
+195,Jangipara;Chanditala-I
+196,Haripal;Singur
+197,Dhanekhali;Polba-Dadpur
+198,Tarakeswar;Dhanekhali
+199,Pursurah;Khanakul-I;Arambag
+200,Arambag
+201,Goghat-I;Goghat-II
+202,Khanakul-II;Khanakul-I
+203,Sahid Matangini;Tamluk
+204,Panskura-II
+205,Panskura-I
+206,Moyna;Tamluk
+207,Nanda Kumar;Tamluk
+208,Mahisadal;Haldia
+209,Sutahata;Haldia
+210,Nandigram-I;Nandigram-II
+211,Chandipur;Bhagawanpur-I
+212,Patashpur-I;Patashpur-II
+213,Kanthi-II;Kanthi-III;Egra-II
+214,Bhagawanpur-I;Bhagawanpur-II;Patashpur-II
+215,Khejuri-I;Khejuri-II;Bhagawanpur-II
+216,Kanthi-I;Kanthi;Kanthi-III
+217,Ramnagar-I;Ramnagar-II
+218,Egra-I;Egra;Egra-II
+219,Dantan-II;Mohanpur;Dantan-I
+220,Nayagram;Gopiballavpur-I;Gopiballavpur-II
+221,Gopiballavpur-II;Jhargram;Sankrail
+222,Jhargram;Binpur-I
+223,Keshiary;Dantan-I
+224,Kharagpur;Kharagpur-I
+225,Narayangarh
+226,Sabang;Pingla
+227,Pingla;Kharagpur-II
+228,Kharagpur-I;Midnapore
+229,Debra
+230,Daspur-II;Daspur-I
+231,Ghatal;Kharar;Daspur-I
+232,Chandrakona-I;Ramjibanpur;Kshirpai;Chandrakona-II;Daspur-I;Chandrakona
+233,Garbeta-I;Garbeta-II
+234,Garbeta-II;Salbani;Garbeta-III
+235,Keshpur
+236,Medinipur;Salbani
+237,Binpur-II;Jamboni
+238,Barabazar;Manbazar-II;Bundwan
+239,Balarampur;Purulia-I;Arsha
+240,Jhalda-I;Jhalda;Baghmundi;Arsha
+241,Jhalda-II;Jaipur;Arsha
+242,Purulia-II;Purulia;Purulia-I
+243,Manbazar-I;Puncha;Hura
+244,Kashipur;Hura
+245,Para;Raghunathpur-II
+246,Raghunathpur-I;Raghunathpur;Neturia;Santuri
+247,Saltora;Mejhia;Gangajalghati
+248,Chatna;Indpur
+249,Ranibandh;Hirbandh;Khatra
+250,Raipur;Sarenga
+251,Taldangra;Indpur;Simlapal
+252,Bankura-I;Bankura;Bankura-II
+253,Gangajalghati;Barjora
+254,Onda;Bankura-II
+255,Bishnupur;Taldangra
+256,Kotulpur;Jaypur
+257,Indus;Patrasayer;Kotulpur
+258,Sonamukhi;Patrasayer
+259,Khandaghosh;Galsi-II
+260,Bardhaman
+261,Raina-II;Raina-I
+262,Jamalpur;Raina-I
+263,Manteswar;Memari-II
+264,Kalna-II;Kalna;Kalna-I
+265,Memari-II;Memari;Memari-I
+266,Bardhaman-II;Bardhaman-I
+267,Bhatar;Bardhaman-I
+268,Kalna-I;Purbasthali-I
+269,Purbasthali-II;Purbasthali-I;Manteswar
+270,Katwa;Dainhat;Katwa-II;Katwa-I
+271,Ketugram-I;Ketugram-II;Katwa-I
+272,Mangalkot;Katwa-I
+273,Ausgram-I;Ausgram-II;Guskara
+274,Galsi-I;Galsi-II;Kanksa
+275,Pandabeswar;Faridpur Durgapur
+276,Durgapur;Kanksa
+277,Durgapur
+278,Ondal;Raniganj
+279,Jamuria;Raniganj
+280,Asansol;Raniganj
+281,Asansol
+282,Kulti
+283,Barabani;Salanpur
+284,Khoyrasol;Dubrajpur
+285,Suri-I;Suri;Rajnagar;Dubrajpur
+286,Illambazar;Bolpur;Bolpur Sriniketan
+287,Nanoor;Bolpur Sriniketan
+288,Labpur;Sainthia
+289,Sainthia;Mohammadbazar;Suri-II
+290,Mayureswar-I;Mayureswar-II
+291,Rampurhat-I;Rampurhat;Mohammadbazar
+292,Rampurhat-II;Nalhati-II
+293,Nalhati-I;Murarai-II
+294,Murarai-I;Murarai-II

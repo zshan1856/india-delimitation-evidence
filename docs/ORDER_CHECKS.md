@@ -72,3 +72,24 @@ Same method as Andhra Pradesh and Telangana, now with the general script `core/c
 What the gaps mostly are: spelling differences between the order and Census (Chikodi/Chikkodi, Chitapur/Chittapur, Homnabad/Humnabad, Tirupattur/Tirupathur) that our name match handles only when close enough; units that several seats share; and outline edges cutting through whole units. Odisha is the weakest check because the order lists many blocks while Census sub-districts are tahasils, so half the units could not be matched. A few cases that look real and are worth checking by hand: Kuthalam (Tamil Nadu, order seat 161, outline puts 82% in seat 162), Kamuthi (order seat 209, 73% in seat 212), Tirupathur (order seat 50, 53% in seat 49), Mundargi (Karnataka, order seat 65, 58% in seat 67), Balangir (Odisha, order seat 68, 70% in seat 66).
 
 Not covered: city and ward seats (Bengaluru, Mumbai, Chennai, Ahmedabad, Surat, Vadodara and others), because the order lists wards. Not in the files: Tamil Nadu seat 71 and the start of 212 (the fetch cut off); Gujarat city seats. The unit lists come from a web fetch that summarised the order, so a few lines may be wrong; every figure here should be rechecked against the Gazette. Still to do: Bihar, Kerala, Madhya Pradesh, Rajasthan, Uttar Pradesh, West Bengal and the smaller states.
+
+## Update, 24 Dec 2026 (second batch): Bihar, Kerala, Rajasthan, Madhya Pradesh, West Bengal, Uttar Pradesh
+Same method and script as above (`core/check_extents_subdistricts.py`; files `order_extents_2008_units.csv` and `extent_check_units.csv` in each state folder).
+
+| State | Units matched / not matched | Rural people in a listed seat | Median seat | Seats under 90% / under 70% |
+|---|---|---|---|---|
+| Kerala (taluks) | 61 / 2 | 98.6% | 99.2% | 2 / 1 (of 116) |
+| West Bengal (blocks) | 326 / 15 | 94.6% | 96.3% | 35 / 6 (of 242) |
+| Bihar (blocks) | 492 / 42 | 94.6% | 96.2% | 21 / 7 (of 232) |
+| Rajasthan (tehsils) | 227 / 16 | 94.9% | 96.2% | 24 / 1 (of 179) |
+| Madhya Pradesh (tehsils) | 258 / 84 | 93.0% | 96.0% | 32 / 8 (of 191) |
+| Uttar Pradesh (tehsils), seats 1-348 only | 250 / 62 | 92.8% | 96.4% | 47 / 19 (of 313) |
+
+Things to know:
+- Kerala is a weak test: the order lists whole taluks and many seats share one taluk, so almost any outline passes.
+- Bihar seats 199-202 (Brahampur, Buxar, Dumraon, Rajpur) disagree as a block: Simri, Kesath, Chausa, Chaugain and Itarhi all land one seat away from where the extracted order text puts them. This looks like a shift in how the order lines were read for these four seats, not a mistake in the outlines, but it needs the Gazette to settle.
+- Madhya Pradesh: Sihora (order seat 102, outline 94) and Majholi (order seat 95, outline 94) look like the same kind of misreading around seats 91-102. MP seats 205-208 have no outline, so they are not in the check.
+- Uttar Pradesh: seats 349-403 were not read (the fetch cut off), and Lucknow, Kanpur, Agra, Allahabad and other city seats are ward-based. The tehsils that the order splits between several seats ("Sadar" tehsils such as Gorakhpur, Sultanpur, Pratapgarh; Saharanpur; Rampur Maniharan) show low agreement because the order lists them under only some of their seats, so those flags are mostly a limit of the method.
+- West Bengal: Kolkata and other municipality seats are not checkable; Midnapore block splits 47/46 between seats 228 and 236 on our outlines.
+- The unit lists come from a web fetch that summarised the order; treat each figure as a first pass and recheck against the Gazette.
+Not yet done: Haryana, Punjab, Himachal Pradesh, Uttarakhand, Chhattisgarh, Jharkhand, Assam (2023 order), the north-east states, Delhi, Goa, Puducherry, and Uttar Pradesh seats 349-403.
