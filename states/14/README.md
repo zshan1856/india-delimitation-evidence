@@ -8,4 +8,5 @@ Files: `seat_estimates_census2011_on_datameet_map.csv`, `seat_languages_census20
 - Working ranges, placeholders not confidence intervals: about ±45 on religion shares, about ±50 on SC and ST shares (the larger of the tests, rounded up to 5; capped at 50).
 - Outer Manipur's ST tag is missing from the seat name in the outline file; the official count (1 ST Lok Sabha seat) is matched by hand.
 - Maps from before the 2008 order, still in force (the 2008 order did not cover this state).
+- Imphal valley seats are unreliable: they are tiny (Khetrigao is 14 km2) and the Imphal town shape is spread evenly over them, so Khetrigao (about 1,900 people) and Thongju (about 2,100) come out far too small and Patsoi (about 259,000) too large. The explorer shows its size caution on them. The state total is right.
 - Not yet checked: seat-by-seat match with the order. Lok Sabha seat and SC/ST counts match (docs/ORDER_CHECKS.md).
