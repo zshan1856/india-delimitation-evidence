@@ -25,6 +25,11 @@ for _f in sorted(glob.glob(RE+'/states/*/config.json')):   # states whose outlin
         for ft in json.load(open(RE+'/'+_c['outline_file']))['features']:
             pr=ft['properties']; geo[_c['state_code']][pr['AC_NO']].append(make_valid(shape(ft['geometry'])))
             meta[(_c['state_code'],pr['AC_NO'])]=dict(AC_NAME=pr['AC_NAME']+(' ('+pr['RESERVED']+')' if pr.get('RESERVED') in('SC','ST') else ''))
+for _pf in sorted(glob.glob(RE+'/data/outlines/patches/*.geojson')):   # per-seat patches, see data/outlines/SOURCE.md
+    for _ft in json.load(open(_pf))['features']:
+        _p=_ft['properties']
+        for _code,_nm in NAMES.items():
+            if _nm==_p['ST_NAME'] and (_code,_p['AC_NO']) in meta: geo[_code][_p['AC_NO']]=[make_valid(shape(_ft['geometry']))]
 def paths(g,k,tol):
     g=g.simplify(tol,preserve_topology=True); out=[]
     polys=[g] if g.geom_type=='Polygon' else [p for p in getattr(g,'geoms',[]) if p.geom_type=='Polygon']

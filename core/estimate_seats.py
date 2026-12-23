@@ -78,6 +78,11 @@ def outlines():
 by=collections.defaultdict(list); nm={}
 for a,gj in outlines():
     if a['ST_NAME']==dm and a['AC_NO']>0: by[a['AC_NO']].append(make_valid(shape(gj))); nm[a['AC_NO']]=a['AC_NAME']
+import glob   # per-seat outline patches (data/outlines/patches/*.geojson): a listed seat's shape replaces the base layer's, see data/outlines/SOURCE.md
+for _pf in sorted(glob.glob(os.path.join(os.environ.get('REPO','.'),'data/outlines/patches/*.geojson'))):
+    for _ft in json.load(open(_pf))['features']:
+        _p=_ft['properties']
+        if _p['ST_NAME']==dm: by[_p['AC_NO']]=[make_valid(shape(_ft['geometry']))]
 DX,DY=[float(x) for x in os.environ.get('SHIFT_M','0,0').split(',')]  # test only: move outlines
 keys=sorted(by); seats=[translate(transform(T,unary_union(by[k])),DX,DY) for k in keys]; tree=STRtree(seats)
 LA={k:[0.0]*len(LANGS) for k in sorted(by)}
