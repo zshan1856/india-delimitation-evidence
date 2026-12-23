@@ -47,6 +47,12 @@ for code,nm in sorted(NAMES.items(),key=lambda x:json.load(open(f'{RE}/states/{x
     k=(math.cos(math.radians((miny+maxy)/2)),); tol=0.004 if (maxx-minx)<8 else 0.01
     _of=f'{RE}/states/{code}/order_seats_2008.csv'
     order={int(r['seat']):r for r in csv.DictReader(open(_of))} if os.path.exists(_of) else {}
+    ext={}   # extent check against the order's unit lists (states/<code>/extent_check_units.csv or extent_check_mandals.csv)
+    for _n in (() if code in ('16','11') else ('extent_check_units.csv','extent_check_mandals.csv')):   # Tripura and Sikkim lists are not at Census-unit level: no usable check (docs/ORDER_CHECKS.md)
+        _xf=f'{RE}/states/{code}/{_n}'
+        if os.path.exists(_xf):
+            for r in csv.DictReader(open(_xf)):
+                if int(float(r.get('rural_people_in_matched_units') or r.get('rural_people_in_matched_mandals')))>=20000: ext[int(r['seat'])]=(float(r.get('pct_in_units_the_order_lists_for_this_seat') or r.get('pct_in_mandals_the_order_lists_for_this_seat')),int(float(r.get('rural_people_in_matched_units') or r.get('rural_people_in_matched_mandals'))))
     seats=[]
     for no,gl in sorted(geo[code].items()):
         e=est.get(str(no)); l=lan.get(str(no))
@@ -58,11 +64,11 @@ for code,nm in sorted(NAMES.items(),key=lambda x:json.load(open(f'{RE}/states/{x
         seats.append(dict(n=no,name=od['name'] if od else meta[(code,no)]['AC_NAME'].strip(),res=(od['reserved'] if od['reserved']!='GEN' else '') if od else (tags.group(1) if tags else ''),d=paths(unary_union(gl),k,tol),
           people=int(float(e['people_est'])),urban=float(e['urban_pct']),sc=float(e['sc_pct']),st=float(e['st_pct']),
           hindu=float(e['hindu_pct']) if has_rel else None,muslim=float(e['muslim_pct']) if has_rel else None,christian=float(e['christian_pct']) if has_rel else None,other=float(e['other_pct']) if has_rel else None,
-          covers=e.get('covers_seats',''),langs=langs))
+          covers=e.get('covers_seats',''),langs=langs,ext=(round(ext[no][0],1) if no in ext else None),extp=(ext[no][1] if no in ext else None)))
     vb=[round(minx*k[0],3),round(-maxy,3),round((maxx-minx)*k[0],3),round(maxy-miny,3)]
     tot=sum(s['people'] for s in seats)
     ref={g:round(sum(s['people']*s[g] for s in seats)/tot,1) for g in(('urban','sc','st','hindu','muslim','christian','other') if has_rel else ('urban','sc','st'))}
-    json.dump(dict(code=code,name=cfg['name'],seats_expected=cfg['assembly_seats'],range_religion=cfg['range_religion'],has_rel=has_rel,range_sc_st=cfg['range_sc_st'],viewBox=vb,ref=ref,seats=seats,note=cfg.get('notes','')),open(f'{RE}/site/data/{code}.json','w'),separators=(',',':'))
+    json.dump(dict(code=code,name=cfg['name'],seats_expected=cfg['assembly_seats'],range_religion=cfg['range_religion'],has_rel=has_rel,range_sc_st=cfg['range_sc_st'],viewBox=vb,ref=ref,has_ext=bool(ext),seats=seats,note=cfg.get('notes','')),open(f'{RE}/site/data/{code}.json','w'),separators=(',',':'))
     index.append(dict(code=code,name=cfg['name'],seats=len(seats),has_rel=has_rel))
     print(code,cfg['name'],len(seats),'seats',os.path.getsize(f'{RE}/site/data/{code}.json')//1024,'KB')
 json.dump(index,open(f'{RE}/site/data/index.json','w'))

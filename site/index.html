@@ -112,6 +112,10 @@ function pick(n){
   h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rs)+row('Urban people','urban',rs);
   h+='</table>';
   if(s.langs.length) h+='<p><b>Mother tongues (largest):</b> '+s.langs.map(l=>l[0].replace(/^\d+ /,'')+' '+l[1].toFixed(0)+'%').join(', ')+'</p>';
+  if(D.has_ext){
+    if(s.ext===null) h+='<p class="note"><b>Check against the delimitation order:</b> not available for this seat (city or ward-based seat, or too few units matched by name).</p>';
+    else {const c=s.ext>=90?'ok':(s.ext>=70?'note':'warn'); h+='<p class="'+(c==='ok'?'note':c)+'"><b>Check against the delimitation order:</b> '+s.ext.toFixed(0)+'% of the rural people we could match by name ('+fmt(s.extp)+') live in units (taluks, blocks, tehsils) that the 2008 order lists for this seat. '+(s.ext>=90?'The outline and the order agree well.':(s.ext>=70?'Some units that the order lists for this seat fall mostly in a neighbouring outline. The order text was read by a web tool and may have errors.':'The outline and the order disagree for much of this seat, or the order text was misread. Treat the numbers with care.'))+'</p>';}
+  }
   if(!D.has_rel) h+='<p class="note">Religion and mother tongue are not yet included for this state: they need the state tables from the Census, still to be added.</p>';
   h+='<p class="note">The range is the estimate plus or minus the working error for the state (in percentage points), cut off at 0 and 100. It is a working placeholder from the tests in the repository, not confidence intervals. A difference smaller than the range says nothing. State figures are the same estimates added across the state.</p>';
   $('panel').innerHTML=h;
