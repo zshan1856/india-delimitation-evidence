@@ -107,3 +107,10 @@ Things to know:
 Possible real differences to look at: Pangi (HP, order seat 2, outline seat 1), Shimla (HP, order seat 63, outline 64 and 62), Ghansali (Uttarakhand, order seat 12, outline seat 9), Kotdwara (order 41, outline 36). Seat 16 of Chhattisgarh (Maem) had no extent in the text we could read. Punjab, Haryana and Uttarakhand lists were read in one pass and look plausible but are unverified.
 
 Not checked, and why: Delhi and Puducherry (wards and communes, not sub-district units); Jharkhand, Arunachal Pradesh, Manipur and Nagaland (the order carries the older 1976 lists, which are in a different unit system from Census 2011); Tripura, Meghalaya, Mizoram and Sikkim (not read yet); Assam (the 2023 order is a separate document, checked in the Assam repo).
+
+## Update, 24 Dec 2026 (fourth batch): Meghalaya, Mizoram, Sikkim, Tripura
+Unit lists read from Table A of the 2008 order and saved as `order_extents_2008_units.csv` (Meghalaya 60 seats, Mizoram 40, Sikkim 31 of 32 (seat 32 Sangha has no territory), Tripura 60). Results, with how far each can be trusted:
+- Meghalaya (blocks): 37 of 39 units matched; 92.9% of rural people in a listed seat; median seat 97.4%; 13 of 49 seats under 90%. Tikrikilla block: order seats 44 and 45, outline puts 61% in seat 40.
+- Mizoram (blocks): 22 of 29 matched; 90.4%; only 8 seats have enough matched people to score, so this is a thin check. North Thingdawl block splits between seats 4 and 6 in the order, but the outline puts 85% in seat 4.
+- Sikkim: the order lists sub-divisions and towns, so only 9 units and 3 scored seats; 84.7%. Ravong splits 43% seat 9, 35% seat 15 on our outlines. Not a meaningful check.
+- Tripura: the order lists gram panchayats and village committees inside sub-divisions, not Census blocks. We reduced each seat to its sub-division, so only 4 of 40 Census units matched and the 98.7% figure covers 7 seats; treat it as no check. A real check needs the village-level lists matched to Census village codes.
