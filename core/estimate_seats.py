@@ -84,6 +84,7 @@ TDT={(a,c):(a,b,c) for (a,b,c) in twn if b=='99999' or b=='00000' or True}
 TDT={}
 for (a,b,c) in twn:
     if b=='99999': TDT.setdefault((a,c),(a,b,c))
+SDA=collections.defaultdict(lambda:collections.defaultdict(float))   # (district,sub-district) -> seat -> rural people (written when SD_OUT is set)
 used=collections.Counter(); lost=collections.Counter(); nomix=collections.Counter(); seen=set()
 with open(SH) as f:
     for l in f:
@@ -111,7 +112,9 @@ with open(SH) as f:
             if x>0: parts.append((keys[j],x)); tot+=x
         if tot<=0: lost[kind]+=pop; continue
         for s,x in parts:
-            w=x/tot; a=acc[s]; a['pop']+=pop*w; a['sc']+=sc*w; a['st']+=stt*w; a[kind]+=pop*w
+            w=x/tot; a=acc[s]
+            if kind=='rural': SDA[(k[0],k[1])][s]+=pop*w
+            a['pop']+=pop*w; a['sc']+=sc*w; a['st']+=stt*w; a[kind]+=pop*w
             for i in range(4): a['rel'][i]+=pop*w*sh[i]
             for i,x in enumerate(ls): LA[s][i]+=pop*w*x
         used[kind]+=pop
@@ -123,6 +126,10 @@ w.writerow(['seat','name','covers_seats','people_est','urban_pct','sc_pct','st_p
 for s in keys:
     a=acc[s]; P=a['pop'] or 1
     w.writerow([s,nm[s],('%d-%d'%(MERGED[str(s)][0],MERGED[str(s)][-1])) if str(s) in MERGED else '',round(a['pop']),round(100*a['urban']/P,1),round(100*a['sc']/P,1),round(100*a['st']/P,1)]+([round(100*x/(sum(a['rel']) or 1),1) for x in a['rel']] if HAS_REL else ['']*4))
+if os.environ.get('SD_OUT'):
+    ws=csv.writer(open(os.environ['SD_OUT'],'w',newline='')); ws.writerow(['district','subdistrict','seat','rural_people'])
+    for (d,sd),m in sorted(SDA.items()):
+        for s,v in sorted(m.items()): ws.writerow([d,sd,s,round(v)])
 print('rural people placed %.2f%% of census villages; urban placed %.2f%% of census towns'%(100*used['rural']/cenpop['rural'],100*used['urban']/max(cenpop['urban'],1)),
       '| lost',dict(lost),'| used default mix',dict(nomix),'| seats',len(keys),'| total placed',round(sum(a['pop'] for a in acc.values())))
 
