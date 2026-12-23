@@ -1,0 +1,12 @@
+{
+ "state_code": "07",
+ "name": "Delhi",
+ "assembly_seats": 70,
+ "datameet_name": "DELHI",
+ "status": "wave 2 draft: SC, ST and urban only (religion and mother tongue not yet added)",
+ "range_religion": null,
+ "range_sc_st": 25,
+ "census_state_id": "07",
+ "coverage_pct": 99.95,
+ "seats_in_outline_file": 70
+}

@@ -1,0 +1,12 @@
+{
+ "state_code": "11",
+ "name": "Sikkim",
+ "assembly_seats": 32,
+ "datameet_name": "SIKKIM",
+ "status": "wave 2 draft: SC, ST and urban only (religion and mother tongue not yet added)",
+ "range_religion": null,
+ "range_sc_st": 40,
+ "census_state_id": "11",
+ "coverage_pct": 98.32,
+ "seats_in_outline_file": 31
+}

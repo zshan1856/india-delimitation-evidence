@@ -1,0 +1,12 @@
+{
+ "state_code": "02",
+ "name": "Himachal Pradesh",
+ "assembly_seats": 68,
+ "datameet_name": "HIMACHAL PRADESH",
+ "status": "wave 2 draft: SC, ST and urban only (religion and mother tongue not yet added)",
+ "range_religion": null,
+ "range_sc_st": 10,
+ "census_state_id": "02",
+ "coverage_pct": 99.82,
+ "seats_in_outline_file": 68
+}

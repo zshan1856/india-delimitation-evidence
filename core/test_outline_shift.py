@@ -11,11 +11,13 @@ for i,d in enumerate(['5000,0','-5000,0','0,5000','0,-5000']):
 for p,_ in procs: p.wait()
 b={r['seat']:r for r in csv.DictReader(open(base))}
 S=[{r['seat']:r for r in csv.DictReader(open(f))} for _,f in procs]
-w=csv.writer(open(out,'w',newline='')); w.writerow(['seat','name','muslim_pct_base','max_abs_change_muslim','max_abs_change_sc','max_abs_change_hindu'])
-D={'muslim':[],'sc':[],'hindu':[]}
+REL=next(iter(b.values()))['muslim_pct']!=''
+G=['muslim','sc','hindu'] if REL else ['sc','st']
+w=csv.writer(open(out,'w',newline='')); w.writerow(['seat','name']+(['muslim_pct_base'] if REL else [])+['max_abs_change_'+g for g in G])
+D={g:[] for g in G}
 for k,r in b.items():
     ch={g:max(abs(float(s[k][g+'_pct'])-float(r[g+'_pct'])) for s in S) for g in D}
     for g in D: D[g].append(ch[g])
-    w.writerow([k,r['name'],r['muslim_pct'],round(ch['muslim'],1),round(ch['sc'],1),round(ch['hindu'],1)])
+    w.writerow([k,r['name']]+([r['muslim_pct']] if REL else [])+[round(ch[g],1) for g in G])
 for g,v in D.items():
     v=sorted(v); print(g,'median %.1f  p90 %.1f  max %.1f'%(statistics.median(v),v[int(.9*len(v))],v[-1]))

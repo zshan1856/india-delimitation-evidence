@@ -1,0 +1,404 @@
+seat,name,max_abs_change_sc,max_abs_change_st
+1,Behat,1.0,0.0
+2,Nakur,2.4,0.0
+3,Saharanpur Nagar,9.5,0.0
+4,Saharanpur,3.4,0.1
+5,Deoband,2.8,0.0
+6,Rampur Maniharan(SC),5.7,0.1
+7,Gangoh,3.0,0.0
+8,Kairana,1.6,0.0
+9,Thana Bhawan,3.1,0.0
+10,Shamli,1.3,0.0
+11,Budhana,1.4,0.0
+12,Charthawal,3.4,0.0
+13,Purqazi (SC),6.9,0.0
+14,Muzaffar Nagar,8.3,0.0
+15,Khatauli,1.0,0.0
+16,Meerapur,6.0,0.0
+17,Najibabad,3.1,0.4
+18,Nagina (SC),2.6,0.0
+19,Barhapur,1.8,0.4
+20,Dhampur,5.0,0.0
+21,Nehtaur (SC),3.1,0.0
+22,Bijnor,2.1,0.0
+23,Chandpur,1.4,0.0
+24,Noorpur,2.6,0.0
+25,Kanth,1.8,0.0
+26,Thakurdwara,1.6,0.0
+27,Moradabad Rural,0.9,0.0
+28,Moradabad Nagar,6.4,0.0
+29,Kundarki,2.7,0.0
+30,Bilari,2.2,0.0
+31,Chandausi (SC),2.0,0.0
+32,Asmoli,1.9,0.0
+33,Sambhal,2.6,0.0
+34,Suar,1.6,0.0
+35,Chamraua,2.6,0.0
+36,Bilaspur,0.8,0.0
+37,Rampur,4.4,0.0
+38,Milak (SC),4.3,0.0
+39,Dhanaura (SC),2.3,0.0
+40,Naugawan Sadat,3.9,0.0
+41,Amroha,2.6,0.0
+42,Hasanpur,1.2,0.0
+43,Siwalkhas,2.2,0.1
+44,Sardhana,2.1,0.1
+45,Hastinapur (SC),3.0,0.1
+46,Kithore,1.6,0.1
+47,Meerut Cantt.,3.1,0.0
+48,Meerut,1.6,0.1
+49,Meerut South,2.2,0.1
+50,Chhaprauli,0.9,0.0
+51,Baraut,0.4,0.0
+52,Baghpat,1.7,0.1
+53,Loni,0.5,0.1
+54,Muradnagar,1.7,0.1
+55,Sahibabad,2.3,0.1
+56,Ghaziabad,3.1,0.0
+57,Modi Nagar,2.0,0.1
+58,Dholana,3.6,0.1
+59,Hapur (SC),4.3,0.0
+60,Garhmukteshwar,1.3,0.0
+61,Noida,1.9,0.1
+62,Dadri,1.5,0.1
+63,Jewar,1.7,0.0
+64,Sikandrabad,2.0,0.0
+65,Bulandshahr,2.0,0.0
+66,Syana,1.0,0.0
+67,Anupshahr,1.8,0.0
+68,Debai,1.5,0.0
+69,Shikarpur,2.6,0.0
+70,Khurja (SC),0.7,0.0
+71,Khair (SC),0.8,0.0
+72,Barauli,3.6,0.0
+73,Atrauli,1.8,0.1
+74,Chharra,2.1,0.0
+75,Koil,11.4,0.0
+76,Aligarh,6.0,0.0
+77,Iglas (SC),2.8,0.0
+78,Hathras (SC),1.3,0.0
+79,Sadabad,1.6,0.0
+80,Sikandra Rao,1.7,0.0
+81,Chhata,1.7,0.0
+82,Mant,1.9,0.0
+83,Goverdhan,2.5,0.1
+84,Mathura,9.2,0.2
+85,Baldev (SC),3.4,0.1
+86,Etmadpur,1.2,0.1
+87,Agra Cantt. (SC),11.1,0.2
+88,Agra South,6.6,0.1
+89,Agra North,2.7,0.2
+90,Agra Rural (SC),5.5,0.1
+91,Fatehpur Sikri,0.9,0.0
+92,Kheragarh,0.8,0.1
+93,Fatehabad,1.5,0.0
+94,Bah,2.7,0.0
+95,Tundla (SC),5.1,0.1
+96,Jasrana,3.1,0.1
+97,Firozabad,6.1,0.4
+98,Shikohabad,1.4,0.1
+99,Sirsaganj,1.5,0.0
+100,Kasganj,1.6,0.0
+101,Amanpur,2.0,0.0
+102,Patiyali,2.0,0.0
+103,Aliganj,1.5,0.0
+104,Etah,1.1,0.0
+105,Marhara,1.6,0.0
+106,Jalesar (SC),2.2,0.0
+107,Mainpuri,1.0,0.0
+108,Bhongaon,1.7,0.1
+109,Kishani (SC),1.8,0.0
+110,Karhal,0.6,0.0
+111,Gunnaur,2.0,0.0
+112,Bisauli (SC),2.0,0.0
+113,Sahaswan,2.0,0.0
+114,Bilsi,3.1,0.0
+115,Badaun,2.7,0.0
+116,Shekhupur,0.6,0.0
+117,Dataganj,1.0,0.0
+118,Baheri,4.1,0.0
+119,Meerganj,2.1,0.1
+120,Bhojipura,1.4,0.1
+121,Nawabganj,2.0,0.0
+122,Faridpur (SC),1.9,0.0
+123,Bithari Chainpur,1.9,0.2
+124,Bareilly,1.4,0.1
+125,Bareilly Cantt.,9.4,0.2
+126,Aonla,2.6,0.0
+127,Pilibhit,2.3,0.0
+128,Barkhera,3.9,0.0
+129,Puranpur (SC),1.1,0.1
+130,Bisalpur,1.5,0.0
+131,Katra,1.5,0.0
+132,Jalalabad,1.2,0.0
+133,Tilhar,4.0,0.0
+134,Powayan (SC),1.9,0.0
+135,Shahjahanpur,7.5,0.1
+136,Dadraul,3.4,0.0
+137,Palia,2.2,4.2
+138,Nighasan,1.6,1.2
+139,Gola Gokrannath,2.1,0.1
+140,Sri Nagar (SC),5.1,0.2
+141,Dhaurahra,2.5,0.0
+142,Lakhimpur,7.5,0.1
+143,Kasta (SC),1.2,0.0
+144,Mohammdi,1.4,0.0
+145,Maholi,1.0,0.0
+146,Sitapur,10.9,0.1
+147,Hargaon (SC),8.6,0.0
+148,Laharpur,3.9,0.0
+149,Biswan,2.3,0.0
+150,Sevata,3.8,0.1
+151,Mahmoodabad,3.1,0.1
+152,Sidhauli (SC),2.2,0.0
+153,Misrikh (SC),2.3,0.0
+154,Sawaijpur,1.0,0.0
+155,Shahabad,3.8,0.0
+156,Hardoi,7.2,0.0
+157,Gopamau (SC),4.2,0.0
+158,Sandi (SC),9.9,0.0
+159,Bilgram-Mallanwan,4.4,0.0
+160,Balamau (SC),5.5,0.0
+161,Sandila,4.6,0.0
+162,Bangermau,2.9,0.0
+163,Safipur (SC),2.0,0.0
+164,Mohan (SC),0.6,0.2
+165,Unnao,3.8,0.0
+166,Bhagwantnagar,8.2,0.0
+167,Purwa,0.9,0.1
+168,Malihabad (SC),17.0,0.1
+169,Bakshi Kaa Talab,7.5,0.1
+170,Sarojini Nagar,16.1,0.1
+171,Lucknow West,12.8,0.1
+172,Lucknow North,5.4,0.1
+173,Lucknow East,0.8,0.0
+174,Lucknow Central,6.3,0.0
+175,Lucknow Cantt.,9.4,0.0
+176,Mohanlalganj (SC),2.8,0.1
+177,Bachhrawan (SC),2.2,0.0
+178,Tiloi,1.6,0.0
+179,Harchandpur,1.7,0.1
+180,Rae Bareli,2.1,0.1
+181,Salon (SC),1.3,0.0
+182,Sareni,0.8,0.1
+183,Unchahar,1.8,0.0
+184,Jagdishpur (SC),1.2,0.0
+185,Gauriganj,3.4,0.0
+186,Amethi,0.7,0.0
+187,Isauli,1.5,0.0
+188,Sultanpur,3.7,0.0
+189,Sadar,1.3,0.0
+190,Lambhua,1.3,0.0
+191,Kadipur (SC),2.4,0.1
+192,Kaimganj (SC),0.9,0.0
+193,Amritpur,3.3,0.1
+194,Farrukhabad,2.4,0.0
+195,Bhojpur,1.7,0.1
+196,Chhibramau,1.0,0.0
+197,Tirwa,2.0,0.0
+198,Kannauj (SC),1.4,0.0
+199,Jaswantnagar,1.4,0.0
+200,Etawah,1.9,0.0
+201,Bharthana (SC),1.2,0.0
+202,Bidhuna,1.5,0.0
+203,Dibiyapur,1.1,0.0
+204,Auraiya (SC),2.2,0.0
+205,Rasulabad (SC),0.6,0.1
+206,Akbarpur-Raniya,2.0,0.0
+207,Sikandra,1.2,0.1
+208,Bhognipur,1.6,0.0
+209,Bilhaur (SC),1.5,0.0
+210,Bithoor,7.2,0.1
+211,Kalyanpur,3.7,0.0
+212,Govindnagar,2.1,0.0
+213,Sishamau,2.5,0.1
+214,Arya Nagar,12.8,0.1
+215,Kidwai Nagar,1.4,0.0
+216,Kanpur Cantt.,0.7,0.0
+217,Maharajpur,3.2,0.0
+218,Ghatampur (SC),2.6,0.1
+219,Madhaugarh,0.7,0.0
+220,Kalpi,1.3,0.0
+221,Orai (SC),1.4,0.0
+222,Babina,0.8,0.3
+223,Jhansi Nagar,0.6,0.0
+224,Mauranipur (SC),1.0,0.0
+225,Garautha,0.4,0.0
+226,Lalitpur,1.3,1.7
+227,Mehroni (SC),1.7,0.7
+228,Hamirpur,1.6,0.0
+229,Rath (SC),0.3,0.0
+230,Mahoba,0.8,0.1
+231,Charkhari,0.5,0.0
+232,Tindwari,0.8,0.0
+233,Baberu,1.7,0.0
+234,Naraini (SC),1.8,0.0
+235,Banda,4.9,0.0
+236,Chitrakoot,1.3,0.0
+237,Manikpur,1.8,0.1
+238,Jahanabad,1.2,0.0
+239,Bindki,2.3,0.1
+240,Fatehpur,2.8,0.0
+241,Ayah Shah,4.1,0.0
+242,Husainganj,1.3,0.0
+243,Khaga (SC),2.2,0.0
+244,Rampur Khas,3.7,0.1
+245,Babaganj (SC),1.1,0.0
+246,Kunda,1.7,0.0
+247,Bishwavnathganj,1.5,0.0
+248,Pratapgarh,1.3,0.1
+249,Patti,1.1,0.0
+250,Raniganj,1.6,0.1
+251,Sirathu,3.3,0.0
+252,Manjhanpur (SC),3.3,0.0
+253,Chail,6.5,0.1
+254,Phaphamau,4.5,0.1
+255,Soraon (SC),1.8,0.0
+256,Phulpur,4.9,0.1
+257,Pratappur,1.0,0.0
+258,Handia,1.9,0.1
+259,Meja,2.8,0.0
+260,Karachhana,4.2,0.0
+261,Allahabad West,2.1,0.1
+262,Allahabad North,2.2,0.1
+263,Allahabad South,4.3,0.1
+264,Bara (SC),1.7,0.2
+265,Koraon (SC),3.1,0.1
+266,Kursi,3.7,0.0
+267,Ram Nagar,2.8,0.0
+268,Barabanki,1.2,0.0
+269,Zaidpur (SC),3.3,0.0
+270,Dariyabad,2.7,0.1
+271,Rudauli,0.9,0.0
+272,Haidergarh (SC),1.1,0.1
+273,Milkipur (SC),1.1,0.0
+274,Bikapur,3.1,0.0
+275,Ayodhya,1.6,0.1
+276,Goshainganj,1.6,0.0
+277,Katehari,2.3,0.0
+278,Tanda,2.6,0.2
+279,Alapur (SC),1.7,0.0
+280,Jalalpur,0.9,0.0
+281,Akbarpur,2.3,0.0
+282,Balha (SC),1.2,1.4
+283,Nanpara,0.5,0.0
+284,Matera,2.3,0.0
+285,Mahasi,3.0,0.0
+286,Bahraich,7.4,0.0
+287,Payagpur,1.8,0.0
+288,Kaiserganj,1.3,0.0
+289,Bhinga,0.5,0.3
+290,Shrawasti,1.3,0.0
+291,Tulsipur,1.0,0.1
+292,Gainsari,1.1,1.2
+293,Utraula,1.1,0.1
+294,Balrampur (SC),1.2,0.0
+295,Mehnaun,1.0,0.1
+296,Gonda,2.6,0.1
+297,Katra Bazar,1.8,0.0
+298,Colonelganj,2.0,0.0
+299,Tarabganj,2.0,0.0
+300,Mankapur (SC),0.7,0.0
+301,Gaura,1.9,0.1
+302,Shohratgarh,0.8,0.1
+303,Kapilvastu (SC),1.0,0.1
+304,Bansi,1.3,0.1
+305,Itwa,0.7,0.1
+306,Domariyaganj,0.6,0.1
+307,Harraiya,1.1,0.1
+308,Kaptanganj,1.4,0.0
+309,Rudhauli,1.5,0.1
+310,Basti Sadar,1.2,0.0
+311,Mahadewa (SC),1.5,0.1
+312,Menhdawal,0.9,0.0
+313,Khalilabad,2.7,0.0
+314,Dhanghata (SC),1.3,0.1
+315,Pharenda,0.6,0.1
+316,Nautanwa,0.9,0.2
+317,Siswa,0.9,0.4
+318,Maharajganj (SC),0.4,0.1
+319,Paniyra,0.9,0.1
+320,Caimpiyarganj,1.4,0.2
+321,Pipraich,3.0,0.2
+322,Gorakhpur Urban,3.9,0.0
+323,Gorakhpur Rural,7.2,0.1
+324,Sahajanwa,3.7,0.1
+325,Khajani (SC),1.0,0.2
+326,Chauri-Chaura,4.1,0.5
+327,Bansgaon (SC),2.4,0.3
+328,Chillupar,1.9,0.3
+329,Khadda,1.3,0.4
+330,Padrauna,1.7,0.6
+331,Tamkuhi Raj,0.9,0.6
+332,Fazilnagar,0.3,0.2
+333,Kushinagar,0.7,0.4
+334,Hata,2.0,0.5
+335,Ramkola (SC),1.4,0.9
+336,Rudrapur,2.9,0.7
+337,Deoria,3.2,0.7
+338,Pathardeva,1.3,0.3
+339,Rampur Karkhana,1.5,0.6
+340,Bhatpar Rani,0.8,0.3
+341,Salempur (SC),1.2,0.5
+342,Barhaj,1.2,0.6
+343,Atrauliya,0.9,0.1
+344,Gopalpur,1.6,0.1
+345,Sagri,2.5,0.5
+346,Mubarakpur,3.3,0.1
+347,Azamgarh,3.5,0.2
+348,Nizamabad,1.5,0.1
+349,Phoolpur-Pawai,1.3,0.1
+350,Didarganj,3.7,0.1
+351,Lalganj (SC),2.9,0.1
+352,Mehnagar (SC),1.1,0.2
+353,Madhuban,1.6,0.2
+354,Ghosi,1.8,0.3
+355,Muhammadabad-Gohna (SC),5.8,0.4
+356,Mau,2.3,0.3
+357,Belthara Road (SC),1.0,0.2
+358,Rasara,0.9,0.4
+359,Sikanderpur,1.7,0.5
+360,Phephana,3.0,1.3
+361,Ballia Nagar,0.8,0.3
+362,Bansdih,0.4,0.6
+363,Bairia,0.2,0.2
+364,Badlapur,0.6,0.1
+365,Shahganj,3.4,0.0
+366,Jaunpur,3.2,0.0
+367,Malhani,3.2,0.0
+368,Mungra Badshahpur,1.1,0.1
+369,Machhlishahr (SC),1.8,0.0
+370,Mariyahu,1.8,0.2
+371,Zafrabad,5.0,0.1
+372,Kerakat (SC),3.2,0.2
+373,Jakhanian,1.7,0.1
+374,Saidpur (SC),2.6,0.1
+375,Ghazipur,5.0,0.4
+376,Jangipur (SC),3.5,0.2
+377,Zahoorabad,1.9,0.2
+378,Mohammadabad,2.3,0.4
+379,Zamania,1.4,0.1
+380,Mughalsarai,6.2,0.7
+381,Sakaldiha,1.7,0.5
+382,Saiyadraja,1.1,0.2
+383,Chakia (SC),2.5,0.8
+384,Pindra,3.1,0.1
+385,Ajagara (SC),3.0,0.2
+386,Shivpur,5.4,0.2
+387,Rohaniya,2.4,0.2
+388,Varanasi North,3.3,0.1
+389,Varanasi South,4.3,0.1
+390,Varanasi Cantt.,8.8,0.2
+391,Sevapuri,2.4,0.2
+392,Bhadohi,1.1,0.1
+393,Gyanpur,0.9,0.0
+394,Aurai (SC),1.9,0.3
+395,Chhanbey (SC),2.0,0.3
+396,Mirzapur,3.7,0.3
+397,Majhawan,3.0,0.1
+398,Chunar,1.0,0.3
+399,Marihan,3.4,0.9
+400,Ghorawal,3.3,1.1
+401,Robertsganj,1.0,5.3
+402,Obra,4.4,1.2
+403,Duddhi (SC),0.5,4.7

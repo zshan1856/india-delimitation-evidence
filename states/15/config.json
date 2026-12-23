@@ -1,0 +1,12 @@
+{
+ "state_code": "15",
+ "name": "Mizoram",
+ "assembly_seats": 40,
+ "datameet_name": "MIZORAM",
+ "status": "wave 2 draft: SC, ST and urban only (religion and mother tongue not yet added)",
+ "range_religion": null,
+ "range_sc_st": 10,
+ "census_state_id": "15",
+ "coverage_pct": 100.0,
+ "seats_in_outline_file": 40
+}

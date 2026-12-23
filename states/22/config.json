@@ -1,0 +1,12 @@
+{
+ "state_code": "22",
+ "name": "Chhattisgarh",
+ "assembly_seats": 90,
+ "datameet_name": "CHHATTISGARH",
+ "status": "wave 2 draft: SC, ST and urban only (religion and mother tongue not yet added)",
+ "range_religion": null,
+ "range_sc_st": 10,
+ "census_state_id": "22",
+ "coverage_pct": 99.22,
+ "seats_in_outline_file": 90
+}

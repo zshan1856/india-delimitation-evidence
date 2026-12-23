@@ -26,6 +26,7 @@ with open(RE+'/data/census2011/c01_religion_2011_subdistrict.csv') as f:
         if r[0]!=st: continue
         v=[int(x) for x in r[5:14]]
         mix[(r[1],r[2],r[4])]=grp(v)
+HAS_REL=bool(mix)
 def share(k):
     g=mix.get(k); 
     if not g: return None
@@ -71,12 +72,19 @@ DX,DY=[float(x) for x in os.environ.get('SHIFT_M','0,0').split(',')]  # test onl
 keys=sorted(by); seats=[translate(transform(T,unary_union(by[k])),DX,DY) for k in keys]; tree=STRtree(seats)
 LA={k:[0.0]*len(LANGS) for k in sorted(by)}
 acc={k:dict(pop=0.0,sc=0.0,st=0.0,rel=[0.0]*4,rural=0.0,urban=0.0,fallback=0.0) for k in keys}
+TDT={(a,c):(a,b,c) for (a,b,c) in twn if b=='99999' or b=='00000' or True}
+TDT={}
+for (a,b,c) in twn:
+    if b=='99999': TDT.setdefault((a,c),(a,b,c))
 used=collections.Counter(); lost=collections.Counter(); nomix=collections.Counter(); seen=set()
 with open(SH) as f:
     for l in f:
         if '"pc11_s_id": "%s"'%st not in l[:80]: continue
         d=json.loads(l); p=d['properties']
         k=(str(p['pc11_d_id']).zfill(3),str(p['pc11_sd_id']).zfill(5),str(p['pc11_tv_id']).zfill(6))
+        if k not in vil and k not in twn and (k[0],k[2]) in TDT:
+            k=TDT[(k[0],k[2])]
+            if ('urban',k) in seen: continue
         if k in vil: pop,sc,stt=vil[k]; kind='rural'; sh=share((k[0],k[1],'Rural'))
         elif k in twn: pop,sc,stt=twn[k]; kind='urban'; sh=share((k[0],'00000','Urban'))
         else: continue
@@ -85,7 +93,8 @@ with open(SH) as f:
         else: ls=lshare(('town',k[0],k[2]),1) or lshare(('subdistrict',k[0],'00000'),3)
         if ls is None: ls=[0.0]*len(LANGS); nomix['lang_'+kind]+=1
 
-        if sh is None: sh=share(('000','00000','Total')) or [0.25]*4; nomix[kind]+=1
+        if not HAS_REL: sh=[0.0]*4
+        elif sh is None: sh=share(('000','00000','Total')) or [0.25]*4; nomix[kind]+=1
         g=make_valid(transform(T,shape(d['geometry'])))
         if g.is_empty or g.area<=0: lost[kind]+=pop; continue
         ar=g.area; tot=0.0; parts=[]
@@ -100,14 +109,16 @@ with open(SH) as f:
         used[kind]+=pop
 cenpop={'rural':sum(v[0] for v in vil.values()),'urban':sum(v[0] for v in twn.values())}
 w=csv.writer(open(out,'w',newline=''))
-MERGED=json.load(open(RE+'/states/%s/config.json'%st)).get('merged_shapes',{})
+_cf=RE+'/states/%s/config.json'%st
+MERGED=json.load(open(_cf)).get('merged_shapes',{}) if os.path.exists(_cf) else {}
 w.writerow(['seat','name','covers_seats','people_est','urban_pct','sc_pct','st_pct']+[g+'_pct' for g in G])
 for s in keys:
     a=acc[s]; P=a['pop'] or 1
-    w.writerow([s,nm[s],('%d-%d'%(MERGED[str(s)][0],MERGED[str(s)][-1])) if str(s) in MERGED else '',round(a['pop']),round(100*a['urban']/P,1),round(100*a['sc']/P,1),round(100*a['st']/P,1)]+[round(100*x/(sum(a['rel']) or 1),1) for x in a['rel']])
+    w.writerow([s,nm[s],('%d-%d'%(MERGED[str(s)][0],MERGED[str(s)][-1])) if str(s) in MERGED else '',round(a['pop']),round(100*a['urban']/P,1),round(100*a['sc']/P,1),round(100*a['st']/P,1)]+([round(100*x/(sum(a['rel']) or 1),1) for x in a['rel']] if HAS_REL else ['']*4))
 print('rural people placed %.2f%% of census villages; urban placed %.2f%% of census towns'%(100*used['rural']/cenpop['rural'],100*used['urban']/max(cenpop['urban'],1)),
       '| lost',dict(lost),'| used default mix',dict(nomix),'| seats',len(keys),'| total placed',round(sum(a['pop'] for a in acc.values())))
 
+if not LANGS: sys.exit(0)
 wl=csv.writer(open(out.replace('.csv','_languages.csv'),'w',newline=''))
 wl.writerow(['seat','name']+[LNAME[c] for c in LANGS]+['all_other_mother_tongues_pct'])
 for s in keys:

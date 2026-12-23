@@ -1,0 +1,201 @@
+seat,name,max_abs_change_sc,max_abs_change_st
+1,Sadulshahar,10.1,0.7
+2,Ganganagar,12.0,1.1
+3,Karanpur,0.6,0.1
+4,Suratgarh,1.9,0.2
+5,Raisinghnagar(SC),1.3,0.1
+6,Anupgarh (SC),0.7,0.1
+7,Sangaria,2.7,0.9
+8,Hanumangarh,1.0,0.5
+9,Pilibanga (SC),2.0,0.4
+10,Nohar,0.3,0.1
+11,Bhadra,0.5,0.0
+12,Khajuwala(SC),7.4,0.1
+13,Bikaner West,6.7,0.1
+14,Bikaner East,2.1,0.0
+15,Kolayat,2.8,0.2
+16,Lunkaransar,2.2,0.1
+17,Dungargarh,1.2,0.0
+18,Nokha,1.1,0.1
+19,Sadulpur,1.2,0.2
+20,Taranagar,0.5,0.1
+21,Sardarshahar,0.1,0.0
+22,Churu,0.6,0.2
+23,Ratangarh,0.8,0.1
+24,Sujangarh(SC),3.2,0.1
+25,Pilani (SC),1.1,0.3
+26,Surajgarh,1.7,0.4
+27,Jhunjhunu,0.3,0.4
+28,Mandawa,1.0,0.3
+29,Nawalgarh,0.7,0.8
+30,Udaipurwati,1.2,1.1
+31,Khetri,1.1,1.6
+32,Fatehpur,0.6,0.1
+33,Lachhmangarh,1.0,0.2
+34,Dhod (SC),2.7,0.2
+35,Sikar,1.3,0.5
+36,Danta Ramgarh,0.7,0.2
+37,Khandela,0.9,0.4
+38,Neema Ka Thana,0.6,0.4
+39,Srimadhopur,0.6,0.9
+40,Kotputli,0.8,1.1
+41,Viratnagar,0.9,1.9
+42,Shahpura,1.4,1.5
+43,Chomu,0.8,1.3
+44,Phulera,0.7,0.8
+45,Dudu (SC),0.6,0.5
+46,Jhotwara,1.4,1.2
+47,Amber,1.2,3.6
+48,Jamwa Ramgarh (ST),2.0,4.6
+49,Hawa Mahal,2.3,9.1
+50,Vidhyadhar Nagar,3.0,1.7
+51,Civil Lines,0.4,0.7
+52,KIshan Pole,2.6,4.1
+53,Adarsh Nagar,3.0,1.4
+54,Malviya Nagar,1.3,0.9
+55,Sanganer,3.7,2.3
+56,Bagru (SC),2.5,2.2
+57,Bassi (ST),2.4,9.1
+58,Chaksu (SC),0.9,5.3
+59,Tijara,1.1,0.1
+60,Kishangarh bas,3.4,0.2
+61,Mundawar,2.6,0.6
+62,Behror,0.4,0.4
+63,Bansur,0.9,0.8
+64,Thanagazi,1.5,3.2
+65,Alwar Rural (SC),1.6,1.5
+66,Alwar Urban,4.3,2.1
+67,Ramgarh,1.4,0.9
+68,Rajgarh-Laxmangarh (ST),0.8,4.7
+69,Kathumar (SC),1.7,3.9
+70,Kaman,0.4,0.1
+71,Nagar,2.7,0.7
+72,Deeg-Kumher,1.6,0.6
+73,Bharatpur,1.4,0.3
+74,Nadbai,0.3,1.4
+75,Weir (SC),1.3,3.5
+76,Bayana (SC),0.9,1.0
+77,Baseri (SC),0.7,3.3
+78,Bari,1.0,2.0
+79,Dholpur,1.4,0.1
+80,Rajakhera,1.4,0.1
+81,Todabhim(ST),1.1,2.2
+82,Hindaun (SC),1.3,2.9
+83,Karauli,2.6,4.0
+84,Sapotra (ST),1.5,4.6
+85,Bandikui,1.4,4.3
+86,Mahuwa,2.5,4.6
+87,Sikrai (SC),0.3,6.0
+88,Dausa,1.4,3.8
+89,Lalsot (ST),0.8,2.3
+90,Gangapur,1.8,4.4
+91,Bamanwas(ST),1.7,3.4
+92,Sawai Madhopur,2.7,8.1
+93,Khandar (SC),1.2,1.6
+94,Malpura,0.6,0.8
+95,Niwai (SC),0.5,4.2
+96,Tonk,1.5,4.1
+97,Deoli-Uniara,0.8,1.4
+98,Kishangarh,1.4,0.2
+99,Pushkar,2.5,0.4
+100,Ajmer North,2.3,0.3
+101,Ajmer South (SC),5.5,0.6
+102,Nasirabad,0.5,0.5
+103,Beawar,2.5,0.1
+104,Masuda,1.9,0.7
+105,Kekri,0.4,1.6
+106,Ladnun,0.7,0.1
+107,Deedwana,1.1,0.0
+108,Jayal (SC),0.6,0.0
+109,Nagaur,1.0,0.0
+110,Khinwsar,1.0,0.4
+111,Merta (SC),0.7,0.1
+112,Degana,0.5,0.1
+113,Makrana,2.1,0.1
+114,Parbatsar,1.3,0.1
+115,Nawan,0.7,0.7
+116,Jaitaran,1.9,0.1
+117,Sojat (SC),1.0,0.1
+118,Pali,1.1,0.5
+119,Marwar Junction,1.4,0.5
+120,Bali,1.8,8.1
+121,Sumerpur,0.6,1.9
+122,Phalodi,0.9,0.1
+123,Lohawat,0.5,0.3
+124,Shergarh,0.6,0.2
+125,Osian,0.4,0.4
+126,Bhopalgarh(SC),0.9,0.3
+127,Sardarpura,0.9,0.6
+128,Jodhpur,0.6,0.1
+129,Soorsagar,0.1,0.1
+130,Luni,1.4,0.8
+131,Bilara (SC),0.8,0.3
+132,Jaisalmer,0.2,0.2
+133,Pokaran,0.5,0.4
+134,Sheo,0.7,0.3
+135,Barmer,0.5,0.6
+136,Baytoo,0.7,0.7
+137,Pachpadra,0.7,0.8
+138,Siwana,0.8,0.7
+139,Gudha Malani,0.2,0.3
+140,Chohtan (SC),1.3,1.1
+141,Ahore,0.3,1.0
+142,Jalore (SC),0.6,0.2
+143,Bhinmal,0.5,1.6
+144,Sanchore,1.2,0.4
+145,Raniwara,1.6,1.1
+146,Sirohi,0.6,2.1
+147,Pindwara Abu (ST),3.7,7.9
+148,Reodar(SC),3.4,1.6
+149,Gogunda(ST),1.2,5.3
+150,Jhadol(ST),0.2,1.3
+151,Kherwara(ST),0.2,1.6
+152,Udaipur Rural(ST),1.0,8.5
+153,Udaipur,0.5,5.5
+154,Mavli,1.0,2.0
+155,Vallabhnagar,0.9,3.7
+156,Salumber(ST),0.4,2.6
+157,Dhariawad(ST),0.5,5.6
+158,Dungarpur(ST),0.5,6.5
+159,Aspur (ST),0.3,2.2
+160,Sagwara(ST),0.7,4.8
+161,Chorasi (ST),0.2,1.9
+162,Ghatol (ST),0.8,3.4
+163,Garhi (ST),0.6,4.6
+164,Banswara(ST),0.4,2.2
+165,Bagidora(ST),0.4,3.3
+166,Kushalgarh(ST),0.3,1.3
+167,Kapasan(SC),0.8,0.7
+168,Begun,0.5,2.3
+169,Chittorgarh,0.5,1.2
+170,Nimbahera,1.0,4.1
+171,Bari Sadri,1.4,3.2
+172,Pratapgarh(ST),1.4,8.7
+173,Bhim,1.4,0.8
+174,Kumbhalgarh,0.9,2.7
+175,Rajsamand,0.5,1.2
+176,Nathdwara,0.7,3.5
+177,Asind,0.7,0.9
+178,Mandal,1.5,1.5
+179,Sahara,1.2,1.6
+180,Bhilwara,1.2,0.9
+181,Shahpura(SC),0.8,0.9
+182,Jahazpur,0.3,3.7
+183,Mandalgarh,0.4,1.2
+184,Hindoli,0.4,3.3
+185,Keshoraipatan(SC),0.5,1.1
+186,Bundi,0.9,5.2
+187,Pipalda,0.8,0.7
+188,Sangod,0.6,1.4
+189,Kota North,0.1,4.6
+190,Kota South,0.3,0.1
+191,Ladpura,0.9,1.7
+192,Ramganj Mandi (SC),1.2,1.9
+193,Anta,0.6,2.5
+194,Kishanganj,1.1,1.7
+195,Baran?Atru (SC),1.1,3.0
+196,Chhabra,0.8,1.8
+197,Dag (SC),0.5,0.6
+198,Jhalrapatan,1.7,2.4
+199,Khanpur,0.6,2.3
+200,Manohar Thana,0.2,2.7

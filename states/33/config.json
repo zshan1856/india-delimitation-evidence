@@ -1,0 +1,12 @@
+{
+ "state_code": "33",
+ "name": "Tamil Nadu",
+ "assembly_seats": 234,
+ "datameet_name": "TAMIL NADU",
+ "status": "wave 2 draft: SC, ST and urban only (religion and mother tongue not yet added)",
+ "range_religion": null,
+ "range_sc_st": 10,
+ "census_state_id": "33",
+ "coverage_pct": 99.87,
+ "seats_in_outline_file": 234
+}

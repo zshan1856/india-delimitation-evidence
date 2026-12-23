@@ -1,0 +1,118 @@
+seat,name,max_abs_change_sc,max_abs_change_st
+1,Sujanpur,3.6,0.0
+2,Bhoa (SC),6.5,0.0
+3,Pathankot,6.3,0.0
+4,Gurdaspur,3.2,0.0
+5,Dina Nagar (SC),6.2,0.0
+6,Qadian,1.1,0.0
+7,Batala,5.5,0.0
+8,Sri Hargobindpur (S,4.2,0.0
+9,Fatehgarh Churian,3.4,0.0
+10,Dera Baba Nanak,3.3,0.0
+11,Ajnala,3.4,0.0
+12,Raja Sansi,3.9,0.0
+13,Majitha,5.0,0.0
+14,Jandiala (SC),8.0,0.0
+15,Amritsar North,21.7,0.0
+16,Amritsar West (SC),9.2,0.0
+17,Amritsar Central,8.9,0.0
+18,Amritsar East,29.0,0.0
+19,Amritsar South,19.9,0.0
+20,Attari (SC),10.9,0.0
+21,Tarn Taran,4.1,0.0
+22,Khem Karan,0.6,0.0
+23,Patti,1.1,0.0
+24,Khadoor Sahib,2.3,0.0
+25,Baba Bakala (SC),1.3,0.0
+26,Bholath,9.0,0.0
+27,Kapurthala,7.8,0.0
+28,Sultanpur Lodhi,5.4,0.0
+29,Phagwara (SC),2.9,0.0
+30,Phillaur (SC),6.1,0.0
+31,Nakodar,1.4,0.0
+32,Shahkot,6.7,0.0
+33,Kartarpur (SC),9.9,0.0
+34,Jalandhar West (SC),31.0,0.0
+35,Jalandhar Central,12.6,0.0
+36,Jalandhar North,23.1,0.0
+37,Jalandhar Cantt.,12.5,0.0
+38,Adampur (SC),11.0,0.0
+39,Mukerian,1.7,0.0
+40,Dasuya,3.4,0.0
+41,Urmar,3.7,0.0
+42,Sham Chaurasi (SC),8.5,0.0
+43,Hoshiarpur,9.9,0.0
+44,Chabbewal (SC),5.5,0.0
+45,Garhshankar,4.6,0.0
+46,Banga (SC),2.6,0.0
+47,Nawan Shahr,1.6,0.0
+48,Balachaur,4.3,0.0
+49,Anandpur Sahib,0.7,0.0
+50,Rupnagar,1.8,0.0
+51,Chamkaur Sahib (SC),4.1,0.0
+52,Kharar,4.7,0.0
+53,S.A.S.Nagar,10.5,0.0
+54,Bassi Pathana (SC),2.4,0.0
+55,Fatehgarh Sahib,2.9,0.0
+56,Amloh,9.1,0.0
+57,Khanna,6.2,0.0
+58,Samrala,1.7,0.0
+59,Sahnewal,10.5,0.0
+60,Ludhiana East,25.5,0.0
+61,Ludhiana South,15.1,0.0
+62,Atam Nagar,25.7,0.0
+63,Ludhiana Central,3.9,0.0
+64,Ludhiana West,8.7,0.0
+65,Ludhiana North,23.2,0.0
+66,Gill (SC),14.7,0.0
+67,Payal (SC),3.0,0.0
+68,Dakha,12.4,0.0
+69,Raikot (SC),0.3,0.0
+70,Jagraon (SC),4.2,0.0
+71,Nihal Singhwala (SC,2.7,0.0
+72,Bhagha Purana,0.7,0.0
+73,Moga,6.3,0.0
+74,Dharamkot,5.6,0.0
+75,Zira,1.6,0.0
+76,Firozpur City,6.9,0.0
+77,Firozpur Rural (SC),3.9,0.0
+78,Guru Har Sahai,3.9,0.0
+79,Jalalabad,2.4,0.0
+80,Fazilka,4.3,0.0
+81,Abohar,3.1,0.0
+82,Balluana (SC),1.7,0.0
+83,Lambi,3.5,0.0
+84,Gidderbaha,2.7,0.0
+85,Malout (SC),1.7,0.0
+86,Muktsar,0.7,0.0
+87,Faridkot,4.6,0.0
+88,Kotkapura,1.1,0.0
+89,Jaitu (SC),1.4,0.0
+90,Rampura Phul,3.3,0.0
+91,Bhucho Mandi (SC),3.8,0.0
+92,Bathinda Urban,5.7,0.0
+93,Bathinda Rural (SC),7.4,0.0
+94,Talwandi Sabo,1.1,0.0
+95,Maur,0.5,0.0
+96,Mansa,2.3,0.0
+97,Sardulgarh,3.1,0.0
+98,Budhlada (SC),1.0,0.0
+99,Lehra,2.3,0.0
+100,Dirba (SC),1.3,0.0
+101,Sunam,1.4,0.0
+102,Bhadaur (SC),0.9,0.0
+103,Barnala,0.8,0.0
+104,Mehal Kalan (SC),1.2,0.0
+105,Malerkotla,12.7,0.0
+106,Amargarh,9.0,0.0
+107,Dhuri,1.1,0.0
+108,Sangrur,2.5,0.0
+109,Nabha (SC),3.7,0.0
+110,Patiala Rural,5.1,0.0
+111,Rajpura,4.8,0.0
+112,Dera Bassi,1.5,0.0
+113,Ghanaur,4.1,0.0
+114,Sanour,3.6,0.0
+115,Patiala,20.1,0.0
+116,Samana,7.6,0.0
+117,Shutrana (SC),3.7,0.0

@@ -79,16 +79,16 @@ function getv(s,k){return s[k]}
 function draw(){
   const k=$('ind').value, svg=$('map'); svg.innerHTML='';
   svg.setAttribute('viewBox',D.viewBox.join(' ')); scaleStroke();
-  const vals=D.seats.map(s=>getv(s,k)), lo=k==='people'?Math.min(...vals):0, hi=k==='people'?Math.max(...vals):Math.max(10,Math.ceil(Math.max(...vals)/10)*10);
+  const vals=D.seats.map(s=>getv(s,k)).filter(v=>v!==null), lo=k==='people'?Math.min(...vals):0, hi=k==='people'?Math.max(...vals):Math.max(10,Math.ceil(Math.max(...vals)/10)*10);
   $('lo').textContent=k==='people'?fmt(lo):lo+'%'; $('hi').textContent=k==='people'?fmt(hi):hi+'%';
   D.seats.forEach(s=>{
     const p=document.createElementNS('http://www.w3.org/2000/svg','path');
-    p.setAttribute('d',s.d); p.setAttribute('fill',color((getv(s,k)-lo)/((hi-lo)||1)));
+    p.setAttribute('d',s.d); p.setAttribute('fill',getv(s,k)===null?'#c9c9c9':color((getv(s,k)-lo)/((hi-lo)||1)));
     p.setAttribute('tabindex','0'); p.setAttribute('aria-label',s.name+', seat '+s.n);
     p.dataset.n=s.n;
     if(s.covers) p.setAttribute('fill','#c9c9c9');
     p.addEventListener('click',()=>pick(s.n)); p.addEventListener('keydown',e=>{if(e.key==='Enter')pick(s.n)});
-    const t=document.createElementNS('http://www.w3.org/2000/svg','title'); t.textContent=s.name+' ('+s.n+'): '+(s.covers?'not shown (see note)':(k==='people'?fmt(s[k]):'about '+s[k]+'%')); p.appendChild(t);
+    const t=document.createElementNS('http://www.w3.org/2000/svg','title'); t.textContent=s.name+' ('+s.n+'): '+(s.covers?'not shown (see note)':(s[k]===null?'no data':k==='people'?fmt(s[k]):'about '+s[k]+'%')); p.appendChild(t);
     svg.appendChild(p);
   });
   $('mapnote').textContent=D.seats.some(s=>s.covers)?'Grey shapes cannot be shown as single seats: the outline file has no separate outlines for the city seats inside them.':'';
@@ -106,15 +106,19 @@ function pick(n){
   }
   h+='<p class="note">2011 Census people placed in this seat: about '+fmt(s.people)+' (state average per seat: '+fmt(Math.round(D.seats.reduce((a,x)=>a+x.people,0)/D.seats.length))+')</p>';
   h+='<table><tr><th>Group</th><th class="num">This seat</th><th class="num">Plausible range</th><th class="num">State</th></tr>';
-  const row=(lab,k,r)=>{const v=s[k],lo=Math.max(0,v-r),hi=Math.min(100,v+r);return '<tr><td>'+lab+'</td><td class="num">'+v.toFixed(1)+'%</td><td class="num">'+Math.round(lo)+' to '+Math.round(hi)+'%</td><td class="num">'+D.ref[k]+'%</td></tr>'};
+  const row=(lab,k,r)=>{if(s[k]===null)return '';const v=s[k],lo=Math.max(0,v-r),hi=Math.min(100,v+r);return '<tr><td>'+lab+'</td><td class="num">'+v.toFixed(1)+'%</td><td class="num">'+Math.round(lo)+' to '+Math.round(hi)+'%</td><td class="num">'+D.ref[k]+'%</td></tr>'};
   h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rs)+row('Urban people','urban',rs);
   h+='</table>';
   if(s.langs.length) h+='<p><b>Mother tongues (largest):</b> '+s.langs.map(l=>l[0].replace(/^\d+ /,'')+' '+l[1].toFixed(0)+'%').join(', ')+'</p>';
+  if(!D.has_rel) h+='<p class="note">Religion and mother tongue are not yet included for this state: they need the state tables from the Census, still to be added.</p>';
   h+='<p class="note">The range is the estimate plus or minus the working error for the state (in percentage points), cut off at 0 and 100. It is a working placeholder from the tests in the repository, not confidence intervals. A difference smaller than the range says nothing. State figures are the same estimates added across the state.</p>';
   $('panel').innerHTML=h;
 }
 async function load(code){
   D=await (await fetch('data/'+code+'.json')).json(); sel=null;
+  const relOpts=['muslim','hindu','christian'];
+  [...$('ind').options].forEach(o=>{o.hidden=o.disabled=(!D.has_rel&&relOpts.includes(o.value))});
+  if(!D.has_rel&&relOpts.includes($('ind').value))$('ind').value='sc';
   $('panel').innerHTML='<p class="note">'+D.name+': '+D.seats.length+' of '+D.seats_expected+' seats shown.'+(D.note?' '+D.note:'')+' Click a seat on the map.</p>';
   const sp=$('seatpick'); sp.innerHTML='<option value="">Choose a seat…</option>'+D.seats.map(s=>'<option value="'+s.n+'">'+s.n+' '+s.name+'</option>').join('');
   sp.onchange=()=>{if(sp.value)pick(+sp.value)};

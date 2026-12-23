@@ -9,6 +9,9 @@ import math
 RE=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AC=os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC')
 NAMES={'10':'BIHAR','24':'GUJARAT','27':'MAHARASHTRA','29':'KARNATAKA','32':'KERALA'}
+for _f in sorted(glob.glob(RE+'/states/*/config.json')):
+    _c=json.load(open(_f))
+    if _c.get('datameet_name'): NAMES[_c['state_code']]=_c['datameet_name']
 rd=shapefile.Reader(AC); F=[f[0] for f in rd.fields[1:]]
 geo=collections.defaultdict(lambda:collections.defaultdict(list)); meta={}
 for sr in rd.iterShapeRecords():
@@ -25,10 +28,14 @@ def paths(g,k,tol):
             out.append('M'+'L'.join(f'{x} {y}' for x,y in pts)+'Z')
     return ''.join(out)
 index=[]
-for code,nm in NAMES.items():
+for code,nm in sorted(NAMES.items(),key=lambda x:json.load(open(f'{RE}/states/{x[0]}/config.json'))['name']):
     cfg=json.load(open(f'{RE}/states/{code}/config.json'))
-    est={r['seat']:r for r in csv.DictReader(open(f'{RE}/states/{code}/seat_estimates_census2011_on_datameet_map.csv'))}
-    lan={r['seat']:r for r in csv.DictReader(open(f'{RE}/states/{code}/seat_languages_census2011_on_datameet_map.csv'))}
+    _ef=f'{RE}/states/{code}/seat_estimates_census2011_on_datameet_map.csv'
+    if not os.path.exists(_ef): continue
+    est={r['seat']:r for r in csv.DictReader(open(_ef))}
+    has_rel=cfg.get('range_religion') is not None
+    _lf=f'{RE}/states/{code}/seat_languages_census2011_on_datameet_map.csv'
+    lan={r['seat']:r for r in csv.DictReader(open(_lf))} if os.path.exists(_lf) else {}
     allg=unary_union([g for v in geo[code].values() for g in v]); minx,miny,maxx,maxy=allg.bounds
     k=(math.cos(math.radians((miny+maxy)/2)),); tol=0.004 if (maxx-minx)<8 else 0.01
     seats=[]
@@ -40,12 +47,12 @@ for code,nm in NAMES.items():
         langs=sorted(langs,key=lambda x:-x[1])[:4]
         seats.append(dict(n=no,name=meta[(code,no)]['AC_NAME'].strip(),res=tags.group(1) if tags else '',d=paths(unary_union(gl),k,tol),
           people=int(float(e['people_est'])),urban=float(e['urban_pct']),sc=float(e['sc_pct']),st=float(e['st_pct']),
-          hindu=float(e['hindu_pct']),muslim=float(e['muslim_pct']),christian=float(e['christian_pct']),other=float(e['other_pct']),
+          hindu=float(e['hindu_pct']) if has_rel else None,muslim=float(e['muslim_pct']) if has_rel else None,christian=float(e['christian_pct']) if has_rel else None,other=float(e['other_pct']) if has_rel else None,
           covers=e.get('covers_seats',''),langs=langs))
     vb=[round(minx*k[0],3),round(-maxy,3),round((maxx-minx)*k[0],3),round(maxy-miny,3)]
     tot=sum(s['people'] for s in seats)
-    ref={g:round(sum(s['people']*s[g] for s in seats)/tot,1) for g in('urban','sc','st','hindu','muslim','christian','other')}
-    json.dump(dict(code=code,name=cfg['name'],seats_expected=cfg['assembly_seats'],range_religion=cfg['range_religion'],range_sc_st=cfg['range_sc_st'],viewBox=vb,ref=ref,seats=seats,note=cfg.get('notes','')),open(f'{RE}/site/data/{code}.json','w'),separators=(',',':'))
-    index.append(dict(code=code,name=cfg['name'],seats=len(seats)))
+    ref={g:round(sum(s['people']*s[g] for s in seats)/tot,1) for g in(('urban','sc','st','hindu','muslim','christian','other') if has_rel else ('urban','sc','st'))}
+    json.dump(dict(code=code,name=cfg['name'],seats_expected=cfg['assembly_seats'],range_religion=cfg['range_religion'],has_rel=has_rel,range_sc_st=cfg['range_sc_st'],viewBox=vb,ref=ref,seats=seats,note=cfg.get('notes','')),open(f'{RE}/site/data/{code}.json','w'),separators=(',',':'))
+    index.append(dict(code=code,name=cfg['name'],seats=len(seats),has_rel=has_rel))
     print(code,cfg['name'],len(seats),'seats',os.path.getsize(f'{RE}/site/data/{code}.json')//1024,'KB')
 json.dump(index,open(f'{RE}/site/data/index.json','w'))

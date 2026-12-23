@@ -1,0 +1,235 @@
+seat,name,max_abs_change_sc,max_abs_change_st
+1,Gummidipoondi,1.9,0.6
+2,Ponneri (SC),7.9,0.9
+3,Tiruttani,0.8,0.3
+4,Thiruvallur,3.0,0.4
+5,Poonamallee (SC),9.7,0.4
+6,Avadi,4.4,0.4
+7,Maduravoyal,8.5,0.1
+8,Ambattur,4.8,0.2
+9,Madavaram,10.1,1.2
+10,Tiruvottiyur,7.0,0.3
+11,Dr.Radhakrishnan Naga,16.7,0.2
+12,Perambur,4.4,0.1
+13,Kolathur,4.6,0.1
+14,Villivakkam,4.9,0.1
+15,Thiru-Vi-Ka-Nagar(SC),0.2,0.0
+16,Egmore (SC),0.1,0.0
+17,Royapuram,16.8,0.2
+18,Harbour,16.8,0.2
+19,Chepauk-Thiruvalliken,16.8,0.2
+20,Thousand Lights,0.5,0.0
+21,Anna Nagar,2.5,0.1
+22,Virugampakkam,4.6,0.0
+23,Saidapet,3.4,0.0
+24,Thiyagarayanagar,4.3,0.0
+25,Mylapore,16.8,0.2
+26,Velachery,0.8,0.0
+27,Shozhinganallur,3.6,0.5
+28,Alandur,4.3,0.1
+29,Sriperumbudur (SC),9.2,0.3
+30,Pallavaram,4.7,0.2
+31,Tambaram,5.6,0.5
+32,Chengalpattu,3.3,0.3
+33,Thiruporur,3.9,0.2
+34,Cheyyur (SC),3.9,0.2
+35,Madurantakam (SC),4.0,0.3
+36,Uthiramerur,5.7,0.7
+37,Kancheepuram,7.6,0.3
+38,Arakkonam (SC),2.2,0.2
+39,Sholingur,2.1,0.3
+40,Katpadi,1.1,0.4
+41,Ranipet,2.5,0.1
+42,Arcot,2.9,0.3
+43,Vellore,3.3,0.4
+44,Anaikattu,4.9,12.6
+45,Kilvaithinankuppam(SC,3.0,0.0
+46,Gudiyattam (SC),3.7,0.2
+47,Vaniyambadi,4.9,5.5
+48,Ambur,3.2,0.5
+49,Jolarpet,2.8,1.0
+50,Tiruppattur,2.0,4.5
+51,Uthangarai (SC),3.7,1.1
+52,Bargur,1.0,0.3
+53,Krishnagiri,0.8,0.4
+54,Veppanahalli,1.0,0.4
+55,Hosur,0.7,0.1
+56,Thalli,0.4,0.7
+57,Palacodu,0.8,0.5
+58,Pennagaram,0.8,1.4
+59,Dharmapuri,1.4,0.8
+60,Pappireddippatti,5.2,2.4
+61,Harur (SC),0.7,5.4
+62,Chengam (SC),1.4,2.9
+63,Tiruvannamalai,2.0,0.9
+64,Kilpennathur,1.6,0.6
+65,Kalasapakkam,4.0,5.5
+66,Polur,1.7,0.2
+67,Arani,1.6,0.2
+68,Cheyyar,1.0,0.3
+69,Vandavasi (SC),1.9,0.2
+70,Vandavasi (SC),0.8,0.5
+71,Mailam,4.7,0.5
+72,Tindivanam (SC),7.3,0.4
+73,Vanur (SC),4.4,0.3
+74,Viluppuram,7.9,0.1
+75,Vikravandi,3.4,0.5
+76,Tirukkoyilur,2.1,0.6
+77,Ulundurpettai,1.7,0.0
+78,Rishivandiyam,3.7,0.9
+79,Sankarapuram,4.4,11.3
+80,Kallakurichi (SC),3.8,0.1
+81,Gangavalli (SC),1.7,1.8
+82,Attur(SC),1.0,2.5
+83,Yercaud (ST),4.2,9.6
+84,Omalur,1.7,2.0
+85,Mettur,1.5,1.5
+86,Edappadi,1.9,0.7
+87,Sankari,2.7,0.2
+88,Salem (West),6.8,0.5
+89,Salem (North),2.4,0.2
+90,Salem (South),7.6,1.8
+91,Veerapandi,2.7,1.6
+92,Rasipuram (SC),2.3,2.0
+93,Senthamangalam(ST),4.9,7.0
+94,Namakkal,1.9,0.2
+95,Paramathi-Velur,5.4,0.0
+96,Tiruchengodu,2.3,0.0
+97,Kumarapalayam,6.8,0.0
+98,Erode (East),2.0,0.1
+99,Erode (West),4.3,0.0
+100,Modakkurichi,4.2,0.1
+101,Dharapuram (SC),1.5,0.0
+102,Kangayam,1.3,0.0
+103,Perundurai,4.1,0.0
+104,Bhavani,2.7,0.6
+105,Anthiyur,1.7,1.3
+106,Gobichettipalayam,2.6,0.2
+107,Bhavanisagar,1.1,1.9
+108,Udhagamandalam,2.2,0.8
+109,Gudalur (SC),0.9,0.7
+110,Coonoor,2.4,2.3
+111,Mettuppalayam,3.4,0.8
+112,Avanashi (SC),7.5,0.0
+113,Tiruppur (North),8.1,0.1
+114,Tiruppur (South),3.2,0.2
+115,Palladam,6.5,0.1
+116,Sulur,3.4,0.0
+117,Kavundampalayam,2.1,1.1
+118,Coimbatore(North),2.2,0.3
+119,Thondamuthur,5.3,1.1
+120,Coimbatore(South),0.7,0.1
+121,Singanallur,2.4,0.0
+122,Kinathukadavu,4.2,1.0
+123,Pollachi,3.2,0.7
+124,Valparai (SC),3.2,0.6
+125,Udumalaipettai,2.0,0.1
+126,Madathukulam,4.4,0.6
+127,Palani,0.5,0.2
+128,Oddanchatram,1.6,0.1
+129,Athoor,3.6,0.3
+130,Nilakkottai (SC),1.5,0.3
+131,Natham,2.3,0.1
+132,Dindigul,14.6,0.1
+133,Vedasandur,2.6,0.0
+134,Aravakurichi,3.0,0.0
+135,Karur,2.3,0.0
+136,Krishnarayapuram(SC),4.7,0.1
+137,Kulithalai,2.7,0.1
+138,Manapparai,1.4,0.0
+139,Srirangam,3.1,0.1
+140,Tiruchirappalli,1.6,0.1
+141,Tiruchirappalli,6.1,0.0
+142,Thiruverumbur,4.5,0.1
+143,Lalgudi,1.6,0.1
+144,Manachanallur,1.8,0.1
+145,Musiri,2.6,0.4
+146,Thuraiyur (SC),1.1,2.6
+147,Perambalur (SC),1.0,1.8
+148,Kunnam,2.7,0.2
+149,Ariyalur,2.4,0.3
+150,Jayankondam,4.5,0.6
+151,Tittakudi (SC),4.4,0.3
+152,Vriddhachalam,4.6,0.3
+153,Neyveli,2.1,0.2
+154,Panruti,6.2,0.1
+155,Cuddalore,5.0,0.1
+156,Kurinjipadi,8.3,0.3
+157,Bhuvanagiri,7.5,0.2
+158,Chidambaram,3.3,1.0
+159,Kattumannarkoil(SC),4.7,0.4
+160,Sirkazhi (SC),2.9,0.3
+161,Mayiladuthurai,13.0,0.1
+162,Poompuhar,3.1,0.2
+163,Nagapattinam,15.4,0.3
+164,Kilvelur (SC),8.2,0.1
+165,Vedaranyam,3.4,0.0
+166,Thiruthuraipoondi(SC),4.7,0.0
+167,Mannargudi,8.3,0.1
+168,Thiruvarur,5.8,0.1
+169,Nannilam,5.6,0.1
+170,Thiruvidaimarudur,5.1,0.0
+171,Kumbakonam,7.8,0.1
+172,Papanasam,5.0,0.1
+173,Thiruvaiyaru,7.6,0.0
+174,Thanjavur,7.2,0.1
+175,Orathanadu,2.2,0.1
+176,Pattukkottai,3.0,0.1
+177,Peravurani,2.7,0.2
+178,Gandharvakottai(SC),1.6,0.1
+179,Viralimalai,3.0,0.1
+180,Pudukkottai,2.2,0.1
+181,Thirumayam,2.5,0.1
+182,Alangudi,1.8,0.1
+183,Aranthangi,1.8,0.1
+184,Karaikudi,4.8,0.0
+185,Tiruppattur,1.9,0.0
+186,Sivaganga,1.9,0.1
+187,Manamadurai(SC),1.9,0.0
+188,Melur,3.3,0.0
+189,Madurai East,7.6,0.3
+190,Sholavandan(SC),5.8,0.8
+191,Madurai North,6.6,0.2
+192,Madurai South,7.8,0.2
+193,Madurai Central,6.1,0.2
+194,Madurai West,5.5,1.2
+195,Thiruparankundram,4.3,0.2
+196,Thirumangalam,1.9,0.1
+197,Usilampatti,3.5,0.3
+198,Andipatti,2.3,0.1
+199,Periyakulam,2.9,0.4
+200,Bodinayakanur,2.2,0.1
+201,Cumbum,4.2,0.1
+202,Rajapalayam,2.6,0.1
+203,Srivilliputhur(SC),3.7,0.1
+204,Sattur,3.6,0.1
+205,Sivakasi,4.7,0.1
+206,Virudhunagar,3.7,0.0
+207,Aruppukkottai,1.8,0.1
+208,Tiruchuli,3.8,0.0
+209,Paramakudi (SC),5.1,0.1
+210,Tiruvadanai,3.6,0.2
+211,Ramanathapuram,3.5,0.1
+212,Mudhukulathur,2.5,0.0
+213,Vilathikulam,2.8,0.1
+214,Thoothukkudi,12.0,0.2
+215,Tiruchendur,1.5,0.2
+216,Srivaikuntam,2.3,0.2
+217,Ottapidaram(SC),12.1,0.2
+218,Kovilpatti,4.1,0.2
+219,Sankarankovil(SC),3.7,0.1
+220,Vasudevanallur(SC),1.7,0.1
+221,Kadayanallur,1.0,0.1
+222,Tenkasi,2.8,0.1
+223,Alangulam,2.6,0.1
+224,Tirunelveli,5.4,0.1
+225,Ambasamudram,1.0,0.3
+226,Palayamkottai,2.0,0.1
+227,Nanguneri,2.6,0.3
+228,Radhapuram,1.1,0.2
+229,Kanniyakumari,1.0,0.1
+230,Nagercoil,1.7,0.1
+231,Colachel,1.6,0.1
+232,Padmanabhapuram,1.5,0.6
+233,Vilavancode,0.4,0.6
+234,Killiyoor,0.8,0.1
