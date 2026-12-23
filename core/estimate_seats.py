@@ -35,7 +35,7 @@ def share(k):
     t=sum(g)
     if t<=0: return None   # a row with no people has no mix
     return [x/t for x in g]
-vil={};twn={}
+vil={};twn={};_tw={}
 with open(CD+'/pca_village.csv') as f:
     rd=csv.reader(f); next(rd)
     for r in rd:
@@ -43,7 +43,13 @@ with open(CD+'/pca_village.csv') as f:
 with open(CD+'/pca_town.csv') as f:
     rd=csv.reader(f); next(rd)
     for r in rd:
-        if r[0]==st and r[6]=='TOWN' and r[8]=='Urban': twn[(r[1],r[2],r[3])]=(int(r[10]),int(r[16]),int(r[19]))
+        if r[0]==st and r[6]=='TOWN' and r[8]=='Urban': _tw.setdefault((r[1],r[2],r[3]),[]).append((r[7],int(r[10]),int(r[16]),int(r[19])))
+# Rows named "(M Corp. + OG)" or "(M + OG)" already contain the town's plain row plus its outgrowths. Where one exists for a
+# town in a sub-district, use it alone; otherwise sum the plain rows. This makes the town rows add up to the state urban total
+# in every state (Kerala was 2.14 million over before); see docs/ORDER_CHECKS.md.
+for _k,_rs in _tw.items():
+    _use=[x for x in _rs if '+ OG' in x[0]] or _rs
+    twn[_k]=tuple(sum(x[i] for x in _use) for i in (1,2,3))
 import gzip
 LG={}  # (level,district,area) -> {code:(name,total,rural,urban)}
 with gzip.open(RE+'/data/census2011/c16_mother_tongue_2011.csv.gz','rt') as f:
@@ -92,7 +98,7 @@ TDT={}
 for (a,b,c) in twn:
     if b=='99999': TDT.setdefault((a,c),(a,b,c))
 SDA=collections.defaultdict(lambda:collections.defaultdict(float))   # (district,sub-district) -> seat -> rural people (written when SD_OUT is set)
-used=collections.Counter(); lost=collections.Counter(); nomix=collections.Counter(); seen=set()
+used=collections.Counter(); lost=collections.Counter(); snapped=collections.Counter(); nomix=collections.Counter(); seen=set()
 with open(SH) as f:
     for l in f:
         if '"pc11_s_id": "%s"'%st not in l[:80]: continue
@@ -133,6 +139,10 @@ with open(SH) as f:
                     if o>=0: tw[keys[o]]+=ww
                 T_=sum(tw.values())
                 if T_>0: parts=[(sk,v) for sk,v in tw.items()]; tot=T_
+        if tot<=0:
+            # polygon touches no seat (coastal or island fragments the outline file does not cover): give it to the nearest seat within 15 km
+            _n=tree.query_nearest(g,max_distance=15000,all_matches=False)
+            if len(_n): parts=[(keys[int(_n[0])],1.0)]; tot=1.0; snapped[kind]+=pop
         if tot<=0: lost[kind]+=pop; continue
         for s,x in parts:
             w=x/tot; a=acc[s]
@@ -154,7 +164,7 @@ if os.environ.get('SD_OUT'):
     for (d,sd),m in sorted(SDA.items()):
         for s,v in sorted(m.items()): ws.writerow([d,sd,s,round(v)])
 print('rural people placed %.2f%% of census villages; urban placed %.2f%% of census towns'%(100*used['rural']/cenpop['rural'],100*used['urban']/max(cenpop['urban'],1)),
-      '| lost',dict(lost),'| used default mix',dict(nomix),'| seats',len(keys),'| total placed',round(sum(a['pop'] for a in acc.values())))
+      '| lost',dict(lost),'| snapped to nearest seat',dict(snapped),'| used default mix',dict(nomix),'| seats',len(keys),'| total placed',round(sum(a['pop'] for a in acc.values())))
 
 if not LANGS: sys.exit(0)
 wl=csv.writer(open(out.replace('.csv','_languages.csv'),'w',newline=''))
