@@ -7,6 +7,9 @@ A strictly non-commercial, public-source citizens' tool that collects the eviden
 ## Wave 1 states
 Bihar (10), Gujarat (24), Karnataka (29), Kerala (32), Maharashtra (27). Planned release order: Bihar, Kerala, Karnataka, then Maharashtra, then Gujarat. States are published as clearly labelled unreviewed drafts; outside review and corrections follow release.
 
+## Draft explorer
+`site/index.html` shows the draft seat tables for Bihar, Gujarat, Karnataka, Kerala and Maharashtra on a map, with error ranges and caveats. Rebuild its data with `python3 core/build_site_data.py`. When GitHub Pages is on (Settings, Pages, deploy from branch `main`, folder `/ (root)`) it is public at https://zshan1856.github.io/india-delimitation-evidence/. All states are unreviewed drafts.
+
 ## What is here so far
 - `core/` – checks that run for every state (boundary join, Census code join).
 - `states/<code>/config.json` – one small config per state.

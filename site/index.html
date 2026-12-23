@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India delimitation evidence: draft seat explorer</title>
+<style>
+:root{--ink:#1f2933;--muted:#5f6b76;--line:#d9dee3;--bg:#fafaf8;--accent:#1d4e89;--warn:#8a5a00;--warnbg:#fff4d6}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header,main,footer{max-width:1100px;margin:0 auto;padding:0 16px}
+h1{font-size:22px;margin:18px 0 4px}
+.sub{color:var(--muted);margin:0 0 12px}
+.banner{background:var(--warnbg);border:1px solid #ecd28a;color:#4d3500;border-radius:8px;padding:10px 14px;margin:10px 0 14px;font-size:14px}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:10px}
+label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;min-width:200px}
+.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.mapbox{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px}
+svg{width:100%;height:auto;max-height:70vh;display:block}
+svg path{stroke:#fff;stroke-width:var(--sw,.01);stroke-linejoin:round;cursor:pointer}
+svg path:hover,svg path.sel{stroke:#111;stroke-width:var(--sws,.03)}
+svg path.dim{opacity:.18}
+svg path:focus{outline:none}
+.legend{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin-top:6px}
+.bar{height:10px;flex:1;border-radius:3px;background:linear-gradient(90deg,#eef3f8,#1d4e89)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-height:200px}
+.panel h2{font-size:18px;margin:0 0 2px}
+.chip{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:10px;padding:0 8px;margin-left:6px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+td,th{padding:4px 6px;border-bottom:1px solid #eef0f2;text-align:left}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted)}
+.warn{font-size:13px;background:var(--warnbg);border:1px solid #ecd28a;border-radius:6px;padding:6px 8px;margin:8px 0}
+footer{font-size:13px;color:var(--muted);padding-bottom:30px;margin-top:18px}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+<h1>India delimitation evidence: draft seat explorer</h1>
+<p class="sub">How the people counted in the 2011 Census fall across today's Assembly seats, state by state. Indicators and evidence, not a verdict.</p>
+<div class="banner"><b>Unreviewed draft.</b> These are estimates, not official counts, and no one outside the project has checked them yet. Every figure carries an error range. Corrections are welcome in the repository's issues. Non-commercial use only.</div>
+<div class="controls">
+<label>State<select id="state"></select></label>
+<label>Show on map<select id="ind">
+<option value="muslim">Muslim share of people (%)</option>
+<option value="hindu">Hindu share of people (%)</option>
+<option value="christian">Christian share of people (%)</option>
+<option value="sc">Scheduled Caste share (%)</option>
+<option value="st">Scheduled Tribe share (%)</option>
+<option value="urban">Urban share (%)</option>
+<option value="people">People in the seat (2011 Census)</option>
+</select></label>
+</div>
+</header>
+<main>
+<div class="grid">
+<div class="mapbox"><svg id="map" role="img" aria-label="Map of seats"></svg>
+<div class="legend"><span id="lo">0</span><div class="bar"></div><span id="hi">100</span></div>
+<div class="note" id="mapnote"></div></div>
+<div class="panel" id="panel"><p class="note">Pick a state, then click a seat on the map or choose one below.</p></div>
+</div>
+<p><label>Find a seat<select id="seatpick"></select></label></p>
+</main>
+<footer>
+<p><b>How these numbers are made.</b> The Census 2011 counts people by village and town. Each village is placed on the seat outlines by area overlap, and takes its sub-district's religion and mother-tongue mix; towns take their own language counts. Scheduled Caste and Scheduled Tribe counts are the Census's own, village by village. The ranges come from tests described in each state's folder in the repository: they are working placeholders, not statistical confidence intervals. These are 2011 people on the current seat outlines, not the counts the Delimitation Commission used.</p>
+<p><b>Sources.</b> Census of India 2011 (Office of the Registrar General and Census Commissioner); village outlines from SHRUG (Development Data Lab); seat outlines from DataMeet (built from Election Commission of India data). Full credits and licences are in the repository: <a href="https://github.com/zshan1856/india-delimitation-evidence">github.com/zshan1856/india-delimitation-evidence</a>. Code under PolyForm Noncommercial 1.0.0; data tables CC BY-NC-SA 4.0.</p>
+<p>The Assam pilot, with its own method and tests, is at <a href="https://zshan1856.github.io/assam-delimitation-evidence/">the Assam explorer</a>.</p>
+</footer>
+<script>
+const $=id=>document.getElementById(id);
+const IND={muslim:'Muslim share',hindu:'Hindu share',christian:'Christian share',sc:'Scheduled Caste share',st:'Scheduled Tribe share',urban:'Urban share',people:'People'};
+let D=null,sel=null;
+const fmt=n=>n.toLocaleString('en-IN');
+function color(t){const a=[238,243,248],b=[29,78,137];return 'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*t)).join(',')+')'}
+function getv(s,k){return s[k]}
+function draw(){
+  const k=$('ind').value, svg=$('map'); svg.innerHTML='';
+  svg.setAttribute('viewBox',D.viewBox.join(' ')); scaleStroke();
+  const vals=D.seats.map(s=>getv(s,k)), lo=k==='people'?Math.min(...vals):0, hi=k==='people'?Math.max(...vals):Math.max(10,Math.ceil(Math.max(...vals)/10)*10);
+  $('lo').textContent=k==='people'?fmt(lo):lo+'%'; $('hi').textContent=k==='people'?fmt(hi):hi+'%';
+  D.seats.forEach(s=>{
+    const p=document.createElementNS('http://www.w3.org/2000/svg','path');
+    p.setAttribute('d',s.d); p.setAttribute('fill',color((getv(s,k)-lo)/((hi-lo)||1)));
+    p.setAttribute('tabindex','0'); p.setAttribute('aria-label',s.name+', seat '+s.n);
+    p.dataset.n=s.n;
+    if(s.covers) p.setAttribute('fill','#c9c9c9');
+    p.addEventListener('click',()=>pick(s.n)); p.addEventListener('keydown',e=>{if(e.key==='Enter')pick(s.n)});
+    const t=document.createElementNS('http://www.w3.org/2000/svg','title'); t.textContent=s.name+' ('+s.n+'): '+(s.covers?'not shown (see note)':(k==='people'?fmt(s[k]):'about '+s[k]+'%')); p.appendChild(t);
+    svg.appendChild(p);
+  });
+  $('mapnote').textContent=D.seats.some(s=>s.covers)?'Grey shapes cannot be shown as single seats: the outline file has no separate outlines for the city seats inside them.':'';
+  if(sel!==null) mark();
+}
+function scaleStroke(){const svg=$('map'),k=D.viewBox[2]/(svg.clientWidth||600);svg.style.setProperty('--sw',(0.7*k).toFixed(5));svg.style.setProperty('--sws',(2*k).toFixed(5))}
+window.addEventListener('resize',()=>{if(D)scaleStroke()});
+function mark(){document.querySelectorAll('#map path').forEach(p=>p.classList.toggle('sel',+p.dataset.n===sel))}
+function pick(n){
+  sel=n; mark(); $('seatpick').value=n;
+  const s=D.seats.find(x=>x.n===n), rr=D.range_religion, rs=D.range_sc_st;
+  let h='<h2>'+s.name+'<span class="chip">seat '+s.n+'</span>'+(s.res?'<span class="chip">reserved '+s.res+'</span>':'')+'</h2>';
+  if(s.covers){
+    h+='<div class="warn">The seat outlines in our source file do not separate the city seats '+s.covers+'. This shape is only part of that group, so its numbers are <b>not</b> a figure for this single seat. Leave it out of any comparison.</div>';
+  }
+  h+='<p class="note">2011 Census people placed in this seat: about '+fmt(s.people)+' (state average per seat: '+fmt(Math.round(D.seats.reduce((a,x)=>a+x.people,0)/D.seats.length))+')</p>';
+  h+='<table><tr><th>Group</th><th class="num">This seat</th><th class="num">Plausible range</th><th class="num">State</th></tr>';
+  const row=(lab,k,r)=>{const v=s[k],lo=Math.max(0,v-r),hi=Math.min(100,v+r);return '<tr><td>'+lab+'</td><td class="num">'+v.toFixed(1)+'%</td><td class="num">'+Math.round(lo)+' to '+Math.round(hi)+'%</td><td class="num">'+D.ref[k]+'%</td></tr>'};
+  h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rs)+row('Urban people','urban',rs);
+  h+='</table>';
+  if(s.langs.length) h+='<p><b>Mother tongues (largest):</b> '+s.langs.map(l=>l[0].replace(/^\d+ /,'')+' '+l[1].toFixed(0)+'%').join(', ')+'</p>';
+  h+='<p class="note">The range is the estimate plus or minus the working error for the state (in percentage points), cut off at 0 and 100. It is a working placeholder from the tests in the repository, not confidence intervals. A difference smaller than the range says nothing. State figures are the same estimates added across the state.</p>';
+  $('panel').innerHTML=h;
+}
+async function load(code){
+  D=await (await fetch('data/'+code+'.json')).json(); sel=null;
+  $('panel').innerHTML='<p class="note">'+D.name+': '+D.seats.length+' of '+D.seats_expected+' seats shown.'+(D.note?' '+D.note:'')+' Click a seat on the map.</p>';
+  const sp=$('seatpick'); sp.innerHTML='<option value="">Choose a seat…</option>'+D.seats.map(s=>'<option value="'+s.n+'">'+s.n+' '+s.name+'</option>').join('');
+  sp.onchange=()=>{if(sp.value)pick(+sp.value)};
+  draw();
+}
+(async()=>{
+  const idx=await (await fetch('data/index.json')).json();
+  $('state').innerHTML=idx.map(s=>'<option value="'+s.code+'">'+s.name+'</option>').join('');
+  $('state').onchange=()=>load($('state').value); $('ind').onchange=draw;
+  const q=new URLSearchParams(location.search).get('state'); if(q&&idx.some(s=>s.code===q))$('state').value=q;
+  load($('state').value);
+})();
+</script>
+</body>
+</html>

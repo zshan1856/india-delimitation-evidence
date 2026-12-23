@@ -1,1 +1,10 @@
-{"state_code":"29","name":"Karnataka","assembly_seats":224,"status":"wave 1, audit stage (M2)","census_state_id":"29","notes":"Seat counts as in the DataMeet file; verify against the delimitation order before release (see DATA_GAPS.md)."}
+{
+ "state_code": "29",
+ "name": "Karnataka",
+ "assembly_seats": 224,
+ "status": "wave 1, audit stage (M2)",
+ "census_state_id": "29",
+ "notes": "Seat counts as in the DataMeet file; verify against the delimitation order before release (see DATA_GAPS.md).",
+ "range_religion": 8,
+ "range_sc_st": 5
+}

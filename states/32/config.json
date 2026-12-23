@@ -1,1 +1,10 @@
-{"state_code":"32","name":"Kerala","assembly_seats":140,"status":"wave 1, audit stage (M2)","census_state_id":"32","notes":"Seat counts as in the DataMeet file; verify against the delimitation order before release (see DATA_GAPS.md)."}
+{
+ "state_code": "32",
+ "name": "Kerala",
+ "assembly_seats": 140,
+ "status": "wave 1, audit stage (M2)",
+ "census_state_id": "32",
+ "notes": "Seat counts as in the DataMeet file; verify against the delimitation order before release (see DATA_GAPS.md).",
+ "range_religion": 15,
+ "range_sc_st": 5
+}
