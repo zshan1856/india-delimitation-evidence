@@ -104,7 +104,9 @@ function pick(n){
   if(s.covers){
     h+='<div class="warn">The seat outlines in our source file do not separate the city seats '+s.covers+'. This shape is only part of that group, so its numbers are <b>not</b> a figure for this single seat. Leave it out of any comparison.</div>';
   }
-  h+='<p class="note">2011 Census people placed in this seat: about '+fmt(s.people)+' (state average per seat: '+fmt(Math.round(D.seats.reduce((a,x)=>a+x.people,0)/D.seats.length))+')</p>';
+  const avg=D.seats.reduce((a,x)=>a+x.people,0)/D.seats.length;
+  h+='<p class="note">2011 Census people placed in this seat: about '+fmt(s.people)+' (state average per seat: '+fmt(Math.round(avg))+')</p>';
+  if(s.people>1.5*avg||s.people<0.5*avg)h+='<p class="warn"><b>Caution:</b> this seat is far from the state average size. Seats in or next to big cities can be shifted, because each town is spread evenly over its shape: dense city seats come out too small and the seats around them too large. Treat these numbers as unreliable.</p>';
   h+='<table><tr><th>Group</th><th class="num">This seat</th><th class="num">Plausible range</th><th class="num">State</th></tr>';
   const row=(lab,k,r)=>{if(s[k]===null)return '';const v=s[k],lo=Math.max(0,v-r),hi=Math.min(100,v+r);return '<tr><td>'+lab+'</td><td class="num">'+v.toFixed(1)+'%</td><td class="num">'+Math.round(lo)+' to '+Math.round(hi)+'%</td><td class="num">'+D.ref[k]+'%</td></tr>'};
   h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rs)+row('Urban people','urban',rs);
