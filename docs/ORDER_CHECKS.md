@@ -57,3 +57,18 @@ What we did: took the mandal lists of all 294 seats from Schedule III, Table A o
 - The remaining gap is mostly the outlines' edges cutting through mandals (the order assigns whole mandals, our outlines are redrawn and approximate), plus mandal names that repeat in a district.
 - Cases that look like outline or labelling errors to check by hand: Nawabpet mandal (Rangareddi; order seat 53 Chevella, outline puts 79% in seat 55 Vikarabad); Pellakur mandal (Nellore; order seat 240 Sullurpeta, 72% in seat 288 Satyavedu); Rajahmundry Rural mandal (order seat 170, 81% in seat 168 Rajanagaram, though the city overlap may explain part); Rowthulapudi mandal (order seat 155, 58% in seat 154 Tuni). Jami mandal splits 50/50 between seats 135 and 138, as the order does (12 of its villages go to seat 135).
 - Not covered: the city seats (Hyderabad, Vijayawada, Visakhapatnam, Guntur, Nellore, Kurnool, Warangal and others, listed by ward) and village lists inside split mandals. Order mandals are from 2004 and Census mandals from 2011, so the match is by name only.
+
+## Update, 24 Dec 2026: seat extents (taluks, tehsils, blocks) for Karnataka, Maharashtra, Tamil Nadu, Gujarat, Odisha
+Same method as Andhra Pradesh and Telangana, now with the general script `core/check_extents_subdistricts.py`: unit names from Table A of the 2008 order (name index only, read through a web fetch; saved as `states/<code>/order_extents_2008_units.csv`) are matched by name to Census 2011 sub-districts, inside the seat's district where the outline file names districts, and we ask how much of each unit's rural population our estimate puts in a seat the order lists it under. Per-seat results: `extent_check_units.csv`.
+
+| State | Units matched / not matched | Rural people in a listed seat | Median seat | Seats under 90% / under 70% |
+|---|---|---|---|---|
+| Karnataka | 160 / 16 | 95.5% | 98.9% | 7 / 6 (of 173) |
+| Maharashtra | 337 / 16 | 97.5% | 98.4% | 6 / 1 (of 210) |
+| Gujarat | 206 / 16 | 97.2% | 97.8% | 2 / 1 (of 137) |
+| Tamil Nadu | 189 / 24 | 94.1% | 98.2% | 19 / 10 (of 185) |
+| Odisha | 240 / 226 | 89.6% | 95.8% | 39 / 15 (of 133) |
+
+What the gaps mostly are: spelling differences between the order and Census (Chikodi/Chikkodi, Chitapur/Chittapur, Homnabad/Humnabad, Tirupattur/Tirupathur) that our name match handles only when close enough; units that several seats share; and outline edges cutting through whole units. Odisha is the weakest check because the order lists many blocks while Census sub-districts are tahasils, so half the units could not be matched. A few cases that look real and are worth checking by hand: Kuthalam (Tamil Nadu, order seat 161, outline puts 82% in seat 162), Kamuthi (order seat 209, 73% in seat 212), Tirupathur (order seat 50, 53% in seat 49), Mundargi (Karnataka, order seat 65, 58% in seat 67), Balangir (Odisha, order seat 68, 70% in seat 66).
+
+Not covered: city and ward seats (Bengaluru, Mumbai, Chennai, Ahmedabad, Surat, Vadodara and others), because the order lists wards. Not in the files: Tamil Nadu seat 71 and the start of 212 (the fetch cut off); Gujarat city seats. The unit lists come from a web fetch that summarised the order, so a few lines may be wrong; every figure here should be rechecked against the Gazette. Still to do: Bihar, Kerala, Madhya Pradesh, Rajasthan, Uttar Pradesh, West Bengal and the smaller states.
