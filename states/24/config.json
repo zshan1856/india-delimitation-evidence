@@ -1,1 +1,36 @@
-{"state_code":"24","name":"Gujarat","assembly_seats":182,"status":"wave 1, audit stage (M2)","census_state_id":"24","notes":"Seat counts as in the DataMeet file; verify against the delimitation order before release (see DATA_GAPS.md)."}
+{
+ "state_code": "24",
+ "name": "Gujarat",
+ "assembly_seats": 182,
+ "status": "wave 1, audit stage (M2)",
+ "census_state_id": "24",
+ "notes": "Outline file has no separate shapes for seats 45-56 (Ahmedabad city) and 160-167 (Surat city); they sit inside the shapes numbered 44 and 159, which are therefore reported as merged groups.",
+ "merged_shapes": {
+  "44": [
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56
+  ],
+  "159": [
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167
+  ]
+ }
+}

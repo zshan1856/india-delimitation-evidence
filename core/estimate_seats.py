@@ -100,10 +100,11 @@ with open(SH) as f:
         used[kind]+=pop
 cenpop={'rural':sum(v[0] for v in vil.values()),'urban':sum(v[0] for v in twn.values())}
 w=csv.writer(open(out,'w',newline=''))
-w.writerow(['seat','name','people_est','urban_pct','sc_pct','st_pct']+[g+'_pct' for g in G])
+MERGED=json.load(open(RE+'/states/%s/config.json'%st)).get('merged_shapes',{})
+w.writerow(['seat','name','covers_seats','people_est','urban_pct','sc_pct','st_pct']+[g+'_pct' for g in G])
 for s in keys:
     a=acc[s]; P=a['pop'] or 1
-    w.writerow([s,nm[s],round(a['pop']),round(100*a['urban']/P,1),round(100*a['sc']/P,1),round(100*a['st']/P,1)]+[round(100*x/(sum(a['rel']) or 1),1) for x in a['rel']])
+    w.writerow([s,nm[s],('%d-%d'%(MERGED[str(s)][0],MERGED[str(s)][-1])) if str(s) in MERGED else '',round(a['pop']),round(100*a['urban']/P,1),round(100*a['sc']/P,1),round(100*a['st']/P,1)]+[round(100*x/(sum(a['rel']) or 1),1) for x in a['rel']])
 print('rural people placed %.2f%% of census villages; urban placed %.2f%% of census towns'%(100*used['rural']/cenpop['rural'],100*used['urban']/max(cenpop['urban'],1)),
       '| lost',dict(lost),'| used default mix',dict(nomix),'| seats',len(keys),'| total placed',round(sum(a['pop'] for a in acc.values())))
 
