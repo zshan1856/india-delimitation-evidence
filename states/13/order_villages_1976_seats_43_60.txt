@@ -1,0 +1,18 @@
+43|Shangnyu;Longpho;Tuimei;Phuktong;Lampong-singha;Tang;Mon Longkai;Hongphoy;Liangnyu;Nyasa;Pongkong
+44|Phomching;Sengha Wamsa;Sengha;Mokok;Sengha Chingnyu;Sengha Tangjen;Nyanyu;Liongwa;Longzang;Wetting;Phuka
+45|Choha Chinglen;Choha Chingnyu;Chen Station;Chingkao Chingcha;Chingkao Chingkao Chingnyu;Wangti;Chenloisho;Chen Wetnyn;Chen Moho
+46|Mon;Yoting;Leangha;Chui;Totok Chingnyu;Totok Chingha;Totok chingku;Choknyu
+47|Champang;Longching;Sowa;Mohung;Aopao;Chinglong;Nganyching;Langmeing;Chingtang
+48|Angphang;Jakphang;Longnam Compound;Chinglong;Ukha;Mopong;Yakshu;Changnyu;Kenchanshu;Yonghong;Yei
+49|Tamlu;Kangching;B/Namsang;Shemnuching;Ngetchungching;Bashola;Tangsa;Yongshei;Yongya;Nian;Yungam
+50|Longleng;Yachem;Yaong;Mongnyu;Pongo;Yongpang;Yangching;Hukpang;Orangkong;Aoching;Sakchi;Mongkitang;Phomching
+51|Noksen;Longra;Kongsang;Litem;Yimrup;Kampong;Yukumsang;Yunyu;Sangtang;Longtang;Yali;Logkong;Bhumpak;Momching;Sauchu;Nakshu
+52|Yangli;Phire-Ahire;Holongba;Sangsomong;Longkhim;Angaba;Lirise;Chungtore;Chimonger;Chare;Alisopur;Tonglong-sore;Longkmipek;Tronger;Old Mangakhi;New Mangakhi;New Tsatanger;Old Tsatanger;Chunglyimti
+53|Tuensang;Ngangbong;Khudeh;Halipong
+54|Chingmelen;Sangsangyu;Maksha;Nyinyem;Konya;Kejok;Makchung;Tuensang;Kuthur;Sotokur;Longtokur;Sibongsang;Hak;Chengtang
+55|Tobu;Bumei;Shamnyu;Tamkong;Yangkhao;Pessao;Monakshu;Changlangshu
+56|Noklak;Yimpang;Taknyu;Waosho;Chingmei;Chentang Saddle;Nokyan;Pangsha;Wansoi;Langanok;Anyashu;Choklan;Nokhu
+57|Tsowao;Lengnyu;Yakao;Fanso;Kenyu;Thonoknyu;Cailiso;Tuktsur;Pang;Chipur;Thongsonyu;Kensong;Pessu;Sanglao;Wue;Metongar;Longtsunger;Chikiponger;Pokphur;Sangkumti
+58|Shamtoor;Shamatorr;Waphur;Lasihiur;Sikiur;Rurur;Leanghonger;Melenchung;Chassir;Sangphur;Yahor;Chessore;Y. Aunner;Shiponger;Liutsukiur;Huker;Kephore;Aiponger
+59|Siyuchong;Yangphire;Thangthore;Old-Mungre;New-Mungre;Shathomi;Lokhami;Phisami;Yangitong;Tsungre;Sitimi;Shishimi;Thazuvi;Nitoi;Honito;Kitangre;Langzanger;Natchhami;Shamphore;Longmatare;Ngoromi;Sanchore;Kesetong;Horongre;Keor;Amahotore;Resetsu
+60|Kiphire;Angkokre;Phulungre;Sirire;Longthongre;Anatongre;Purur;Hutami;Insikur;Pungro;Pungron;Dethozu;Mimi;Moya;Manik;Thangamir;Penkhim;Salumi;Luthur;Iponger;Zaonger;Chomi;Zumkire

@@ -1,0 +1,23 @@
+1|Bankner;Ghoga;Sanoth;Lam Pur;Mamoor Pur;Singhola;Tikri Khurd;Kureni;Bhor Garh;Khera Khurd;Ali Pur;Singhu;Hamid Pur;Taj Pur Kalan;Akbar Pur Majra;Palla;Qullak Pur;Jhangola;Sunger Pur;Tigi Pur;Fateh Pur Jat;Bakhtawar Pur;Bankauli;Kham Pur;Shah Pur Garhi;Rajpur Kalan;Iradat Nagar;Holambi Khurd;Holambi Kalan;Zind Pur;Hiranki;Tehri Daulat Pur;Khera Kalan
+2|Burari;Jharoda Majra Burari;Bhalswa Jahangir Pur;Ibrahim Pur;Garhi Khasru;Mukhmel Pur;Qadi Pur;Nangli Poona;Sanjarpur;Salem Pur Majra Burari;Badar Pur Majra Burari;Jagat Pur;Kamal Pur Majra Burari;Mukand Pur
+5|Libas Pur;Siras Pur;Bhalswa Jahangir Pur
+7|Kankar Khera;Sahibabad Daulat Pur;Pehlad Pur Bangar;Begum Pur;Pooth Kalan;Pansali;Barwala;Bawana;Nangal Thakran;Pooth Khurd;Darya Pur Kalan;Hareoli;Ochandi;Mungesh Pur;Katewara;Bazid Pur Thakran;Sultan Pur Dabas;Qutab Garh;Punjab Khor;Jat Khor;Salah Pur Majra;Budhan Pur;Chand Pur
+8|Kanjhawala;Karala;Mohammad Pur Majri;Madan Pur Dabas;Lad Pur;Chatesar;Jonti;Garhi Rindhala;Nizam Pur Rashid Pur;Mundka;Gheora;Rani Khera;Rasool Pur;Saoda;Nilothi;Tikri Kalan;Neel Wal
+9|Kirari Suleman Nagar;Nithari;Mubarak Pur Dabas
+31|Hastsal;Bapraula;Raja Pur Khurd;Bakkar Wala;Tilang Pur Kotla;Shafi Pur Ranhola
+34|Dindar Pur;Kharkhari Nahar;Kharkhari Jatmal;Khera Dabar;Nangli Sakrawati;Paprawat;Goela Khurd;Qutab Pur;Taj Pur Khurd;Rewla Kham Pur;Pindwala Kalan;Darya Pur Khurd;Sher Pur Deri;Kharkhari Rond;Daulat Pur;Pindwala Khurd;Goman Hera;Jhuljhuli;Sarang Pur;Ghalib Pur;Raota;Deorala;Chhawala;Hasan Pur;Kangan Heri;Raghu Pur;Badhosra;Nanak Heri;Jhatikra;Asalat Pur Khawad;Shikar Pur;Jain Pur
+35|Roshan Pura;Khera;Jharoda Kalan;Dichaon Kalan;Mitraon;Surakh Pur;Kair;Mundhela Khurd;Mundhela Kalan;Jaffar Pur Kalan;Surera;Ujwa;Samas Pur Khalsa;Baqar Garh;Isa Pur;Qazi Pur;Malik Pur;Dhansa
+36|Sambhalka;Kapas Hera;Salah Pur;Nangal Dewat
+45|Rajokri;Kusum Pur
+46|Sultan Pur;Asola;Bhati;Jona Pur;Gadai Pur;Aya Nagar;Mandi;Raj Pur Khurd;Satberi;Shahur Pur;Chandan Hola;Fateh Pur Beri;Dera;Chattar Pur;Maidan Garhi;Saidul Azaib;Neb Sarai;Ghitorni
+47|Deoli;Tigri
+53|Molar Band;Mithe Pur;Tajpul;Jait Pur
+54|Saidabad;Kotla Mahigiram;Aali
+55|Dallo Pura;Chilla Saroda Bangar
+56|Kondli;Gharoli
+57|Gharonda Neemka Bangar;Samas Pur;Chilla Saroda Khadar
+58|Shakar Pur Baramad
+66|Garhi Mendu;Khanpur Dhani;Gokulpur;Ziauddin Pur
+67|Babarpur;Jaffarabad
+69|Karwal Nagar;Mustafabad;Baqiabad
+70|Sadat Pur Gujran;Saba Pur Delhi;Saba Pur Shahdara;Sadat Pur Musalman;Khajoori Khas;Mir Pur Turk;Dayal Pur;Tukhmir Pur;Bihari Pur;Sher Pur
