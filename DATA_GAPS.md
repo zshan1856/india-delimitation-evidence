@@ -7,3 +7,5 @@
 - SHRUG licence page to recheck. Licence for derived all-India data undecided.
 - C-01 religion (state, district, sub-district) for the five states is in `data/census2011/`. C-16 mother-tongue sub-district and town tables are received and reconcile with the Census totals; the compact table is not built yet.
 - C-01 stops at sub-district: no village-level religion. Village polygons get their sub-district's rural mix (the Assam village-join method), with error ranges.
+- Kerala: town rows in the Population Finder town file sum to 18.07M but the state urban total is 15.93M; 98.83% of Kerala people placed. Cause not yet found (overlapping town rows?). Check before release.
+- Layout: one folder per state in `states/<code>/` holds config, estimates, tests and README.

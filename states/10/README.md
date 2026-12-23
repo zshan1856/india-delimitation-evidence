@@ -3,6 +3,8 @@
 
 Method: SHRUG village polygons carry Census village counts (population, SC, ST) and their sub-district's rural religion mix; town polygons carry town counts and their district's urban mix; people are split by area overlap.
 
+Files: `seat_estimates_...csv` and `seat_languages_...csv` (mother-tongue shares; state-weighted Bhojpuri 24.9, Hindi 25.5, Maithili 12.4, Magahi 10.9, Urdu 8.4 match Census).
+
 Checks passed: 104,070,043 of 104,099,452 people placed (99.97%); state-weighted shares reproduce Census (Muslim 16.9, Hindu 82.7, SC 15.9, ST 1.3).
 
 Known limits (do not publish numbers without these):
@@ -13,4 +15,4 @@ Known limits (do not publish numbers without these):
 - Towns use the district urban mix (town-level religion not in the downloaded files).
 - The outline file is DataMeet's scrape of the ECI site; the 2008 order has not yet been checked against it for Bihar.
 - 2011 people on the current map. Seat population differences here reflect 2011 counts, not the 2001 counts the 2008 order used.
-- Mother tongue: table is in `data/census2011/c16_mother_tongue_2011_wave1.csv.gz` but not yet applied to seats. In Bihar, Maithili, Bhojpuri and Magahi sit inside the Hindi group, so the layer must use the mother-tongue rows.
+- Mother tongue is applied (rural: sub-district mix; towns: their own town table). Maithili, Bhojpuri and Magahi sit inside the Hindi group in the Census, so the layer uses the mother-tongue rows.

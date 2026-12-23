@@ -39,6 +39,28 @@ with open(CD+'/pca_town.csv') as f:
     rd=csv.reader(f); next(rd)
     for r in rd:
         if r[0]==st and r[6]=='TOWN' and r[8]=='Urban': twn[(r[1],r[2],r[3])]=(int(r[10]),int(r[16]),int(r[19]))
+import gzip
+LG={}  # (level,district,area) -> {code:(name,total,rural,urban)}
+with gzip.open(RE+'/data/census2011/c16_mother_tongue_2011_wave1.csv.gz','rt') as f:
+    rd=csv.reader(f); next(rd)
+    for r in rd:
+        if r[1]!=st or r[5].endswith('000'): continue
+        LG.setdefault((r[0],r[2],r[3]),{})[r[5]]=(r[6],int(r[7]),int(r[8]),int(r[9]))
+stt=collections.Counter()
+for (lv,d,a),m in LG.items():
+    if lv=='subdistrict' and d=='000' and a=='00000':
+        for c,(n,tt,ru,ur) in m.items(): stt[c]+=tt
+LNAME={}
+for m in LG.values():
+    for c,(n,*_) in m.items(): LNAME[c]=n
+STT=sum(stt.values()) or 1
+LANGS=sorted([c for c,v in stt.items() if v/STT>=0.001])
+def lshare(key,col):
+    m=LG.get(key)
+    if not m: return None
+    v=[m[c][col] if c in m else 0 for c in LANGS]
+    tot=sum(x[col] for x in m.values())
+    return [x/tot for x in v] if tot>0 else None
 T=Transformer.from_crs(4326,'+proj=aea +lat_1=12 +lat_2=28 +lat_0=20 +lon_0=78 +datum=WGS84 +units=m',always_xy=True).transform
 rd=shapefile.Reader(AC); F=[f[0] for f in rd.fields[1:]]
 by=collections.defaultdict(list); nm={}
@@ -47,6 +69,7 @@ for sr in rd.iterShapeRecords():
     if a['ST_NAME']==dm and a['AC_NO']>0: by[a['AC_NO']].append(make_valid(shape(sr.shape.__geo_interface__))); nm[a['AC_NO']]=a['AC_NAME']
 DX,DY=[float(x) for x in os.environ.get('SHIFT_M','0,0').split(',')]  # test only: move outlines
 keys=sorted(by); seats=[translate(transform(T,unary_union(by[k])),DX,DY) for k in keys]; tree=STRtree(seats)
+LA={k:[0.0]*len(LANGS) for k in sorted(by)}
 acc={k:dict(pop=0.0,sc=0.0,st=0.0,rel=[0.0]*4,rural=0.0,urban=0.0,fallback=0.0) for k in keys}
 used=collections.Counter(); lost=collections.Counter(); nomix=collections.Counter(); seen=set()
 with open(SH) as f:
@@ -57,7 +80,11 @@ with open(SH) as f:
         if k in vil: pop,sc,stt=vil[k]; kind='rural'; sh=share((k[0],k[1],'Rural'))
         elif k in twn: pop,sc,stt=twn[k]; kind='urban'; sh=share((k[0],'00000','Urban'))
         else: continue
-        seen.add((kind,k)); 
+        seen.add((kind,k))
+        if kind=='rural': ls=lshare(('subdistrict',k[0],k[1]),2) or lshare(('subdistrict',k[0],'00000'),2)
+        else: ls=lshare(('town',k[0],k[2]),1) or lshare(('subdistrict',k[0],'00000'),3)
+        if ls is None: ls=[0.0]*len(LANGS); nomix['lang_'+kind]+=1
+
         if sh is None: sh=share(('000','00000','Total')) or [0.25]*4; nomix[kind]+=1
         g=make_valid(transform(T,shape(d['geometry'])))
         if g.is_empty or g.area<=0: lost[kind]+=pop; continue
@@ -69,6 +96,7 @@ with open(SH) as f:
         for s,x in parts:
             w=x/tot; a=acc[s]; a['pop']+=pop*w; a['sc']+=sc*w; a['st']+=stt*w; a[kind]+=pop*w
             for i in range(4): a['rel'][i]+=pop*w*sh[i]
+            for i,x in enumerate(ls): LA[s][i]+=pop*w*x
         used[kind]+=pop
 cenpop={'rural':sum(v[0] for v in vil.values()),'urban':sum(v[0] for v in twn.values())}
 w=csv.writer(open(out,'w',newline=''))
@@ -78,3 +106,9 @@ for s in keys:
     w.writerow([s,nm[s],round(a['pop']),round(100*a['urban']/P,1),round(100*a['sc']/P,1),round(100*a['st']/P,1)]+[round(100*x/sum(a['rel']),1) for x in a['rel']])
 print('rural people placed %.2f%% of census villages; urban placed %.2f%% of census towns'%(100*used['rural']/cenpop['rural'],100*used['urban']/max(cenpop['urban'],1)),
       '| lost',dict(lost),'| used default mix',dict(nomix),'| seats',len(keys),'| total placed',round(sum(a['pop'] for a in acc.values())))
+
+wl=csv.writer(open(out.replace('.csv','_languages.csv'),'w',newline=''))
+wl.writerow(['seat','name']+[LNAME[c] for c in LANGS]+['all_other_mother_tongues_pct'])
+for s in keys:
+    P=acc[s]['pop'] or 1; sh=[100*x/P for x in LA[s]]
+    wl.writerow([s,nm[s]]+[round(x,1) for x in sh]+[round(max(0,100-sum(sh)),1)])
