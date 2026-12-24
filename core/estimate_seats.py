@@ -88,7 +88,7 @@ import glob   # per-seat outline patches (data/outlines/patches/*.geojson): a li
 for _pf in sorted(glob.glob(os.path.join(os.environ.get('REPO','.'),'data/outlines/patches/*.geojson'))):
     for _ft in json.load(open(_pf))['features']:
         _p=_ft['properties']
-        if _p['ST_NAME']==dm: by[_p['AC_NO']]=[make_valid(shape(_ft['geometry']))]
+        if _p['ST_NAME']==dm: by[_p['AC_NO']]=[make_valid(shape(_ft['geometry']))]; nm.setdefault(_p['AC_NO'],_p.get('AC_NAME',str(_p['AC_NO'])))
 DX,DY=[float(x) for x in os.environ.get('SHIFT_M','0,0').split(',')]  # test only: move outlines
 keys=sorted(by); seats=[translate(transform(T,unary_union(by[k])),DX,DY) for k in keys]; tree=STRtree(seats)
 LA={k:[0.0]*len(LANGS) for k in sorted(by)}

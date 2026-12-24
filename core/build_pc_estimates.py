@@ -3,7 +3,7 @@ Usage: build_pc_estimates.py OUT_ALL.csv    (run from the repo root; reads state
 PC membership comes from Table B of the order (core/order_text.py). Typos in the order's seat numbers are repaired by seat name
 (see REPAIRS in the log). Counts are rebuilt from each seat's percentages and people (rounding error under 0.01%).
 A PC is flagged when some of its assembly seats have no estimate (Gujarat's ward-built city seats carry people, SC and ST only;
-Madhya Pradesh 205-208 and Sikkim 32 have no outline) or when the seats come from more than one state folder."""
+Sikkim 32 (the Sangha seat, which has no territory) has no outline) or when the seats come from more than one state folder."""
 import sys,os,re,csv,glob,difflib,collections
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import order_text as ot

@@ -12,6 +12,6 @@
 
 **Caveats:**
 - Seat estimates carry the assembly-seat uncertainty: a PC sums 5 to 10 seats, so errors partly cancel, but the town-spreading weakness stays (large cities are split evenly over their seats; e.g. Bangalore South 0.51 million against Bangalore North 3.73 million is not credible).
-- Gujarat PCs with ward-built city seats (Gandhinagar, Ahmedabad East, Ahmedabad, Surat, Navsari) carry people, SC and ST only; religion percentages there leave the city seats out (column `religion_covers_pct`). Madhya Pradesh Indore lacks seats 205-208, Sikkim lacks Sangha (no territory): flagged in the `flags` column.
+- Gujarat PCs with ward-built city seats (Gandhinagar, Ahmedabad East, Ahmedabad, Surat, Navsari) carry people, SC and ST only; religion percentages there leave the city seats out (column `religion_covers_pct`). Madhya Pradesh Indore (seats 204-208) now has approximate city shapes from Susewind 2014 (patch of 24 Dec 2026). Sikkim lacks Sangha (no territory): flagged in the `flags` column.
 - Andhra Pradesh and Telangana use the 2008 undivided PCs, split by the seats' districts (25 Andhra Pradesh, 17 Telangana); none are mixed.
 - Jammu and Kashmir (5 PCs after 2022) and Assam (own repository) are not included.
