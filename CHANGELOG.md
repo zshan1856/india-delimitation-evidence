@@ -2,6 +2,9 @@
 
 Releases are tagged by hand by the maintainer. Dates are 2026.
 
+## Unreleased
+- Map zoom and pan: + / - / Reset buttons, mouse wheel, drag, pinch on phones.
+
 ## v0.1.0 (25 Dec)
 - Border caution notice on the Jammu and Kashmir and Arunachal Pradesh pages (outlines are not an official map; external boundary not checked).
 - Evaluation tool for any proposed seat map (`core/evaluate_new_map.py`, docs/NEW_MAP_TOOL.md).
