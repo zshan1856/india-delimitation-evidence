@@ -12,3 +12,20 @@ Most working ranges already covered the new 90th percentile. Four were raised:
 | Manipur | SC/ST | 50 | 60 | 58.4 |
 
 These remain working placeholders from one test, not confidence intervals. Per-seat results: `states/<code>/TEST_outline_shift_5km.csv`.
+
+## Second re-run, after the 1 km grid became the default (24 Dec 2026)
+
+All states except Andhra Pradesh, Telangana and Jammu and Kashmir were run again with the grid town split (`core/test_outline_shift.py`, outlines moved 5 km in four directions). The 90th percentile of the largest change per seat (religion: larger of the Muslim and Hindu change; SC/ST: larger of the two) was compared with each working range. The ranges are not lowered: they also rest on the district-mix fallback test, which was not re-run. They are raised, to the next whole point, where the new p90 is above the range:
+
+| State | range | before | after | test p90 |
+|---|---|---|---|---|
+| Punjab | SC/ST | 15 | 16 | 15.6 |
+| Uttar Pradesh | SC/ST | 5 | 6 | 5.3 |
+| Gujarat | SC/ST | 12 | 13 | 12.4 |
+| Maharashtra | SC/ST | 5 | 8 | 7.1 |
+| Maharashtra | religion | 8 | 9 | 9.0 |
+| Karnataka | religion | 8 | 9 | 8.6 |
+
+Every other range was already at or above its p90. Several seats in each state still move by more than the range under the test (the largest single changes reach 70 to 95 points for religion in Tripura, Tamil Nadu, Delhi, Puducherry, Uttarakhand, Goa and Maharashtra, 40 points in Punjab and West Bengal, and above 40 points for ST in Tripura, Odisha, Maharashtra and Sikkim; these are small or city seats where one town sits on a seat edge), so the range describes most seats, not all. Per-seat results: `states/<code>/TEST_outline_shift_5km.csv`. These remain working placeholders, not confidence intervals.
+
+A bug found on the way: while adding the blend option, `core/estimate_seats.py` briefly reused the name `mix` (the Census religion table) for a local variable, which broke religion shares after the first grid-split town. The published state files were made before that edit and a full re-run reproduced them exactly; the first set of shift tests run with the buggy code was discarded and redone. Fixed in the code.

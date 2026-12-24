@@ -147,10 +147,10 @@ with open(SH) as f:
                 T_=sum(tw.values())
                 if T_>0:
                     B_=float(os.environ.get('TOWN_GRID_BLEND','1'))   # share of the split taken from the grid; the rest stays the area split
-                    mix=collections.defaultdict(float)
-                    for sk,v in tw.items(): mix[sk]+=B_*v/T_
-                    for sk,v in parts: mix[sk]+=(1-B_)*v/tot
-                    parts=list(mix.items()); tot=sum(mix.values())
+                    bl=collections.defaultdict(float)   # not 'mix': that name holds the Census religion table
+                    for sk,v in tw.items(): bl[sk]+=B_*v/T_
+                    for sk,v in parts: bl[sk]+=(1-B_)*v/tot
+                    parts=list(bl.items()); tot=sum(bl.values())
         elif kind=='urban' and TOWN_K and len(parts)>1:
             # optional test: people thin out from the town's centre (Gaussian, scale TOWN_K x the town's equal-area radius)
             # instead of being spread evenly over its polygon. Falls back to the even split if the grid misses a seat.

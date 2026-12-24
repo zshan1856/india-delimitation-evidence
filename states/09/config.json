@@ -5,7 +5,7 @@
  "datameet_name": "UTTAR PRADESH",
  "status": "wave 2 draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
  "range_religion": 15,
- "range_sc_st": 5,
+ "range_sc_st": 6,
  "census_state_id": "09",
  "coverage_pct": 99.82,
  "seats_in_outline_file": 403
