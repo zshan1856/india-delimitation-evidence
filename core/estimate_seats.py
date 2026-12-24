@@ -11,6 +11,7 @@ from shapely.affinity import translate
 from shapely import make_valid
 import warnings; warnings.filterwarnings('ignore')
 import numpy as np, shapely
+TOWN_GRID=os.environ.get('TOWN_GRID','')   # optional: path to the CIESIN/SEDAC 1 km 2011 population GeoTIFF of the state; towns that touch several seats are split by the grid's people instead of by area (docs/TOWN_GRID_TEST.md)
 TOWN_K=float(os.environ.get('TOWN_SPREAD','0') or 0)   # 0 = even spread (default, the published method)
 from shapely.ops import transform,unary_union
 from pyproj import Transformer
@@ -72,6 +73,9 @@ def lshare(key,col):
     v=[m[c][col] if c in m else 0 for c in LANGS]
     tot=sum(x[col] for x in m.values())
     return [x/tot for x in v] if tot>0 else None
+if TOWN_GRID:
+    import rasterio; _r=rasterio.open(TOWN_GRID); TG_A=_r.read(1).astype(float); TG_A[TG_A>2e9]=0; TG_A[TG_A<0]=0; TG_T=_r.transform
+    TG_INV=Transformer.from_crs('+proj=aea +lat_1=12 +lat_2=28 +lat_0=20 +lon_0=78 +datum=WGS84 +units=m',4326,always_xy=True).transform
 T=Transformer.from_crs(4326,'+proj=aea +lat_1=12 +lat_2=28 +lat_0=20 +lon_0=78 +datum=WGS84 +units=m',always_xy=True).transform
 def outlines():
     # DataMeet shapefile, or a GeoJSON with AC_NO and AC_NAME for one state (set DM_AC to its path), e.g. data/outlines/jk_assembly_2022.geojson
@@ -123,7 +127,23 @@ with open(SH) as f:
         for j in tree.query(g,predicate='intersects'):
             x=g.intersection(seats[j]).area
             if x>0: parts.append((keys[j],x)); tot+=x
-        if kind=='urban' and TOWN_K and len(parts)>1:
+        if kind=='urban' and TOWN_GRID and len(parts)>1:
+            # split the town among seats by the 1 km census population grid (nearest cell at 40 x 40 sample points inside the town); even split if the grid has no people there
+            x0,y0,x1,y1=g.bounds; N=40
+            gx,gy=np.meshgrid(x0+(np.arange(N)+.5)*(x1-x0)/N,y0+(np.arange(N)+.5)*(y1-y0)/N); gx=gx.ravel(); gy=gy.ravel()
+            ins=shapely.contains_xy(g,gx,gy)
+            if ins.sum()>=20:
+                gx=gx[ins]; gy=gy[ins]; lon,lat=TG_INV(gx,gy); ci=((lon-TG_T.c)/TG_T.a).astype(int); ri=((lat-TG_T.f)/TG_T.e).astype(int)
+                ok=(ci>=0)&(ci<TG_A.shape[1])&(ri>=0)&(ri<TG_A.shape[0]); wt=np.zeros(len(gx)); wt[ok]=TG_A[ri[ok],ci[ok]]
+                owner=np.full(len(gx),-1)
+                for j in tree.query(g,predicate='intersects'):
+                    m=shapely.contains_xy(seats[j],gx,gy); owner[m&(owner<0)]=j
+                tw=collections.defaultdict(float)
+                for o,ww in zip(owner,wt):
+                    if o>=0: tw[keys[o]]+=ww
+                T_=sum(tw.values())
+                if T_>0: parts=[(sk,v) for sk,v in tw.items()]; tot=T_
+        elif kind=='urban' and TOWN_K and len(parts)>1:
             # optional test: people thin out from the town's centre (Gaussian, scale TOWN_K x the town's equal-area radius)
             # instead of being spread evenly over its polygon. Falls back to the even split if the grid misses a seat.
             x0,y0,x1,y1=g.bounds; N=40
