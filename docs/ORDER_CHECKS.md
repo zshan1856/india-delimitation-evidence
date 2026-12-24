@@ -207,3 +207,15 @@ Nagaland seats 1-42 are now covered (earlier only 43-60). Arunachal and Manipur 
 ### Manipur follow-up (24 Dec)
 
 The low Manipur score was partly a text-cutting fault: seat 60's table text runs on into the order's Appendix, and many hill seats list their villages only there ("villages in X sub-division included in NN constituency"). `core/build_manipur_appendix_villages.py` cuts seat 60 off at the Appendix and gives each appendix block's villages to the seat it names. Result: 306 names matched, 39.9% inside the listed seat (before: 23.2%). Still low. Seat-by-seat, hill villages in seats 30-34 land in seats 35-36 and valley names often land in a neighbouring seat, so the order's village lists and the DataMeet Manipur outline disagree, or the many repeated village names are matched to the wrong place. Unresolved; no outline change is made on this evidence.
+
+### Why Arunachal and Manipur score low on the village-name check (24 Dec)
+
+`core/check_village_distance.py` measures how far each matched village lies from the seat the order lists it under.
+
+| State | matched | inside listed seat | within 5 km | within 10 km | within 25 km | in no seat at all |
+|---|---|---|---|---|---|---|
+| Nagaland | 617 | 73.7% | 94.2% | 97.2% | 99.4% | 0 |
+| Arunachal Pradesh | 318 | 48.4% | 65.7% | 78.0% | 86.8% | 18 |
+| Manipur | 306 | 39.9% | 74.2% | 85.0% | 93.1% | 18 |
+
+Reading: seat numbers agree (listed villages land in the right seat or its neighbour, e.g. Arunachal 1-2, 10-11, 52-53), so this is not a numbering error. The low scores come from rough outline edges in these hill states (some villages fall in gaps between seats: 18 each) and from 2011 village points that sit near seat borders. In Arunachal two thirds, and in Manipur three quarters, of the misses are within 5 km of the right seat. Treat the seat borders in these two states as approximate at the 5-10 km scale. Nothing in this test calls for changing a seat's outline.
