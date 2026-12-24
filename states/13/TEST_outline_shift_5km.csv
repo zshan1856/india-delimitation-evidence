@@ -1,11 +1,11 @@
 seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change_st,max_abs_change_hindu
-1,Dimapur-I,7.8,1.2,0.0,23.3,8.9
-2,Dimapur-II,8.2,1.0,0.0,36.7,11.2
-3,Dimapur-III,6.0,1.6,0.0,16.4,7.6
-4,Ghaspani-I,9.6,3.3,0.0,10.0,6.3
+1,Dimapur-I,7.8,1.6,0.0,16.1,11.2
+2,Dimapur-II,8.2,1.1,0.0,36.7,11.2
+3,Dimapur-III,6.0,1.6,0.0,16.4,4.9
+4,Ghaspani-I,9.6,3.9,0.0,8.4,8.0
 5,Ghaspani-II,5.1,10.0,0.0,10.2,6.9
-6,Tenning,1.1,0.8,0.0,3.7,2.3
-7,Peren,2.8,0.4,0.0,11.4,1.5
+6,Tenning,1.1,0.7,0.0,3.7,2.2
+7,Peren,2.8,0.4,0.0,11.4,1.7
 8,Western Angami,1.2,1.1,0.0,5.1,1.5
 9,Kohima Town,2.6,1.9,0.0,27.0,7.2
 10,Northern Angami - I,2.5,1.8,0.0,9.3,8.2
@@ -13,13 +13,13 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 12,Tseminyu,2.3,2.7,0.0,4.7,1.1
 13,Pughoboto,0.7,0.4,0.0,1.0,2.2
 14,Southern Angami-I,0.7,1.4,0.0,12.2,5.1
-15,Southern Angami-II,0.8,0.4,0.0,13.0,6.9
+15,Southern Angami-II,0.8,0.3,0.0,13.0,6.9
 16,Pfutsero,0.7,0.2,0.0,2.8,2.2
-17,Chizami,0.4,0.2,0.0,2.3,1.8
+17,Chizami,0.4,0.2,0.0,2.0,1.6
 18,Chazouba,0.3,0.2,0.0,8.2,2.2
 19,Phek,0.6,0.1,0.0,2.7,1.5
 20,Meluri,0.8,0.0,0.0,1.7,1.1
-21,Tuli,1.2,0.2,0.0,2.6,0.9
+21,Tuli,1.2,0.3,0.0,2.6,0.9
 22,Arkakong,0.8,0.4,0.0,2.0,3.2
 23,Impur,0.4,0.8,0.0,8.6,5.2
 24,Angetyongpang,0.8,0.5,0.0,4.3,2.7
@@ -28,7 +28,7 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 27,Mokokchung Town,1.4,1.1,0.0,27.4,6.7
 28,Koridang,0.4,0.7,0.0,6.0,4.1
 29,Jangpetkong,1.0,0.6,0.0,5.9,3.1
-30,Alungtaki,2.0,1.0,0.0,8.3,4.1
+30,Alungtaki,2.0,0.6,0.0,4.7,2.0
 31,Akuluto,0.3,0.1,0.0,1.5,0.5
 32,Atoizu,0.2,0.1,0.0,1.2,0.5
 33,Suruhuto,0.3,0.0,0.0,0.9,0.3
@@ -38,16 +38,16 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 37,Tyui,0.4,0.9,0.0,5.6,2.2
 38,Wokha,1.4,1.0,0.0,5.8,3.1
 39,Sanis,0.4,0.3,0.0,0.9,1.9
-40,Bhandari,2.6,1.9,0.0,10.3,4.9
-41,Tizit,1.9,0.4,0.0,1.2,1.9
+40,Bhandari,2.6,2.6,0.0,2.9,1.8
+41,Tizit,1.9,0.3,0.0,1.0,1.0
 42,Wakching,2.4,1.5,0.0,17.4,3.2
 43,Tapi,1.9,1.4,0.0,4.1,2.3
-44,Phomching,0.4,0.5,0.0,0.2,0.0
+44,Phomching,0.4,0.3,0.0,0.2,0.0
 45,Tehok,0.6,0.2,0.0,1.4,0.5
 46,Mon Town,2.5,2.0,0.0,3.8,4.1
 47,Aboi,1.2,0.4,0.0,2.4,0.8
 48,Moka,0.4,0.2,0.0,0.3,0.3
-49,Tamlu,1.6,1.2,0.0,15.9,3.3
+49,Tamlu,1.6,1.2,0.0,16.3,3.4
 50,Longleng,1.1,0.1,0.0,0.7,1.8
 51,Noksen,0.2,0.2,0.0,0.2,0.3
 52,Longkhim Chare,0.3,0.2,0.0,1.4,1.2

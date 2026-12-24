@@ -4,7 +4,7 @@
  "assembly_seats": 30,
  "datameet_name": "PUDUCHERRY",
  "status": "wave 3 draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
- "range_religion": 50,
+ "range_religion": 90,
  "range_sc_st": 25,
  "notes": "Puducherry has four separate parts (Puducherry, Karaikal, Mahe, Yanam).",
  "seats_in_outline_file": 30
