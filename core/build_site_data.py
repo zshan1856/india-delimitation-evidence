@@ -7,7 +7,7 @@ from shapely import make_valid
 from shapely.ops import unary_union
 import math
 RE=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-AC=os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC')
+AC=os.environ.get('DM_AC','inputs/datameet/India_AC')
 NAMES={'10':'BIHAR','24':'GUJARAT','27':'MAHARASHTRA','29':'KARNATAKA','32':'KERALA'}
 for _f in sorted(glob.glob(RE+'/states/*/config.json')):
     _c=json.load(open(_f))

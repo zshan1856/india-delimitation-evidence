@@ -8,7 +8,7 @@ from shapely.geometry import shape
 from shapely import make_valid
 from shapely.strtree import STRtree
 d=json.load(open(sys.argv[1]))
-rd=shapefile.Reader(os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC'));F=[x[0] for x in rd.fields[1:]];S={}
+rd=shapefile.Reader(os.environ.get('DM_AC','inputs/datameet/India_AC'));F=[x[0] for x in rd.fields[1:]];S={}
 for sr in rd.iterShapeRecords():
     a=dict(zip(F,sr.record))
     if a['ST_NAME']=='DELHI' and a['AC_NO']>0: S[a['AC_NO']]=make_valid(shape(sr.shape.__geo_interface__))

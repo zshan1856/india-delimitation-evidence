@@ -25,7 +25,7 @@ from shapely import make_valid
 from shapely.ops import unary_union,transform
 from shapely.strtree import STRtree
 from pyproj import Transformer
-AC=os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC')
+AC=os.environ.get('DM_AC','inputs/datameet/India_AC')
 PR=Transformer.from_crs(4326,'+proj=aea +lat_1=12 +lat_2=28 +lat_0=20 +lon_0=78 +datum=WGS84 +units=m',always_xy=True).transform
 NAMES={'10':'BIHAR','24':'GUJARAT','27':'MAHARASHTRA','29':'KARNATAKA','32':'KERALA','28':'ANDHRA PRADESH'}
 cfg={}

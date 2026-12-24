@@ -10,8 +10,8 @@ from shapely.geometry import shape
 from shapely import make_valid
 from shapely.strtree import STRtree
 sid,stname,lists,out=sys.argv[1:5]
-SHRUG=os.environ.get('SHRUG','/home/claude/dl.bd4rDm/data/shrug-village-pc11.geojsonl')
-AC=os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC')
+SHRUG=os.environ.get('SHRUG','inputs/shrug-village-pc11.geojsonl')
+AC=os.environ.get('DM_AC','inputs/datameet/India_AC')
 norm=lambda s:re.sub(r'[^a-z]','',(s or '').lower())
 byname=collections.defaultdict(list)
 for l in open(SHRUG):

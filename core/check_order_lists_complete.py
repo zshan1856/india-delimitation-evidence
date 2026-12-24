@@ -7,7 +7,7 @@ Usage: check_order_lists_complete.py STATE_CODE EXT.txt OUT.csv      EXT.txt lin
 Prints the share of rural people in unnamed sub-districts and writes the unnamed ones to OUT.csv."""
 import sys,csv,re,collections,difflib,os
 code,ext,out=sys.argv[1:4]
-RE=os.environ.get('REPO','/home/claude/india-delimitation-evidence')
+RE=os.environ.get('REPO',os.getcwd())
 norm=lambda s:re.sub(r'[^a-z]','',re.sub(r'\(.*?\)','',s.lower()).replace('sub-district','').replace('district','').replace('tehsil','').replace('taluk','').replace('block','').replace('mandal',''))
 O=collections.defaultdict(set)
 for l in open(ext):

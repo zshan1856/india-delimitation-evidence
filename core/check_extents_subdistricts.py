@@ -6,8 +6,8 @@ when the outline file names districts. Prints the share of rural people placed i
 import sys,csv,re,collections,difflib,statistics,os
 import shapefile
 code,stname,ext,sdf,out=sys.argv[1:6]
-RE=os.environ.get('REPO','/home/claude/india-delimitation-evidence')
-AC=os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC')
+RE=os.environ.get('REPO',os.getcwd())
+AC=os.environ.get('DM_AC','inputs/datameet/India_AC')
 norm=lambda s:re.sub(r'[^a-z]','',re.sub(r'\(.*?\)','',s.lower()).replace('sub-district','').replace('district','').replace('tehsil','').replace('taluk','').replace('block','').replace('mandal',''))
 O={}
 for l in open(ext):

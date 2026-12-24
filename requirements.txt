@@ -1,0 +1,9 @@
+# Versions the published outputs were built with (Python 3.13, 24 Dec 2026)
+shapely==2.2.0
+pyshp==3.1.14
+pyproj==3.8.0
+rasterio==1.5.2
+numpy==2.5.3
+# core/build_census_tables.py (Census XLS/XLSX to the tidy C-01 and C-16 tables) also needs
+openpyxl
+xlrd

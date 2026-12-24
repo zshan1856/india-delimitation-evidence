@@ -20,9 +20,9 @@ TOWN_K=float(os.environ.get('TOWN_SPREAD','0') or 0)   # 0 = even spread (defaul
 from shapely.ops import transform,unary_union
 from pyproj import Transformer
 st,dm,out=sys.argv[1:4]
-CD=os.environ.get('CENSUS_DIR','/home/claude/census'); RE=os.environ.get('REPO','/home/claude/india-delimitation-evidence')
-SH=os.environ.get('SHRUG','/home/claude/dl.bd4rDm/data/shrug-village-pc11.geojsonl')
-AC=os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC')
+CD=os.environ.get('CENSUS_DIR','inputs/census'); RE=os.environ.get('REPO',os.getcwd())
+SH=os.environ.get('SHRUG','inputs/shrug-village-pc11.geojsonl')
+AC=os.environ.get('DM_AC','inputs/datameet/India_AC')
 G=['hindu','muslim','christian','other']
 def grp(r): # total,hindu,muslim,christian,sikh,buddhist,jain,other,ns
     t,h,m,c=r[0],r[1],r[2],r[3]; return [h,m,c,t-h-m-c]

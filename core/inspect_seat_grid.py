@@ -8,7 +8,7 @@ from shapely.geometry import shape,mapping
 from shapely import make_valid
 from shapely.ops import unary_union
 st,dm,seat=sys.argv[1],sys.argv[2],int(sys.argv[3])
-CD=os.environ.get('CENSUS_DIR','/home/claude/census'); SH=os.environ['SHRUG']; AC=os.environ['DM_AC']
+CD=os.environ.get('CENSUS_DIR','inputs/census'); SH=os.environ['SHRUG']; AC=os.environ['DM_AC']
 GC={'07':'dl','28':'ap','29':'ka','01':'jk','27':'mh'}
 r=rasterio.open(os.environ['TOWN_GRID_DIR']+'/india-spatial-india-census-2011_population-%s.tif'%GC[st]); A=r.read(1).astype(float); A[A>2e9]=0; A[A<0]=0
 geom=None

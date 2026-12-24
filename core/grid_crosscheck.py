@@ -11,7 +11,7 @@ from shapely.geometry import shape,mapping
 from shapely import make_valid
 from shapely.ops import unary_union
 GC={'01':'jk','02':'hp','03':'pb','05':'uk','06':'hr','07':'dl','08':'rj','09':'up','10':'br','11':'sk','12':'ar','13':'nl','14':'mn','15':'mz','16':'tr','17':'ml','18':'as','19':'wb','20':'jh','21':'od','22':'cg','23':'mp','24':'gj','27':'mh','28':'ap','29':'ka','30':'ga','32':'kl','33':'tn','34':'py'}
-GD=os.environ['TOWN_GRID_DIR']; AC=os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC'); RE=os.getcwd()
+GD=os.environ.get('TOWN_GRID_DIR','inputs/grid'); AC=os.environ.get('DM_AC','inputs/datameet/India_AC'); RE=os.getcwd()
 NAMES={'10':'BIHAR','24':'GUJARAT','27':'MAHARASHTRA','29':'KARNATAKA','32':'KERALA','28':'ANDHRA PRADESH'}
 cfg={}
 for f in sorted(glob.glob('states/*/config.json')):

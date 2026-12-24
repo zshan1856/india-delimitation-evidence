@@ -5,7 +5,7 @@ Usage: split_andhra_telangana.py UNDIVIDED_ESTIMATES_CSV UNDIVIDED_LANGUAGES_CSV
 Caveat: in 2014 seven mandals of Khammam district moved to Andhra Pradesh; seats keep their 2008 numbers and outlines."""
 import sys,csv,os,shapefile
 TG={'ADILABAD','HYDERABAD','KARIMNAGAR','KHAMMAM','MAHBUBNAGAR','MEDAK','NALGONDA','NIZAMABAD','RANGAREDDI','WARANGAL'}
-rd=shapefile.Reader(os.environ.get('DM_AC','/home/claude/dm/m/assembly-constituencies/India_AC')); F=[f[0] for f in rd.fields[1:]]
+rd=shapefile.Reader(os.environ.get('DM_AC','inputs/datameet/India_AC')); F=[f[0] for f in rd.fields[1:]]
 dist={}
 for r in rd.iterRecords():
     a=dict(zip(F,r))
