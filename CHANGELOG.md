@@ -2,7 +2,8 @@
 
 Releases are tagged by hand by the maintainer. Dates are 2026.
 
-## Unreleased (25 Dec)
+## v0.1.0 (25 Dec)
+- Border caution notice on the Jammu and Kashmir and Arunachal Pradesh pages (outlines are not an official map; external boundary not checked).
 - Evaluation tool for any proposed seat map (`core/evaluate_new_map.py`, docs/NEW_MAP_TOOL.md).
 - Before and after the 2008 delimitation for 23 state groups; random equal-size comparison (docs/BEFORE_AFTER_2008.md, docs/NULL_MODEL_2008.md).
 - Measured error ranges replace placeholders (docs/RANGES.md), including Andhra Pradesh and Telangana.

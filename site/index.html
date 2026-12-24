@@ -66,6 +66,7 @@ a{color:var(--accent)}
 <div class="mapbox"><svg id="map" role="img" aria-label="Map of seats"></svg>
 <div class="legend"><span id="lo">0</span><div class="bar"></div><span id="hi">100</span></div>
 <div class="note" id="mapnote"></div></div>
+<div class="note" id="bordernote" style="display:none;border:1px solid #b45309;padding:8px;margin:6px 0"></div>
 <div class="panel" id="panel"><p class="note">Pick a state, then click a seat on the map or choose one below.</p></div>
 </div>
 <p><label>Find a seat<select id="seatpick"></select></label></p>
@@ -216,6 +217,7 @@ function pick(n){
 }
 async function load(code){
   D=await (await fetch('data/'+code+'.json')).json(); sel=null; selpc=null;
+  {const bn=$('bordernote'),B={'01':'Jammu and Kashmir','12':'Arunachal Pradesh'};if(B[D.code]){bn.style.display='block';bn.textContent='Caution about borders: the outlines on this page are redrawn from open data and are only a rough guide to where seats lie. They are not an official map. Their depiction of the external boundary of India in and around '+B[D.code]+' has not been checked against the official depiction of India by the Survey of India, and should not be used as one.'}else bn.style.display='none'}
   const pp=$('pcpick'); pp.innerHTML=(D.pcs&&D.pcs.length)?'<option value="">Choose a Lok Sabha seat…</option>'+D.pcs.map(c=>'<option value="'+c.pc+'">'+c.pc+' '+c.name+(c.res?' ('+c.res+')':'')+'</option>').join(''):'<option value="">Not available for this state</option>'; pp.disabled=!(D.pcs&&D.pcs.length); pp.onchange=()=>{if(pp.value)pickPC(+pp.value)};
   const relOpts=['muslim','hindu','christian'];
   [...$('ind').options].forEach(o=>{o.hidden=o.disabled=(!D.has_rel&&relOpts.includes(o.value))});
