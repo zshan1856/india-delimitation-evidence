@@ -8,6 +8,7 @@ import sys,os,re,csv,difflib,collections
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import order_text as ot
 code,sched,out=sys.argv[1:4]
+FUZZY=os.environ.get('FUZZY')=='1'   # also accept near-spellings (ratio >= 0.86) of Census names
 RE=os.environ.get('REPO',os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 flat=lambda s:' '+re.sub(r'\s+',' ',re.sub(r'[^a-z]',' ',s.lower())).strip()+' '
 SD={};DS={}
@@ -35,6 +36,9 @@ for n,tx in segs.items():
         if d in ds:
             f=flat(nm)
             if len(f.strip())>=3 and f in ft: found.append(nm)
+            elif FUZZY and len(f.strip())>=5:
+                k=len(f.split()); W=ft.split()
+                if any(difflib.SequenceMatcher(None,f.strip(),' '.join(W[i:i+k])).ratio()>=0.86 for i in range(len(W)-k+1)): found.append(nm)
     res[n]=found
 with open(out,'w') as f:
     for n in sorted(res): f.write('%d|%s\n'%(n,';'.join(sorted(set(res[n])))))

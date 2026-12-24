@@ -22,3 +22,4 @@ Made with `core/make_split_patch.py`: a whole Census 2011 sub-district is moved 
 - `ap_nawabpet_to_chevella.geojson`: Nawabpet mandal (Rangareddi), Vicarabad (55) to Chevella (53).
 - `ap_pellakur_to_sullurpeta.geojson`: Pellakur mandal, Satyavedu (288) to Sullurpeta (240).
 - `ap_rowthulapudi_to_prathipadu.geojson`: Rowthulapudi mandal, Tuni (154) to Prathipadu (155).
+- `ml_tikrikila_block_to_44_45.geojson` (Meghalaya): the 105 Tikrikila C.D. Block villages that the DataMeet outline puts in Bajengdoba (40) are given to Raksamgre (44) or Tikrikila (45), as the 2008 order lists the block under 44 and 45 only. Block level is certain; the split between 44 and 45 follows the nearest village whose name the order lists, so it is approximate. Made with `core/make_tikrikila_patch.py`.

@@ -1,0 +1,140 @@
+1|PADAMPUR    Jharbandh;Paikmal;Rajborasmbar      Padampur
+2|BIJEPUR    Gaisilet;Bijepur;Patkulunda;Remta;Bandhpali;Khemesara;Kainsir;Satalma;Barguda;Mahada;Tileimal;Agalpur;Bhatigaon;Raxa;Gopeipali;Tinkani;Tulundi;Kumbhari GPs;Barpali      Barpali
+3|BARGARH    Bargarh;Katapali;Mahulpali;Kusanpuri;Lenda;Bagbadi;Baramkela;Kanbar GPs;Barpali      Bargarh
+4|ATTABIRA      Attabira;Bheden
+5|BHATLI    Sohella;Bhatli
+6|BRAJARAJNAGAR    Lakhanpur;Belpahar;Brajarajnagar;Chandnimal;Gourmal;Loisingh;Rajpur;Kudopali GPs;Jharsuguda
+7|JHARSUGUDA    Badmal;Dalki;Durlaga;H  Katapali;Hirma;Jamera;Katikela;Malda;Marakuta;Patrapali;Sripura;Talpatia GPs
+8|Dumabahal;Giringkela;Gundiadihi;Hurmei;Kulabira;Lephripara;Masabira;Rajbahal;Sarafgarh GPs;Lephripara      Bargaon
+9|Chhatenpali;Darlipali;Jhurimal;Raibaga;Raidihi;Sargipali GPs;Lephripara      Sundargarh;Sundargarh
+10|BIRAMITRAPUR    Kuarmunda;Nuagaon;Birmitrapur
+11|RAGHUNATHPALI    Hatibandha;Lathikata;Mundajore;Ramjodi;Suidihi;Jalda   GPs
+12|Jhirpani GPs   Bisra
+13|Birda;Birkera;Tainsar;Jhartrang;Chikatmati;Garjan;Balanda;Kulunga;Jadakudar GPs;Lathikata;Kutra
+14|Lahunipara;Koira            SAMBALPUR
+15|KUCHINDA      Bamara;Kuchinda;Kuchinda      Jamankira
+16|Batemura;Bhikampur;Maneswar;Mathpali;Nuatihura;Parmanpur;Sindurpank;Tabala;Themra GPs;Maneswar
+18|Dakara;Dhama;Huma;Bargaon;Sahaspur;Baduapali GPs;Maneswar            DEOGARH
+19|DEOGARH    Tileibani;Barkote;Reamal;Deogarh           KEONJHAR
+20|Barhagarh;Bayakumutia;Gonasika;Jatra;Kalanda;Karangadihi;Kuanr;Nayakote;Fuljhar;Saharapur;Singhpur;Talakadakala;Tana;Taramakant;Uppar Raigoda GPs;Banspal
+21|Kolimati GPs;Anandapur
+22|ANANDAPUR      Bailo;Baunsagarh;Belabahali;Gayalmunda;Haridapal;Jalasuan;Kantipal;Kathakata;Kodapada;Manoharpur;Panasadiha;Panchupalli;Salabani;Taratara GPs
+23|PATNA      Asanpat;Khuntapada;Badadumuria;Badaneuli;Baria;Dhanurjayapur;Gundunia;Tukudiha;Ukhunda;Chauthia GPs;Jhumpura      Jajaposi;Jally;Sadangi;Jyotipur;Bhuinpur;Parsala GPs
+24|KEONJHAR      Arsala;Balibandha;Jhumpura;Khendra;Kutugaon;Nahabeda;Naradapur;Nischintapur;Basantapur;Gumura;Malada;Nayagarh GPs;Jhumpura      Kodipasa;Suakati;Talachampei;Talakainsari;Kumundi GPs
+25|Jamudalak;Rajia;Kalikaprasad;Remuli;Badanai;Sarei;Champua;Kutariposi;Sunaposi;Karanjia;Rangamatia;Uchabali;Bhanda;Kashipal;Padua;Chandrasekharpur GPs;Champua            MAYURBHANJ
+26|Chuapani;Dhangdimuta;Hatbadra;Jarada;Jhipabandh;Talapati;Tolakpokhari;Uparbeda GPs;Kusumi
+27|Kusumi;Mayurdar GPs
+28|Jamada;Rairangpur;Rairangpur
+30|Ramachandrapur;Labnyadeipur;Dewanbahali;Ranipokhari;Sarat;Nota;Sardiha;Kalamgadia GPs;Kaptipada      Karanjia
+31|Badagudgudia;Badkhaladi;Chakradharpur;Devala;Jadida;Jambani;Jayantipata Samil Jamdiha;Jhinkpada;Kaptipada;Koliolam;Majhigadia;Mankadpada;Nuddiha;Pedagadi;Pingu;Salchua GPs;Kaptipada
+32|BADASAHI      Badasahi;Balabhadrapur;Bhimda;Bireswarpur;Chandanpur;Chhelia;Deulia;Durgapur;Jogniugaon;Kendudiha;Kochilakhunta;Madhapur;Mangovindpur;Manatri;Patisari;Paunsia;Salgaon;Sialighaty;Suhagpur;Talapada;Pratappur GPs;Badasahi      Betnoti
+33|Jadunathpur;Jarkani;Khanua;Naupal;Purnachandrapur;Sankerko;Tangasol;Uthaninuagaon GPs;Badasahi
+34|MORADA    Suliapada;Rasagobindapur;Morada            BALASORE
+35|JALESWAR    Jaleswar;Natakata;Purusottampur;Kulida;Santoshpur;Raghunathpur;Chormara;Singla;Paunsakulli;Tadada;Putura;Nabara GPs;Basta      Jaleswar
+36|BHOGRAI    BHOGRAI
+37|BASTA    Baliapal;Mukulishi;Brahmanda;Sadanandapur;Baharda;Rautpada;Mathani;Sahada;Naikudi;Gadapada;Darada;Irda GPs;Basta
+38|BALASORE    Kasipada;Rasalpur;Srirampur;Kasafal;Sartha;Bahabalpur;Chhanua;Haladipada;Olandasaragan;Odangi;Nagram;Buanl;Sindhia;Gopinathpur;Parikhi;Patrapada;Kuradiha;Srikona GPs;Balasore      Balasore
+39|REMUNA      Remuna;Ransahi;Gudu;Padmapur;Saragan;Genguti;Sasanga;Rasalpur;Jayadevkasba;Hidigan GPs;Balasore
+40|NILGIRI    Nilgiri;Oupada;Chakajaganathapur;Kasabajayapur;Khantapada;Panapana;Patharpentha GPs;Bahanaga      Nilgiri
+41|SORO      Soro      Anji;Aruhabad;Avana;Bahanaga;Baripada;Bishnupur;Chittol;Dandaharipur;Gopalpur;Kalyani;Kharsahapur;Kochiakoili;Kuruda;Sahaspura;Saud;Talakurunia GPs;Bahanaga       Soro
+42|SIMULIA    Khaira;Simulia            BHADRAK
+43|BHANDARIPOKHARI    Bonth;Bhandaripokhari
+44|BHADRAK    Bhadrak;Bhadrak
+45|Saya;Bahabalpur;Sindol;Kolha;Mukundapur;Maharampur GPs;Tihidi     Basudevpur
+46|Achak;Dolasahi;Guamal;Talapada;Kubera;Biliana;Baro;Bodak;Kanpada;Shyamsundarpur;Talagopabindha GPs;Tihidi
+47|CHANDABALI    Chandabali;Daulatapur;Bamanbindha;Jamjodi;Rajnagar;Barasar;Sahapur;Gobindapur GPs;Tihidi            JAJPUR
+48|Asanpur;Palatpur;Khannagar;Kamardihi;Nizampur;Duttapur;Bihari;Gramanandipur;Thalkudi;Kayan;Chasakhanda GPs;Dasarathpur
+49|BARI    Badasuar;Chhatisdebil;Erabanka;Jhalapada;Sanasuar;Rudrapur;Sahaspur;Sujanpur GPs;Jajpur;Atalapur;Samantarapur;Routrapur;Prathamakhandi;Rajendrapur;Arthanga;Mangarajpur;Brahmabarada;Bandhadiha;Maheswarpur GPs;Rasulpur      Bari
+50|Barachana
+51|Kalana;Singhapur;Sribantapur;Jabara;Nathuabar;Rahamba;Barabati;Rasulpur GPs;Rasulpur
+52|JAJPUR    Basudevpur;Beruda;Bhubaneswarpur;Bhuinpur;Bichitrapur;Chainipur;Jahanpur;Khairabad;Mala Anandapur;Markandapur;Nathasahi;Panasa;Maheswarpur;Shyamadaspur;Similia;Upparbaruhan GPs;Jajpur      Duduranta;Susua;Kanikapada;Mangalpur;Akarapada;Champeipal;Chhachina;Chittalo;Dasrathpur;Gopalpur;Kasapa;Katikata;Khandara;Mallikapur;Taliha;Tarpada GPs;Dasrathpur      Jajpur
+53|KOREI    Korei      Bhotaka;Laxminagar;Pahanga;Badakainchi;Gandhan;Tikarpada;Bahadalapur;Narasinghpur;Mugupal GPs
+54|SUKINDA    Sukinda
+55|Baliamba;Beltikiri;Bhaliabolkateni;Bhapur;Chandrasekhar Prasad;Dhirapatana;Gobindpur;Kaimati;Kakudibhag;Kankadahad;Kankadpal;Madhusahupatna;Mangalpur;Manipur;Nadiali;Nagiapasi;Sankarpur;Saptasajya;Talabarkote GPs;Dhenkanal      Dhenkanal
+57|KAMAKHYANAGAR    Barada;Gengutia;Sankulei;Tarva;Chaulia;Sogarpasi;Bansingh GPs;Dhenkanal      Badasuanlo;Jagannathpur;Bhairapur;Baruan;Baunspal;Kanapura;Baisinga;Baligorad;Mahulapal;Kadua;Rainarasinghpur;Sogar;Budhibilli;Bankual;Kotagara GPs
+58|Kantapal;Tumusinga;Kantiokateni;Kantioputasahi GPs
+59|Kuluma;Rengali;Susuba;Arkil;Gandamala;Bajrakote;Hanumanpur;Dalak;Karnapal;Parabil;Burukuna;Kulei;Derang;Kakudia;Talapada;Biru;Hariharapur;Samal GPs;Kaniha
+60|TALCHER    Talcher;Talcher;Kaniha;Kamarei;Badatribida;Sanatribida;Bijigol;Badagunduri;Jarada GPs;Kaniha
+61|ANGUL    Khalari;Kangulabentapur;Angarbandha;Badakera;Rantalei;Chheliapada;Baluakata;Kumurisingha;Inkarbandha;Sankhapur;Pokatunga;Talagarh;Baragounia;Basala;Bedasasan;Khinda;Gadatarasa;Badakantakul;Dhokuta;Balasingha;Bantala;Nandapur;Balanga GPs;Angul      Angul    Nalco;Bauligarh;Bhogabereni;Bonda;Budhapank;Fulpada;Garhasantri;Gotamara;Balaramprasad;Kulad;Mahidharpur;Nuahata;Talmul;Tulasipal GPs;Banarpal
+62|CHHENDIPADA      Chhendipada;Kandasar;Badakerajang;Jarasingha;Kanjara;Karadagadia;Kukudang;Kumand;Kurudol;Sakosingha;Sanakerajang;Tubey;Santrapur GPs;Banarpal
+63|ATHAMALLIK    Antulia;Saradhapur;Matiasahi;Manikajodi;Jagannathpur;Tainsi;Kothabhuin;Tikarpada;Purunakote GPs;Angul
+64|Bankigirdi;Bausuni;Bhandar;Charda;Kaintara;Mahadevpalli;Meghala;Seledi;Shankara;Silati;Sindurpur;Singhijuba GPs;Binka      Binka
+65|Mahada GPs;Binka             BOLANGIR
+66|LOISINGHA      Agalpur;Loisingha;Puintala
+67|PATNAGARH    Patnagarh;Khaprakhol;Belpara      Patnagarh
+68|BOLANGIR    Bolangir;Deogaon;Bolangir
+70|KANTABANJI    Turekela;Bangomunda;Muribahal
+71|NUAPADA    Nuapada;Komna;Khariar Road
+72|KHARIAR    Boden;Sinapalli;Khariar
+73|UMERKOTE      Raighar;Kurshi;Beheda;Kopena;Bakoda;Murtuma;Burja;Sunabeda;Semala GPs;Umerkote      Umerkote
+74|JHARIGAM      Chandahandi;Jharigam;Badabharandi;Badakumari;Bhamini;Benora;Singisari;Bhandariguda;Chikalpadar;Hirapur;Karagam;Rajpur GPs;Umarkote
+75|Chirma;Badambada;Panduguda;Kokodisemla;Rajoda;Bamuni;Sanambada;Binjili;Ukiapali GPs;Kosagumuda
+76|Badagumuda;Balenga;Bankuli;M  Keragam;Butimajhisemla;Ekori;Kodinga;Kosagumuda;Majhidhanua;Motigam;Santoshpur;Taragam;Temera GPs
+77|Badakarlakot;Badpujhariaguda;Baner;Bhainripali;Dhansuli;Hirapur;Jaipatna;Kuchagaon;Mangalpur;Mukhiguda;Paikkendumundi;Pratappur;Rengalpalli;Sargiguda;Uchhula GPs;Jaipatana      Risigaon;Duarsuni;Sagada;Jugsaipatna;Chancher;Kuturukhamar;Malgaon;Tal Belgaon GPs;Bhawanipatna
+79|Ranamal GPs;Jaipatana
+80|BHAWANIPATNA    Madiguda;Chahagaon;Karlapada;Chheliamal;Kalam;Karlaguda;Thuapadar;Dadpur;Deypur;Gudialipadar;Kamthana;Kuliamal;Gand-Barajhola;Medinipur;Seinpur;Palsijharan;Udepur;Matia;Borda;Kendupati;Gurujung;Borbhata;Dumuria;Artal;Palana GPs;Bhawanipatna      Adhamunda;Balasi;Boria;Chancher;Deogaon;Fatakmal;Gaigaon;Gokuleswar;Kandel;Kikia;Kundabandha;Laitara;Nasigaon;Pastikudi;Patharla;Sirol;Utkela GPs
+81|Hatikhoj;Kantesir;Kashurpada;Nunmath;Paralsingha;Sirjapalli;Tundla;Turlakhman GPs;Kesinga       -   KANDHAMAL
+82|BALIGUDA      Baliguda;K Nuagam;Kotagarh;Tumudibandh
+83|UDAYAGIRI      Raikia;Daringbadi;G  Udayagiri;G Udayagiri      Tikabali
+84|PHULBANI      Chakapada;Phulbani;Phulbani
+85|KANTAMAL    Kantamal;Raxa;Manupali;Gochhapada;Baunsuni;Bohira;Talasarada;Mundipadar;Sagada;Gundulia;Ainlapali GPs;Boudh
+86|BOUDH    Telibandha;Khuntabandha;Mursundhi;Badhigam;Mundapada;Baghiapada;Brahmanipali;Ambajhari;Tikarapada;Padmanapur;Laxmiprasad GPs
+88|Ramdaspur;Madhupur;Belagachhia;Dadhapatana;Kunheipada;Mundali;Sribantapur GPs;Barang
+89|Sankarpur;Badasamantarapur;Mangarajpur;Brahmapur GPs;Tangi- Choudwar      Athagarh
+90|BARABATI-CUTTACK           to;Cuttack MC
+91|CHOUDWAR-;CHOUDWAR;CHOUDWAR;Nakhara;Kayalpada;Indranipatna;Agrahat GPs;TANGI-CHOUDWAR
+92|NIALI      Nagari;Usuma;Khalarda;Korkora;Sainso;Kurangpradhan;Kurangsasan;Harianta GPs;Barang      Kantapada;Niali
+93|Isaniberhampur;Manpur;Janardanpur;Sirlo;Babujanga;Uttarkul;Manijanga;Palada;Mahammadpur;Nemalo;Tilakana;Kalamishri;Bandhupur GPs;Nischintakoili;Cuttack
+94|SALIPUR    Salipur;Govindpur;Jaripada;Harianta;Napanga;Bhatimunda;Kanheipur;Uchapada;Kotsahi;Garudagaon;Safa;Salagaon GPs;Tangi-Choudwar
+95|Ramakrushnpur;Jignipur;Nischintakoili;Narendrapur;Nagaspur;Daudpur;Sukarpada;Asureswar;Taratasasan;Jamara;Orti;Kentalo;Baliapada;Kerilo;Buhalo;Kendupatana;Jhadeswarpur;Bandhakatia;Natakai;Kolanpur;Katikata;Katarpara;Jairampur;Barado;Sarapada GPs
+96|PATKURA    Derabish;Garadapur;Jalapoka;Karilopatna;Aitipur;Jamapada;Mehendinagar;Bachharai;Bandhakata GPs;Marshaghai
+97|KENDRAPARA      Kendrapara;Alapua;Taradipal;Penthapal;Andhara;Baluria;Amrutamanohi;Nilakanthapur;Balipatana;Narasinghpur;Badamulabasanta;Dihapada;Singhagan GPs;Pattamundai      Kendrapara
+98|AUL    Aul;Rajkanika
+99|RAJANAGAR    Rajanagar;Bachhara;Srirampur;Damarpur;Sansarphal;Khanata;Oupada;Chandan Nagar;Sasana;Dosia;Khadianta;Gangarampur;Aradapali;Sanajaria;Badapada;Bilikana;Badamohanpur;Dihudipur;Balabhadrapur GPs;Pattamundai      Pattamundai
+100|MAHAKALAPADA    Mahakalapada;Silipur;Dasipur;Dumuka;Marshaghai;Garajanga;Talasanga;Parakula;Akhuadakhin;Raghabapur;Antei;Batira;Beruhan;Manikunda;Angulai;Kuhudi;Mangarajpur GPs
+101|PARADEEP    Kujang;Paradeep;Amberi;Kolar;Samantarapur;Poragadei;Manijanga;Bodhei;Jadatira GPs;Tirtol
+102|TIRTOL      Biridi;Raghunathpur;Biritol;Bishunpur;Dainlo;Garam;Gobindapur;Gopalpur;Gopalpur;Ibrisingh;Jagannathpur;Kanakpur;Kanimula;Katara;Kostimallikapur;Krushnanandpur;Mulisingh;Patilo;Sanara;Tarajanga;Tirtol;Tulanga GPs;Tirtol
+103|BALIKUDA-    Balikuda;Erasama    ERASAMA
+105|KAKATPUR      Kakatpur;Astarang;Konark;Jangalbori;Birtung;Baulanga;Desthali;Dhumala;Sorava;Mahalapada;Achyutapur;Banakhandi;Simili;Sutan;Tarakora;Badagaon GPs;GOP
+106|NIMAPARA    Nimapara;Nimapara;Nuakholamara;Rahangagorada;Andhara Ichhapur;Ganeswarpur;Gop;Bedapur;Badatara;Nagapur;Bantaligram;Baniasahi;Erabanga;Kuanpada;Payara GPs;GOP
+107|PURI    Birapratappur;Balipada;Jamarsuan;Baliput;Raigorada;Garhmrugasira;Chalisbatia;Malatipatpur;Chandanpur;Sasan Damodarpur;Samanga;Gopinathpur;Harekrushnapur;Baliguali;Talajanga GPs;PURI Sadar      Puri;Itibhuan;Garhbhingura;Chhaitana GPs;GOP
+108|Gaudakera;Bijaya Ramachandrapur;Pratap Ramachandrapur;Bira Narasinghapur;Bira Balabhadrapur;Pratap Purusottampur;Hantuka;Basudevpur;Kerandipur;Bhailipur GPs;Puri Sadar      Krushnaprasad;Brahmagiri
+109|SATYABADI    Satyabadi;Kanas
+110|PIPILI    Pipili;Delanga;Pipili             KHURDA
+111|JAYADEV      Balianta;Balipatna
+112|BHUBANESWAR            to;Bhubaneswar    CENTRAL
+113|BHUBANESWAR           to;Dadha;Kalyanpur;Barimunda;Kalarahanga GPs;Bhubaneswar
+114|EKAMRA-;Itipur;Tikarapada;Dhauli;Sisupal GPs;Bhubaneswar
+115|JATANI    Gadahaladia;Keranga;Malipur;Tangiapada;Pubusahi;Nalipada-Arjunpur GPs;Khurda       Jatani;Chandaka;Darutheng;Andharua;Paikarapur;Mendhasal;Tamando;Nanput;Kantabad;Patrapada GPs;Bhubaneswar       Jatani
+116|BEGUNIA    Begunia;Bologarh
+117|KHURDA    Tangi;Palatotapada;Bajapur;Nijigarhtapanga;Kanpur;Dhaulimuhan;Brajamohanpur;Naranagarh;Godipada;Jankia;Golabaisasan;Orabarasingh;Kuradhamalla;Bangida;Kaipadar GPs;Khurda      Khurda
+118|CHILIKA    Banapur;Chilika;Banapur
+119|RANPUR    Gotisahi;Solapata;Magarabandha;Saranakul;Sikharpur;Angisingi;Dimisara;Godipada;Panchumu;Kajalaipalli;Barasahi;Godipalli;P Manpur;Hariharpur;Badagorada GPs;Odagaon      Ranpur
+120|KHANDAPADA    Khandapada;Bhapur;Khandapada
+121|DASPALLA      Daspalla;Gania;Nuagaon
+122|Panderipada;Giridipali;Kurala;Rabigadia;Pantikhari;Korapitha;Sakeri;Sardhapur;Nandighora;Goudaput;Komanda;Rohibanka;Machhipada;Banthapur;Ranganipatna;Odagaon GPs
+123|BHANJANAGAR    Bhanjanagar;Jagannathprasad;Bhanjanagar
+124|POLASARA    Buguda;Polasara;Buguda;Polasara
+125|Beguniapada;Kodala;Gangapur;KABISURYANAGAR Baunsia;Budhamba;Khajapalli;Badamahuri;Athagadapatna;Gudiali;Jarada;Risipur GPs;Chingudighai;Sikula;Arakhapur;Bhutasarasingi;Badakharida;Pandia;Ch  Nuagan;Jhadabai;Tankchai;Antarigan GPs;Purusottampur
+126|Handighar;K N Pur;Pratappur;Ranajhali;Raipur;Solaghara;Jagannathpur;Baghala;Bhatakumarada;Sunathara;Badabaragam;Bhimpur;Gangadehuni;Jamuni GPs
+127|CHHATRAPUR    Ganjam;Chhatrapur;Chhatrapur;Ganjam;Rambha
+128|ASKA    Aska     Subalaya;Kaniari;Barida;Paikajamuna;Sunapalli;Sialia;Nandiagada;Borasingi;Ambapua;Baliasara;Bolasara;Sunarijhola GPs;Kabisuryanagar     Aska
+129|SURADA    Surada;Bellaguntha;Surada;Bellaguntha
+130|SANAKHEMUNDI    Dharakote;Sanakhemundi
+131|HINJILI    Sheragada;Hinjilicut;Hinjilicut
+132|GOPALPUR    Rangailunda;Hugulapatta;Gurunthi;Barigan;Nimakhandi GPs;Berhampur
+133|BERHAMPUR           to;Berhampur
+134|DIGAPAHANDI    Digapahandi;Rohigam;Baulajholi;Kukudakhandi;Masiakhali;Jagadalpur;Ankushpur;Dakshinapur;Ballipada;Dengapadar;Bontapalli;Anantayi;Lathi;Mohuda;Kankia;Sahala;Baghalati GPs;Kukudakhandi      Digapahandi
+135|CHIKITI    Patrapur;Chikiti;Chikiti             GAJAPATI
+136|MOHANA      Mohana;R  Udayagiri;Nuagada;Rayagada
+137|Gumma;Kashinagar;Paralakhemundi
+138|GUNUPUR      Ramanaguda;Gunupur;Gunupur;Padmapur;Chandrapur;Gudari;Gudari
+139|CUTTACK    Muniguda;Kolnara;Bissam Cuttack;Kalyansinghpur
+140|RAYAGADA      Rayagada;Kashipur;Rayagada             KORAPUT
+141|LAXMIPUR      Dasmantpur;Laxmipur;Bandhugaon;Narayanpatana
+142|Aunli;Malda;Sana Paria;Jujari;Kamara;Pondasguda;Sashahandi;Kanagam;Anchala;Bijapur GPs;Borigumma      Gupteswar;Ramagiri;Dandabada;Baligam;Kathapada;Majhiguda;Tentuliguma GPs;Boipariguda
+143|JEYPORE    Jeypore;Jeypore;B Singpur;Benagam;Bodigam;Borigumma;Champapadar;Gujuniguda;Gumuda;Haridaguda;Hordoli;Kamta;Katharagada;Kumuli;Munja;Narigam;Nuagam;Ranaspur;Sargiguda;Semalaguda;Benasur GPs;Borigumma
+144|KORAPUT      Badasuku;Deoghati;Kendar;Kerenga;Lankaput;Mahadeiput;Manbar;Mastiput;Padmapur;Umuri GPs;Koraput      Lamataput;Koraput;Bodaput;Boipariguda;Chandrapada;Chipakhur;Dasamanthapur;Doraguda;Kenduguda;Kallar;Mahuli GPs;Boipariguda      Sunabeda
+145|POTTANGI      Semiliguda;Nandapur;Pottangl;Litiguda;Dumuripadar;Mathalput    GPs
+146|MALKANGIRI    Kalimela;Malkangiri;MalkangirI;Podia;Tandiki;Chalanguda;Matapaka;Tandapalli;Gorakhunta;Sikhapalli;Badili;Korukonda;Tumusapali GPs;Korukunda
+147|CHITRAKONDA    Mathili;Kudumulugumma;Balimela;Khairaput;Chitapari-III;Chitrakonda;Doraguda;Dudameta;Gunthawada;Kamwada;Kapatuti;Mandapali;Mariwada;Nilakamberu;Nuaguda;Old Chimitapali;Potrel;Tarlakota;Tunnel-Camp GPs;Korukonda

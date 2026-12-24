@@ -1,0 +1,80 @@
+1|Rajmahal;Sahebganj   Stations;Rajmahal
+2|Borio;Taljhari   Stations;Rajmahal;Kero;Kairasol;Bara Telo;Barapipra;Godda
+3|Barhait;Ranga   Stations;Rajmahal;Sundarpahari;G Ps  Rajabhita;Kero;Kairasol;Bara Telo;Barapipra;Boarijar
+4|Litipara;Amrapara;Hiranpur   Stations;Pakaur sub- division;Gopikandar;Dumka Sadar sub- division
+5|Pakaur;Pakaur;Barharwa;Rajmahal
+6|Maheshpur;Pakuria   Stations;Pakaur            DUMKA
+7|Sikaripara;Raneshwar;Kathikund   Stations;Dumka Sadar
+8|Nala;Kundahit   Stations;Jamtara
+9|Sahajpur;Pindari;Lakhanpur;Rataniya;Rampurbhitra;Kajra;Narayanpur;Jamtara
+10|Dumka;Dumka Muffassil;Masalia   Stations;Dumka Sadar
+11|Jama;Ramgarh   Stations;Dumka Sadar
+12|Jarmundi;Dumka Sadar;Sarawan;Deoghar            DEOGHAR
+13|Madhupur;Karon   Stations;G Ps  Kusmil;Chanddih;Pathra;Basbariya;Jasidih;Deoghar sub- division
+14|Sarath;Palojori   Stations;Deoghar;G Ps  Karmatanr;Shahajpur;Pindari;Lakhanpur;Rataniya;Rampurbhitra;Kajra;Jamtara;Jamtara sub- division
+15|Deoghar;Mohanpur   Stations;Jasidih        G Ps  Kusmil;Chanddih;Pathra;Basbariya;Deoghar            GODDA
+16|Poreyahat;G Ps  Burhikura;Dammajhilua;Sandmara;Nonbatta;Makhni;Pathra;Punsiya;Godda;Godda;Saraiyahat;Dumka Sadar
+17|Godda        G Ps  Burhikura;Dammajhilua;Sandmara;Nonbatta;Makhni;Pathra;Punsiya;Pathargama;Godda
+18|Mahagama;Meherma   Stations;Godda            KODARMA
+19|Kodarma;Sargawan   Stations;Kodarma            HAZARIBAGH
+20|Barkatha;Jainagar   Stations;Kodarma;Ichak   Stations;Kodarma;Ichak;Hazaribagh Sadar
+21|Barhi;Hazaribagh Sadar;Chauparan;Kodarma
+22|Barkagaon;G Ps  Terpa;Patratu;Koto;Palani;Hapuhua;Harijarpu Gegda;Deoria;Bargama;Pali;Salgo;Sanki;Jabo;Chaingara;Chikor;Lapanga;Ghutua;Barkakana;Sidhwar-Kalan;Ramgarh
+23|Ramgarh        G Ps  Terpa;Patratu;Koto;Palani;Hapuhua;Harikarpur;Gegda;Deoria;Bargama;Pali;Salgo;Sanki;Jabo;Chaingari;Chikor;Lapanga;Ghutua;Barkakana;Sidhwar-Kalan;Gola
+24|Mandu;Bishnugarh   Stations
+25|Hazaribagh
+26|Simaria;Ithkori;Tandwa   Stations;Chatra
+27|Chatra;Pratappur;Hunterganj   Stations
+28|Dhanwar;Gawan   Stations;Giridih Sadar
+29|Bagodar;Birni;Giridih Sadar
+30|Jamua;Deori   Stations;Giridih Sadar
+31|Gandey;Bengabad   Stations;G Ps  Leda;Semaria;Badgunda;Palmo;Sathibad;Senadoni;Dhanaidih;Guro;Jitpur;Telodih;Ranidih;Karharbari;Giridih Mufassil;Giridih Sadar
+32|Giridih;Semaria;Badgunda;Palmo;Sathibad Senadoni;Dhanaidih;Guro;Jitpur;Telodih;Ranidih;Karharbari;Pirtanr;Giridih Sadar
+33|Dumri;Giridih Sadar;Nawadih;Bermo             BOKARO
+34|Gomia;Petarbar        G Ps  Champi;Rohar;Chando;Pichhri;Angwali;Chalkari;Bermo
+35|Jaridih;Bermo   Stations;G Ps  Champi;Rohar;Chando;Pichhri;Angwali;Chalkari;Petarbar;Bermo
+36|Chas        G Ps  Bijulia;Alkusa;Buribinor;Khamarbendi;Dudhigajar;Kura Dabartupara;Jaitara;Pundru;Sardaha;Baghmara
+37|Chandankiyari;G Ps  Bijulia;Alkusa;Buribinor;Khamarbendi;Dudhigajar;Kura Dabartupara;Jaitara;Pundru;Sardaha;Chas;Baghmara             DHANBAD
+38|Sindri;Baliapur;Gobindpur;Dhanbad Sadar
+39|Nirsa;Chirkunda   Stations;Dhanbad Sadar sub- division
+40|Dhanbad;Putki;Kenduadih   Stations;Dhanbad Sadar
+41|Jharia;Jorapokhar   Stations;Dhanbad Sadar sub- division
+42|Tundi;Dhanbad Sadar;Topchanchi;G Ps  Dharkiro;Daludih;Rajganj;Bagdaha;Dhawachita;Nagri Kalan;Ramkanalichandur;Katras;Baghmara
+43|Baghmara;Katras        G Ps  Dharkiro;Daludih;Rajganj Bagdaha;Dhawachita;Nagri Kalan;Ramkanalichandur;Baghmara;Jogta
+44|Bharagora;Chakulia   Stations;Dhalbhum
+45|Ghatsila;Asta Koyali;Nunia;Kumarasol;Barakanjiya;Bomaro Bangoriya;Damudih;Dhalbhum
+46|Potka;G Ps  Palasbani;Asta Koyali;Nunia;Kumarasol;Barakanjiya;Bomaro Bangoriya;Damudih;Musabnai      Bagbera;G Ps  Karandih   Purihasa;Hargarghutu;Bagbera;-Kitadih;Jugsalai;Dhalbhum
+47|Jugsalai        Bagbera;G Ps  Karandih-Purihasa;Hargarghutu;Bagbera;-Kitadih  Golmuri;Patamda;Dhalbhum
+48|Census;Dhalbhum
+50|Ichagarh;Chandil;Nimdih   Stations;Seraikella sub- division
+51|Seraikella municipality;G Ps  Govindpur;Pandra;Manik Bazar;Tangrani;Pathanmara;Jordiha;Gurgudia;Badakakda;Seraikella;Rajnagar;Adityapur;Seraikella
+52|Chaibasa Sadar;Jhinkpani   Stations;Keadchalam;Domra-Parnia;Lota;Thakuragutu;Dopai-Gamhariya;Sarda;Makamhatu;Khuntpani;Chiru;Rajabasa;Chaibasa Sadar
+53|Majhgaon;Manjhari   Stations;Chaibasa Sadar sub- division
+54|Naomundi;Gua   Stations;G Ps  Kurtabera;Urkiya;Makaramda;Thalkobad;Chhotanagra;Manoharpur;Chaibasa Sadar
+55|Urkiya;Makaramda;Thalkobad;Chhotanagra;G Ps  Beralumin;Jojoda;Serengda;Orenga;Jhilrua;Goilkera;Kuira;Kadamdiha;Dalaikela;Sonua-Jorapokhar;Porahat;Sogoisai;Gudri Jarakel;Asantaliya;Dalki-Gobindpur;Bhalurangj;Harimara;Tunian Gajpur;Bandu;Poronger;Koloeda;Kulda;Bari;Lonjo;Bera Kayam;Mamail;Piring;Komrora;Komrora-Dairyo;Dura-Jante;Banskata;Chakradharpur;Chaibasa Sadar
+56|Jojoda;Serengda;Orenga;Jhilrua;Goilkera;Kuira;Kadamdiha;Dalaikela;Sonua-Jorapokhar;Porahat;Sogoisai;Gudri Jarakel;Asantaliya;Dalki-Gobindpur;Bhalurangj;Harimara;Tunian Gajpur;Bandu;Poronger;Koloeda;Kulda;Bari;Lonjo;Bera Kayam;Mamail;Piring;Komrora;Komrora-Dariyo;Dura-Jante;Banskata;Chaibasa Sadar
+57|Kharsawan;Kuchai   Stations;G Ps  Govindpur;Para;Manik Bazar;Tangrani;Pathanmara;Jordiha Gurugudia;Badakakda;-Dighi;Rajnagar;Seraikella;G Ps  Bhoya Keadchalam;Domra- Parnia;Lota;Thakurgutu;Dopai-Gamhariya;Sarda;Matkamhatu- Khuntpani;Chiru;Rajabasa;Chaibasa Mufassil
+58|Tamar;Erki;Bundu   Stations;Khunti
+59|Torpa;Rania   Stations;G Ps  Gumru;Gobindpur;Tilmi;Lapa;Jariagarh;Urikel;Hutub;Karra;Khunti;Bano;Simdega sub- divison
+60|Khunti;Murhu   Stations;Karra        G Ps  Gumru;Gobindpur;Tilmi;Lapa;Jariagarh;Urikel;Hutub;Khunti
+61|Silli;GPs  Barwadag;Tati;Jonha;Kashidih;Merha;Ambajharia;Kontatoli;Angara;Ranchi Sadar;Sonahatu;Khunti sub- division
+62|Ormanjhi;Mamkum;Hatia   Stations;Angara        G Ps  Barwadag;Tati;Jonha;Kashidih;Merha;Ambajharia;Kontatoli;Ranchi Sadar
+63|Ranchi municipality;Ranchi Kotwali;Ranchi Sadar
+64|Jaganathpur;Ratu;Doranda   Stations;Ranchi Kotwali;Ranchi Sadar sub- division
+65|Kanke;Ranchi Sadar;Burmu;Khelari   Stations;Ranchi Sadar
+66|Bero;Mandar;Lapung   Stations
+67|Sisai;Kamdara;Basia   Stations;Gumla
+68|Ghatagaon;Asani;Chandali;Telgaon;Pugu;Bangaru;Karaundi;Dumardih;Murkunda;Gumla;Raidih;Chainpur;Dumri   Stations;Gumla
+69|Bishunpur;Ghaghra   Stations;G Ps  Hurhuria;Ghatagaon;Asani;Chandali;Telgaon;Pugu;Bangaru;Karaundi;Dumardih;Murkunda;Gumla;Senha     Lohardaga
+70|Simdega;Kurdeg   Stations;Simdega;Palkot;Gumla
+71|Kolebira;Thethaitangar;Bolba   Stations
+72|Lohardaga;Kuru;Kisko
+73|Latehar;G Ps  Pochra;Luti;Kaima;Kura;Bishnupur;Mungar;Nindir;Laharpur;Zalim;Barwadih;Garoo;Mahuadanr   Stations;Latehar
+74|Latehar;G Ps  Pochra;Luti;Kaima;Kura;Bishunpur;Mungar;Nindir;Laharpur;Zalim;Latehar;Chandwa;Balumath;Latehar
+75|Panki;Lesliganj;Manatu;Palamu Sadar sub- division
+76|Daltonganj;Chainpur;Palamu Sadar sub- division;Bhandaria;Garhwa
+77|Bishrampur;Palamu Sadar;Majhiaon;Garhwa
+78|Chhatarpur;Patan;Palamu Sadar
+79|Hussainabad;Hariharganj
+80|Raro;Sonehara;Dandai;Ranka;Garhwa sub- division
+81|Bhawanathpur;Nagar Untari;G Ps  Jarhi;Balekhar;Raro;Sonehara;Dandai;Garhwa;Garhwa
