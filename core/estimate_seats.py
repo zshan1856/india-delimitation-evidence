@@ -132,7 +132,7 @@ with open(SH) as f:
             if x>0: parts.append((keys[j],x)); tot+=x
         if kind=='urban' and TOWN_GRID and len(parts)>1:
             # split the town among seats by the 1 km census population grid (nearest cell at 40 x 40 sample points inside the town); even split if the grid has no people there
-            x0,y0,x1,y1=g.bounds; N=40
+            x0,y0,x1,y1=g.bounds; N=int(os.environ.get('TOWN_GRID_N','40'))
             gx,gy=np.meshgrid(x0+(np.arange(N)+.5)*(x1-x0)/N,y0+(np.arange(N)+.5)*(y1-y0)/N); gx=gx.ravel(); gy=gy.ravel()
             ins=shapely.contains_xy(g,gx,gy)
             if ins.sum()>=20:

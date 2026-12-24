@@ -1,0 +1,61 @@
+seat,name,estimate,grid_people,ratio
+1,Nartiang (ST),49837,41483,1.2
+2,Jowai (ST),45689,39087,1.17
+3,Raliang (ST),58177,52927,1.1
+4,Mowkaiaw (ST),44452,43144,1.03
+5,Sutnga-Saipung (ST),59859,66003,0.91
+6,Khliehriat (ST),63047,64597,0.98
+7,Amlarem (ST),74704,85725,0.87
+8,Mawhati (ST),55783,49740,1.12
+9,Nongpoh (ST),51214,47830,1.07
+10,Jirang (ST),58918,70670,0.83
+11,Umsning (ST),48955,54925,0.89
+12,Umroi (ST),44902,41160,1.09
+13,Mawryngkneng(ST),53687,40254,1.33
+14,Pynthorumkhrah,2337,3930,0.59
+15,Mawlai (ST),8486,6659,1.27
+16,East Shillong (ST),27726,26042,1.06
+17,North Shillong (ST),21958,21657,1.01
+18,West Shillong,25996,18014,1.44
+19,South Shillong,132569,129133,1.03
+20,Mylliem (ST),34481,32542,1.06
+21,Nongthymmai (ST),141127,146254,0.96
+22,Nongkrem (ST),49691,67171,0.74
+23,Sohing (ST),22296,27077,0.82
+24,Mawphlang (ST),37919,41079,0.92
+25,Mawsynram (ST),62491,64433,0.97
+26,Shella (ST),57553,54254,1.06
+27,Pynursla (ST),57544,56250,1.02
+28,Sohra (ST),28980,33692,0.86
+29,Mawkynrew (ST),53842,64081,0.84
+30,Mairang (ST),43629,37663,1.16
+31,Mawthadraishan (ST),64687,60559,1.07
+32,Nongstoin (ST),63817,61290,1.04
+33,Rambrai Jyrngam (ST,49703,53255,0.93
+34,Mawshynrut (ST),58499,58071,1.01
+35,Ranikor (ST),45867,41949,1.09
+36,Mawkyrwat (ST),65139,68324,0.95
+37,Kharkutta (ST),51648,56051,0.92
+38,Mendipathar (ST),46361,42440,1.09
+39,Resubelpara (ST),35226,40456,0.87
+40,Bajengdoba (ST),53345,60253,0.89
+41,Songsak (ST),46166,48102,0.96
+42,Rongjeng (ST),42596,43452,0.98
+43,William Nagar (ST),45725,42994,1.06
+44,Raksamgre (ST),41848,37041,1.13
+45,Tikrikila (ST),46911,67405,0.7
+46,Phulbari,48493,43780,1.11
+47,Rajabala,70469,67591,1.04
+48,Selsella (ST),40331,31324,1.29
+49,Dadenggre (ST),48635,55445,0.88
+50,North Tura (ST),94929,95021,1.0
+51,SouthTura (ST),2379,9464,0.25
+52,Rangsakona (ST),39405,38949,1.01
+53,Ampathi (ST),51355,40209,1.28
+54,Mahendraganj (ST),39039,24667,1.58
+55,Salmanpara (ST),45612,41300,1.1
+56,Gambegre (ST),43969,51521,0.85
+57,Dalu (ST),19719,12603,1.56
+58,Rongara-Siju (ST),48854,51651,0.95
+59,Chokpot (ST),47740,55484,0.86
+60,Baghmara (ST),50575,46444,1.09

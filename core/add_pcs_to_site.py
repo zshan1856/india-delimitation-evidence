@@ -18,3 +18,18 @@ for code in sorted(by):
     d=json.load(open(p)); d['pcs']=sorted(by[code],key=lambda x:x['pc'])
     json.dump(d,open(p,'w'),separators=(',',':'),ensure_ascii=False); n+=len(d['pcs'])
 print(n,'Lok Sabha seats added to',len(by),'state files')
+
+# Grid cross-check flags (core/grid_crosscheck.py): a seat whose estimate is more than 2x above or below the 1 km grid's people inside its outline
+# (grid people at least 50,000) gets 'grid' = those grid people, which the explorer shows as a caution.
+for code in sorted(os.listdir('states')):
+    f=f'states/{code}/grid_crosscheck.csv'
+    if not os.path.exists(f): continue
+    flagged={int(r['seat']):int(r['grid_people']) for r in csv.DictReader(open(f)) if r['ratio']!='' and int(r['grid_people'])>=50000 and (float(r['ratio'])>2 or float(r['ratio'])<0.5)}
+    for tgt in ([code,'36'] if code=='28' else [code]):
+        p=f'site/data/{tgt}.json'
+        if not os.path.exists(p): continue
+        d=json.load(open(p)); k=0
+        for s in d['seats']:
+            if s['n'] in flagged: s['grid']=flagged[s['n']]; k+=1
+        json.dump(d,open(p,'w'),separators=(',',':'),ensure_ascii=False)
+        if k: print(tgt,k,'seats flagged by the grid cross-check')
