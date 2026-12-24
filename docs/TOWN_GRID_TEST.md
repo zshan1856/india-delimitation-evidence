@@ -11,6 +11,15 @@
 
 The 16 seats' sum is also closer to the Census total (4,644,179 against 4,646,732; the area split left 64,000 people in neighbouring seats).
 
-**Limits.** One city, 16 seats. Nothing else has ground truth yet (Ahmedabad and Surat have exact ward counts but no shapes). The grid's own method is not described in the downloaded metadata; whether it used ward counts for large towns was not checked, so the test may be friendlier than it would be for a town without ward data. A 1 km cell is about 1 km² and a seat is 20-50 km², so small seats stay noisy. **The published estimates still use the even spread.** To switch, the test needs a second city with exact counts (for example Indore or Surat once their ward shapes exist), then a re-run of every state with towns that touch several seats.
+**Second test: Mumbai (9 seats).** The order lists nine Mumbai seats as whole Census wards, whose numbers match the Census 2011 ward table (97 wards, 12,442,373 people, the Greater Mumbai total): seats 155, 158, 159, 163, 177, 184, 185, 186, 187. Their exact counts are the sum of those wards. The seat shapes here are DataMeet's, which are rougher than the Chennai ward shapes, so both methods carry the same shape error on top.
+
+| Mumbai, 9 seats, error against exact | median | 90th percentile |
+|---|---|---|
+| even spread by area | 34.8% | 78.4% |
+| 1 km population grid | 17.2% | 52.7% |
+
+The grid is better in both cities and about halves the median error in each.
+
+**Limits.** Chennai is one city, 16 seats; Mumbai is 9 seats on imperfect shapes. Nothing else has ground truth yet (Ahmedabad and Surat have exact ward counts but no shapes). The grid's own method is not described in the downloaded metadata; whether it used ward counts for large towns was not checked, so the test may be friendlier than it would be for a town without ward data. A 1 km cell is about 1 km² and a seat is 20-50 km², so small seats stay noisy. **The published estimates still use the even spread.** Switching is a decision for the maintainers because it changes the estimate of every seat that shares a town: it needs a re-run of every state, and the shift tests and error ranges redone.
 
 **Credit.** Balk, D., M. R. Montgomery, H. Engin, N. Lin, E. Major and B. Jones, "Spatial Data from the 2011 India Census", NASA SEDAC (CIESIN, Columbia University), edition 1.00, 2020. The grids are not stored in this repository; check the SEDAC terms before adding any.
