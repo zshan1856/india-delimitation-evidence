@@ -11,13 +11,14 @@ for k,p in need.items():
     ok=os.path.exists(p); bad+=not ok; print(('ok      ' if ok else 'MISSING ')+k+': '+p)
 for q in ('inputs/electors/inrolls_AE_2023_2026.csv.gz','inputs/electors/tcpd_All_States_AE.csv.gz'):
     ok=os.path.exists(q); print(('ok      ' if ok else 'MISSING ')+'electors (only for core/build_electors.py): '+q)
+ok=os.path.exists('inputs/old_ac/AC_All_Final.shp'); print(('ok      ' if ok else 'MISSING ')+'pre-2008 seats (only for core/run_before_2008.py): inputs/old_ac/AC_All_Final.shp')
 n=len([f for f in os.listdir(grid) if f.endswith('.tif')]) if os.path.isdir(grid) else 0
 print(('ok      ' if n>=30 else 'MISSING ')+f'CIESIN 1 km grid GeoTIFFs: {n} in {grid} (without them towns are split by area: estimates will differ)'); bad+=n<30
 if '--hash' in sys.argv:
     root=os.path.dirname(os.path.commonpath([census,shrug,ac+'.shp',grid])) if False else None
     for line in open('data/INPUTS_SHA256.txt'):
         h,rel=line.split(None,1); rel=rel.strip()
-        cands=[os.path.join('inputs',rel)]+([os.path.join(census,rel.split('/',1)[1])] if rel.startswith('census/') else [])+([shrug] if rel.startswith('shrug') else [])+([ac+os.path.splitext(rel)[1]] if rel.startswith('datameet/') else [])+([os.path.join(grid,rel.split('/',1)[1])] if rel.startswith('grid/') else [])+([os.path.join('inputs',rel)] if rel.startswith('electors/') else [])
+        cands=[os.path.join('inputs',rel)]+([os.path.join(census,rel.split('/',1)[1])] if rel.startswith('census/') else [])+([shrug] if rel.startswith('shrug') else [])+([ac+os.path.splitext(rel)[1]] if rel.startswith('datameet/') else [])+([os.path.join(grid,rel.split('/',1)[1])] if rel.startswith('grid/') else [])+([os.path.join('inputs',rel)] if rel.startswith(('electors/','old_ac/')) else [])
         p=next((c for c in cands if os.path.exists(c)),None)
         if p is None: print('MISSING',rel); bad+=1; continue
         d=hashlib.sha256()

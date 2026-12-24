@@ -1,0 +1,176 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+120,Ichchapuram,313166,1,Ichapuram,0.495,2,262951
+130,Kurupam (ST),245883,8,Naguru,0.705,2,233286
+121,Palasa,227194,2,Sompeta,0.436,2,189668
+129,Palakonda (ST),267707,7,Kothuru,0.605,2,294401
+123,Pathapatnam,251716,6,Patapatnam,0.426,2,262622
+131,Parvathipuram (SC),225046,9,Parvathipuram,0.428,3,266435
+132,Salur (ST),211706,10,Salur,0.503,2,228250
+122,Tekkali,298852,4,Harishchandra,0.355,4,141120
+127,Narasannapeta,273913,5,Narasannapeta,0.413,3,202837
+128,Rajam (SC),267945,13,Vunukuru,0.606,2,268335
+133,Bobbili,323831,10,Salur,0.348,3,228250
+125,Amadalavalasa,229101,15,Amadalavalasa,0.381,3,200457
+147,Araku Valley (ST),330449,29,Paderu,0.5,2,336611
+135,Gajapathinagaram,257783,19,Gajapathinagaram,0.542,3,213228
+126,Etcherla,336246,18,Cheepurupalli,0.418,2,385858
+124,Srikakulam,268016,16,Srikakulam,0.538,3,90597
+134,Cheepurupalle,235837,12,Therlam,0.418,4,177567
+136,Nellimarla,257806,22,Bhogapuram,0.538,3,148992
+138,Srungavarapukota,284777,28,Srungavarapukota,0.452,3,275270
+137,Vizianagaram,280104,21,Sathivada,0.576,2,276145
+148,Paderu (ST),309371,37,Chintapalli,0.653,2,347451
+146,Madugula,226439,30,Madugula,0.735,2,268570
+139,Bhimili,727050,23,Bheemunipatnam,0.681,2,304367
+172,Rampachodavaram(ST),228525,38,Yellavaram,0.872,1,291752
+145,Chodavaram,272789,31,Chodavaram,0.697,3,260002
+150,Pendurthi,564299,33,Paravada,0.586,3,498361
+149,Anakapalle,251929,32,Anakapalli,0.581,2,288792
+142,Visakhapatnam North,143902,26,Pendurthi,0.89,2,1017352
+153,Narsipatnam,255891,37,Chintapalli,0.53,2,347451
+140,Visakhapatnam East,69770,26,Pendurthi,0.495,3,1017352
+143,Visakhapatnam West,291065,26,Pendurthi,0.953,1,1017352
+144,Gajuwaka,240679,33,Paravada,0.912,1,498361
+141,Visakhapatnam South,61289,24,Visakhapatnam-I,0.849,2,209035
+151,Yelamanchili,232509,34,Elamanchili,0.583,2,182051
+152,Payakaraopet (SC),298233,35,Payakaraopeta,0.405,3,125632
+154,Tuni,283127,45,Tuni,0.594,2,281193
+186,Polavaram (ST),261328,73,Polavaram,0.674,2,295548
+155,Prathipadu,241751,44,Prathipadu,0.77,2,300323
+171,Jaggampeta,302870,42,Jaggampeta,0.508,3,366482
+168,Rajanagaram,314082,39,Burugupudi,0.491,2,206349
+156,Pithapuram,310389,46,Pithapuram,0.451,4,193055
+187,Chintalapudi (SC),311855,74,Chintalapudi,0.691,2,298870
+185,Gopalapuram (SC),303577,71,Gopalpuram,0.423,2,341492
+158,Peddapuram,274777,43,Peddapuram,0.766,2,277394
+173,Kovvur (SC),203781,71,Gopalpuram,0.456,2,341492
+188,Tiruvuru (SC),245032,81,Tiruvuru,0.549,3,239126
+159,Anaparthy,282728,42,Jaggampeta,0.414,3,366482
+169,Rajahmundry City,329730,41,Kadiam,0.619,2,512026
+189,Nuzvid,319329,82,Nuzvid,0.655,2,339558
+157,Kakinada Rural,497504,49,Tallarevu,0.383,3,251312
+203,Jaggayyapeta,245266,75,Jaggayyapet,0.808,1,281941
+170,Rajahmundry Rural,134638,41,Kadiam,0.731,2,512026
+166,Kothapeta,378253,56,Kothapeta,0.659,2,266668
+162,Mummidivaram,284380,49,Tallarevu,0.527,2,251312
+201,Mylavaram,286136,80,Mylavaram,0.803,1,294425
+167,Mandapeta,275112,52,Alamuru,0.611,3,262886
+181,Tadepalligudem,272196,67,Tadepalligudem,0.817,2,319177
+160,Kakinada City,54695,48,Kakinada,1.0,1,315936
+174,Nidadavole,266529,71,Gopalpuram,0.283,4,341492
+183,Denduluru,218210,69,Dendulur,0.762,2,333232
+182,Ungutur,267256,68,Ungutur,0.606,2,291039
+202,Nandigama (SC),263376,76,Nandigama,0.722,2,201895
+161,Ramachandrapuram,217573,51,Ramachandrapuram,0.553,3,142599
+204,Pedakurapadu,280169,105,Peddakurapadu,0.778,1,312080
+180,Tanuku,266223,65,Tanuku,0.471,3,269630
+184,Eluru,313614,70,Eluru,0.509,3,192601
+219,Gurajala,335005,106,Gurzala,0.758,1,387581
+190,Gannavaram,364995,83,Gannavaram,0.577,3,559321
+165,Gannavaram (SC),270316,57,Nagaram,0.343,4,200725
+192,Kaikalur,248289,87,Kaikalur,0.686,2,220093
+175,Achanta,245836,61,Achanta,0.436,3,169476
+179,Undi,305634,63,Undi,0.77,2,300957
+220,Macherla,299369,107,Macherla,0.753,2,232483
+178,Bhimavaram,255625,63,Undi,0.438,3,300957
+163,Amalapuram (SC),260287,54,Allavaram,0.419,4,64291
+205,Tadikonda (SC),249046,103,Tadikonda,0.518,2,528111
+176,Palacole,177586,60,Palacole,0.781,2,264958
+199,Vijayawada Central,288233,83,Gannavaram,0.874,2,559321
+191,Gudivada,224380,86,Mudinepalli,0.748,2,182514
+198,Vijayawada West,537322,77,Vijayawada West,0.676,3,498442
+164,Razole (SC),289212,58,Razole,0.563,3,168118
+196,Pamarru (SC),270934,84,Vuyyur,0.377,3,149736
+197,Penamaluru,270156,79,Kankipadu,0.479,3,401216
+200,Vijayawada East,188228,79,Kankipadu,0.715,3,401216
+206,Mangalagiri,391780,102,Mangalagiri,0.645,2,257436
+217,Sattenapalle,277787,105,Peddakurapadu,0.391,3,312080
+177,Narasapuram,196321,59,Narasapur,0.675,2,186355
+193,Pedana,190352,88,Malleswaram,0.57,2,304608
+218,Vinukonda,312714,108,Vinukonda,0.877,1,323624
+214,Guntur East,471309,103,Tadikonda,0.529,3,528111
+207,Ponnur,318005,97,Ponnur,0.335,4,154095
+210,Tenali,281402,95,Duggirala,0.572,2,172407
+213,Guntur West,256909,101,Guntur-Ii,0.495,2,255412
+216,Narasaraopet,266730,109,Narasaraopet,0.914,1,339569
+221,Yerragondapalem (SC),278951,122,Markapur,0.765,2,356039
+212,Prathipadu (SC),211587,99,Prathipad,0.549,3,285760
+215,Chilakaluripet,284400,110,Chilakaluripet,0.732,3,283316
+194,Machilipatnam,256666,89,Bandar,0.57,3,80950
+208,Vemuru (SC),214310,94,Vemur,0.413,3,170866
+195,Avanigadda,250972,91,Avanigadda,0.661,2,146157
+254,Srisailam,277350,187,Atmakur,0.622,2,289640
+224,Addanki,296599,114,Addanki,0.412,2,236159
+255,Nandikotkur (SC),278812,185,Nandikotkur,0.479,3,233318
+209,Repalle,273244,92,Kuchinapudi,0.682,2,162179
+223,Parchur,276143,112,Parchur,0.555,2,259471
+211,Bapatla,235024,98,Bapatla,0.803,2,250528
+264,Mantralayam,268610,177,Yemmiganur,0.411,2,480018
+222,Darsi,263375,121,Darsi,0.634,3,301775
+263,Yemmiganur,308983,177,Yemmiganur,0.531,4,480018
+225,Chirala,276401,112,Parchur,0.486,3,259471
+262,Kodumur (SC),228309,178,Kodumur,0.613,2,265080
+256,Kurnool,445776,196,Alampur,0.501,2,618227
+257,Panyam,245412,185,Nandikotkur,0.272,5,233318
+230,Markapuram,255173,120,Cumbum,0.533,3,282004
+265,Adoni,259233,176,Adoni,0.614,2,297340
+231,Giddalur,298298,120,Cumbum,0.441,3,282004
+226,Santhanuthalapadu (SC),238023,116,Santhanuthalapadu,0.562,3,298446
+266,Alur,312598,175,Alur,0.56,2,194127
+261,Pattikonda,270418,180,Pattikonda,0.389,4,402038
+260,Dhone,264975,181,Dhone,0.606,2,300159
+229,Kondapi (SC),270519,119,Kondepi,0.591,2,234717
+227,Ongole,310374,115,Ongole,0.874,2,304010
+258,Nandyal,283570,186,Nandyal,0.582,3,368973
+232,Kanigiri,311584,118,Kanigiri,0.707,2,261344
+259,Banaganapalle,294616,182,Koilkuntla,0.514,2,250815
+253,Allagadda,317006,183,Allagadda,0.7,2,269464
+228,Kandukur,317716,117,Kandukur,0.736,2,267839
+269,Guntakal,325720,170,Gooty,0.366,3,156304
+243,Badvel (SC),301967,155,Badvel,0.568,2,268140
+268,Uravakonda,279121,169,Uravakonda,0.579,2,262267
+270,Tadpatri,307562,174,Tadpatri,0.589,4,298087
+267,Rayadurg,317126,168,Rayadrug,0.687,1,330351
+242,Udayagiri,304947,124,Udayagiri,0.554,2,208913
+250,Jammalamadugu,313954,158,Jammalamadugu,0.689,2,226658
+252,Mydukur,255216,156,Mydukur,0.771,1,283574
+233,Kavali,295244,126,Allur,0.449,3,232966
+251,Proddatur,293630,157,Proddatur,0.767,2,340012
+271,Singanamala (SC),292081,171,Singanamala,0.44,3,304989
+234,Atmakur,276475,128,Atmakur,0.554,2,233526
+272,Anantapur Urban,265903,171,Singanamala,0.547,2,304989
+274,Raptadu,284735,166,Penukonda,0.384,3,313490
+248,Pulivendla,289583,160,Pulivendla,0.602,2,211791
+273,Kalyandurg,280051,167,Kalyandrug,0.835,1,285367
+279,Dharmavaram,318059,173,Dhamavaram,0.528,2,307935
+249,Kamalapuram,292716,159,Kamalapuram,0.58,3,222270
+235,Kovur,282335,127,Kovur,0.551,3,316583
+238,Sarvepalli,277381,129,Rapur,0.421,3,224719
+241,Venkatagiri,290532,129,Rapur,0.474,3,224719
+245,Kadapa,232101,154,Cuddapah,0.968,1,415716
+236,Nellore City,30175,129,Rapur,0.534,3,224719
+244,Rajampet,307241,151,Rajampet,0.352,3,211811
+237,Nellore Rural,601239,130,Nellore,0.566,3,403400
+278,Puttaparthi,249606,163,Gorantla,0.432,3,219021
+246,Kodur (SC),271559,150,Kodur,0.716,2,189393
+280,Kadiri,299285,161,Kadiri,0.647,2,271520
+247,Rayachoti,322122,153,Lakkireddipalli,0.705,2,345793
+277,Penukonda,297793,166,Penukonda,0.62,2,313490
+275,Madakasira (SC),269382,165,Madakasira,0.583,1,241855
+239,Gudur (SC),296054,132,Gudur,0.755,2,257601
+240,Sullurpeta (SC),296545,133,Sulurpet,0.548,2,202663
+281,Thamballapalle,270343,145,Thamballapalle,0.732,1,215039
+276,Hindupur,294154,164,Hindupur,0.537,3,288071
+282,Pileru,282342,146,Vayalpad,0.647,3,196341
+287,Srikalahasti,360801,135,Sri Kalahasti,0.595,3,240147
+285,Chandragiri,273069,148,Chandragiri,0.433,2,263858
+288,Satyavedu (SC),298738,136,Satyavedu,0.552,2,224235
+286,Tirupati,412272,148,Chandragiri,0.417,3,263858
+284,Punganur,281790,143,Punganur,0.396,3,316569
+283,Madanapalle,318552,144,Madanpalle,0.671,2,294148
+289,Nagari,269506,137,Nagari,0.534,2,216981
+292,Puthalapattu (SC),257614,141,Palmaner,0.281,4,265107
+290,Gangadhara Nellore (SC),290601,138,Puttur,0.557,2,243929
+293,Palamaner,336717,141,Palmaner,0.539,2,265107
+291,Chittoor,242065,140,Chittoor,0.549,2,279236
+294,Kuppam,285397,142,Kuppam,0.886,1,294273

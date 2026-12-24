@@ -1,0 +1,61 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+10,Jirang (ST),58918,11,Jirang,0.887,1,65442
+8,Mawhati (ST),55508,8,Mawhati,0.813,2,51637
+9,Nongpoh (ST),51168,10,Nongpoh,0.461,3,64589
+40,Bajengdoba (ST),53345,46,Dadenggiri,0.467,3,67974
+11,Umsning (ST),49294,10,Nongpoh,0.571,2,64589
+37,Kharkutta (ST),51648,40,Kharkutta,0.682,2,37004
+38,Mendipathar (ST),45978,41,Mendipathar,0.35,3,35179
+39,Resubelpara (ST),35609,44,Bajengdoba,0.473,2,42126
+44,Raksamgre (ST),41848,46,Dadenggiri,0.74,2,67974
+45,Tikrikila (ST),46911,47,Rongchugiri,0.535,4,52791
+30,Mairang (ST),43357,14,Sohiong,0.741,2,72652
+33,Rambrai Jyrngam (ST,49703,34,Nongstoin,0.532,2,72507
+46,Phulbari,48493,47,Rongchugiri,0.872,1,52791
+12,Umroi (ST),45103,9,Umroi,0.697,2,69138
+31,Mawthadraishan (ST),64176,12,Mairang,0.755,2,63936
+1,Nartiang (ST),49837,5,Nartiang,0.816,1,33982
+47,Rajabala,70469,47,Rongchugiri,0.391,3,52791
+34,Mawshynrut (ST),58499,36,Mawthengkut,0.674,2,59823
+41,Songsak (ST),46166,43,Songsak,0.59,2,27527
+49,Dadenggre (ST),48635,51,Rongram,0.473,3,40819
+42,Rongjeng (ST),42596,39,Rongjeng,0.772,2,52562
+23,Sohing (ST),22296,14,Sohiong,0.992,1,72652
+13,Mawryngkneng(ST),53539,24,Sohryngkham,0.991,1,83999
+48,Selsella (ST),40331,49,Rajabala,0.397,3,44408
+3,Raliang (ST),58177,4,Raliang,0.308,4,52625
+15,Mawlai (ST),9786,14,Sohiong,0.52,2,72652
+14,Pynthorumkhrah,3360,24,Sohryngkham,0.747,2,83999
+32,Nongstoin (ST),63817,34,Nongstoin,0.583,2,72507
+17,North Shillong (ST),26509,19,Jaiaw,0.423,3,32666
+16,East Shillong (ST),31839,24,Sohryngkham,0.423,3,83999
+18,West Shillong,26070,15,Mylliem,0.33,4,58359
+20,Mylliem (ST),31955,15,Mylliem,0.751,2,58359
+19,South Shillong,118542,21,Mawprem,0.247,4,24342
+21,Nongthymmai (ST),140258,22,Laban,0.399,4,70719
+2,Jowai (ST),44162,7,Jowai,0.636,2,67487
+24,Mawphlang (ST),38702,13,Nongspung,0.643,2,49787
+22,Nongkrem (ST),55981,26,Nongkrem,0.639,2,66314
+29,Mawkynrew (ST),53842,27,Lyngkyrdem,0.517,2,53238
+50,North Tura (ST),85048,52,Tura,0.433,3,82659
+25,Mawsynram (ST),62491,31,Mawsynram,0.546,3,33852
+5,Sutnga-Saipung (ST),59859,3,Sutnga-Shangpung,0.664,2,69788
+43,William Nagar (ST),45725,38,Rongrenggiri,0.704,2,72015
+52,Rangsakona (ST),39405,57,Rangsakona,0.66,2,35494
+6,Khliehriat (ST),63047,2,Rymbai,0.77,2,81590
+58,Rongara-Siju (ST),50012,37,Baghmara,0.659,2,46835
+28,Sohra (ST),28980,29,Sohra,0.576,3,44695
+36,Mawkyrwat (ST),65139,33,Pariong,0.445,3,71017
+7,Amlarem (ST),76231,1,War-Jaintia,0.766,2,43257
+53,Ampathi (ST),51355,58,Ampatigiri,0.557,3,46938
+51,SouthTura (ST),12253,52,Tura,0.842,2,82659
+27,Pynursla (ST),57544,28,Nongshken,0.453,3,30542
+35,Ranikor (ST),45867,35,Langrin,0.915,1,48025
+56,Gambegre (ST),43977,56,Dalamgiri,0.637,2,30061
+59,Chokpot (ST),47740,53,Chokpot,0.604,2,37817
+54,Mahendraganj (ST),39039,60,Mahendraganj,0.497,2,51306
+26,Shella (ST),57553,30,Shella,0.661,2,37382
+55,Salmanpara (ST),45612,59,Salmanpura,0.42,3,36684
+60,Baghmara (ST),49417,53,Chokpot,0.36,3,37817
+57,Dalu (ST),19719,54,Kherapara,0.483,2,32514
+4,Mowkaiaw (ST),44452,4,Raliang,0.94,1,52625

@@ -1,0 +1,69 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+21,Lahaul & Spiti (ST),31546,55,Lahaul And Spiti,0.916,1,31314
+1,Churah (SC),103700,52,Rajnagar,0.729,2,164846
+4,Dalhousie,103482,51,Banikhet,0.687,2,74907
+3,Chamba,116548,52,Rajnagar,0.377,3,164846
+2,Bharmour (ST),95453,54,Bharmour,0.813,2,119705
+5,Bhattiyat,101326,50,Bhattiyat,0.546,3,95870
+20,Baijnath (SC),102797,43,Baijnath,0.795,2,117958
+6,Nurpur,115157,34,Nurpur,0.708,2,114534
+17,Shahpur,130766,47,Shahpur,0.722,2,137088
+22,Manali,109315,56,Kullu,0.905,1,183063
+18,Dharamshala,96299,48,Dharamsala,0.566,3,133980
+7,Indora (SC),108802,35,Gangath,0.655,3,84561
+9,Jawali,102978,37,Guler,0.516,3,79137
+8,Fatehpur,90455,36,Jawali,0.776,2,103879
+19,Palampur,97872,44,Palampur,0.48,4,102247
+23,Kullu,111492,57,Banjar,0.684,2,167788
+15,Nagrota,92983,46,Nagrota,0.654,3,89658
+16,Kangra,97028,49,Kangra,0.462,3,69812
+10,Dehra,100519,38,Jaswan,0.405,4,105172
+14,Sullah,106501,45,Sulah,0.46,3,47970
+13,Jaisinghpur (SC),89425,42,Rajgir,0.463,3,106828
+30,Darang,117318,67,Darang,0.689,2,120089
+31,Jogindernagar,110783,66,Joginder Nagar,0.496,2,110600
+68,Kinnaur (ST),84157,1,Kinnaur,0.973,1,87368
+11,Jaswan-Pragpur,87850,38,Jaswan,0.548,3,105172
+12,Jawalamukhi,93322,40,Jawalamukhi,0.553,3,102696
+24,Banjar,106503,57,Banjar,0.929,1,167788
+37,Sujanpur,79852,26,Bamsan,0.458,3,122551
+41,Chintpurni (SC),107828,30,Chintpurni,0.42,4,147331
+42,Gagret,97393,30,Chintpurni,0.825,2,147331
+32,Dharampur,82704,65,Dharampur,0.582,4,56262
+33,Mandi,88438,68,Mandi,0.527,3,86498
+40,Nadaun,103560,24,Nadaun,0.558,3,77992
+38,Hamirpur,86335,26,Bamsan,0.534,2,122551
+35,Sarkaghat,98318,64,Gopalpur,0.567,3,120010
+36,Bhoranj (SC),89499,27,Mewa,0.401,3,64874
+45,Kutlehar,105584,33,Kutlehar,0.623,4,98275
+29,Seraj,107196,60,Chachiot,0.762,2,118506
+34,Balh (SC),95791,63,Balh,0.509,2,84699
+66,Rampur (SC),101853,2,Rampur,0.858,2,117116
+39,Barsar,93829,28,Nadaunta,0.586,3,94049
+28,Nachan (SC),107954,61,Nachan,0.57,3,181906
+25,Anni (SC),112798,58,Ani,0.884,2,141234
+47,Ghumarwin,102126,22,Ghumarwin,0.665,2,84459
+43,Haroli,104564,31,Santokgarh,0.658,2,67257
+27,Sundernagar,99282,59,Karsog,0.403,3,129882
+48,Bilaspur,90002,21,Bilaspur,0.474,3,83440
+44,Una,106450,32,Una,0.803,1,151388
+46,Jhanduta (SC),90491,23,Geharwin,0.762,2,82655
+49,Sri Naina Deviji,94434,20,Kotkehloor,0.66,2,78303
+26,Karsog (SC),96350,59,Karsog,0.914,1,129882
+67,Rohru (SC),101934,3,Rohru,0.947,1,121122
+50,Arki,112527,10,Arki,0.678,1,98463
+61,Theog,109824,7,Theog,0.518,2,87028
+64,Shimla Rural,108861,6,Kumarsain,0.482,3,80934
+51,Nalagarh,128027,12,Nalagarh,0.719,2,106935
+65,Jubbal-Kotkhai,90269,4,Jubbal-Kotkhai,0.734,2,71296
+62,Kasumpti,95789,9,Kasumpti,0.583,3,203487
+63,Shimla,101411,9,Kasumpti,0.784,2,203487
+53,Solan (SC),122286,14,Solan,0.75,2,132573
+60,Chopal,100704,5,Chopal,0.84,1,101589
+52,Doon,115835,11,Doon,0.803,2,126005
+54,Kasauli (SC),101502,13,Kasauli,0.71,2,95414
+55,Pachhad (SC),103160,15,Pachhad,0.889,1,97932
+57,Sri Renukaji (SC,96352,16,Raindka,0.647,2,87773
+59,Shillai,97897,17,Shillai,0.724,2,90154
+56,Nahan,112848,19,Nahan,0.671,2,90319
+58,Paonta Sahib,118369,18,Paonta Doon,0.805,2,143277

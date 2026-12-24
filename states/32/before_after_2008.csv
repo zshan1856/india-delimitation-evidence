@@ -1,0 +1,141 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+1,Ma njeshwar,269032,1,Manjeswar,0.702,1,336972
+2,Kasaragod,240852,2,Kasaragod,0.589,2,317404
+3,Udma,293931,3,Udma,0.478,2,249388
+4,Kanhangad,283740,4,Hosdrug,0.688,2,263778
+5,Trikaripur,215915,5,Trikkarpur,0.678,2,306054
+6,Payyannur,232545,5,Trikkarpur,0.666,2,306054
+9,Irikkur,254151,6,Irikkur,0.746,2,246999
+8,Taliparamba,242192,8,Taliparamba,0.853,1,277872
+7,Kalliasseri,238904,7,Payyannur,0.645,2,213390
+16,Peravoor,213206,15,Peravoor,0.575,3,299668
+15,Mattannur,248022,15,Peravoor,0.499,3,299668
+10,Azhikode,231243,10,Cannanore,0.505,2,272785
+17,Mananthavady (ST),260287,16,North Wynad,0.959,1,291765
+11,Kannur,203939,10,Cannanore,0.522,2,272785
+12,Dharmadam,218378,11,Edakkad,0.513,2,167334
+14,Kuthuparamba,230357,14,Kuthuparamba,0.549,2,308610
+18,Sulthanbathery (S,291812,30,Sultan'S Battery,0.923,1,291809
+13,Thalassery,213191,12,Tellicherry,0.446,2,146498
+22,Nadapuram,242542,18,Nadapuram,0.947,1,335690
+19,Kalpetta,264782,29,Kalpetta,0.959,1,262785
+20,Vadakara,208068,17,Badagara,0.896,1,209965
+21,Kuttiadi,239723,19,Meppayur,0.621,2,171761
+24,Perambra,228424,21,Perambra,0.918,1,371728
+25,Balusseri (SC),256322,21,Perambra,0.678,3,371728
+23,Quilandy,239264,20,Quilandy,0.681,2,166586
+31,Koduvally,222074,28,Thiruvambadi,0.649,2,297630
+32,Thiruvambadi,227326,28,Thiruvambadi,0.872,1,297630
+35,Nilambur,287850,32,Nilambur,0.906,1,347622
+26,Elathur,253560,23,Koduvally,0.759,2,539043
+34,Ernad,239982,33,Manjeri,0.453,3,388756
+30,Kunnamangalam,296159,27,Kunnamangalam,0.891,1,333036
+27,Kozhikode North,279718,23,Koduvally,0.534,2,539043
+28,Kozhikode South,145504,23,Koduvally,0.321,4,539043
+33,Kondotty,261832,35,Kondotty,0.767,2,433154
+36,Wandoor (SC),257227,31,Wandoor,0.592,2,398175
+29,Beypore,256260,36,Tirurangadi,0.581,3,226229
+54,Mannarkkad,271854,47,Mannarkkad,0.899,1,403244
+37,Manjeri,281504,31,Wandoor,0.454,3,398175
+40,Malappuram,262809,34,Malappuram,0.327,4,246170
+42,Vallikunnu,243452,36,Tirurangadi,0.405,3,226229
+41,Vengara,228048,34,Malappuram,0.443,3,246170
+43,Tirurangadi,252378,37,Tanur,0.676,2,425112
+39,Mankada,257629,41,Mankada,0.622,2,301446
+38,Perinthalmanna,242671,42,Perinthalmanna,0.803,1,362040
+46,Kottakkal,283564,40,Kuttippuram,0.432,3,408382
+44,Tanur,238569,38,Tirur,0.464,3,420537
+53,Kongad(SC),206213,47,Mannarkkad,0.404,3,403244
+45,Tirur,279895,40,Kuttippuram,0.649,2,408382
+52,Ottappalam,239841,46,Sreekrishnapuram,0.484,3,270734
+51,Shornur,243710,45,Ottapalam,0.565,3,244216
+50,Pattambi,244429,44,Pattambi,0.875,1,268275
+55,Malampuzha,276205,48,Malampuzha,0.776,1,205610
+47,Thavanur,241510,38,Tirur,0.761,2,420537
+49,Thrithala,225734,43,Thrithala,0.894,1,262016
+48,Ponnani,252252,39,Ponnani,0.855,1,243506
+58,Chittur,232486,50,Chittur,0.83,2,225091
+56,Palakkad,205491,49,Palghat,0.714,2,314123
+61,Chelakkara (SC),256256,54,Chelakara,0.701,2,220747
+57,Tarur (SC),217922,52,Coyalmannam,0.527,2,239234
+62,Kunnamkulam,239453,55,Wadakkancherry,0.738,2,295820
+60,Alathur,210599,53,Alathur,0.552,2,202496
+63,Guruvayoor,242615,65,Guruvayoor,0.719,2,193278
+65,Wadakkanchery,232897,55,Wadakkancherry,0.438,3,295820
+59,Nemmara,233315,51,Kollengode,0.928,1,229992
+64,Manalur,263809,64,Manalur,0.593,2,218498
+66,Ollur,257171,59,Ollur,0.838,1,209959
+67,Thrissur,217649,58,Trichur,0.875,1,317125
+68,Nattika(SC),247696,57,Cherpu,0.454,3,126219
+71,Puthukkad,255174,60,Kodakara,0.861,1,223702
+72,Chalakudy,215574,61,Chalakudi,0.833,1,171012
+70,Irinjalakuda,230484,63,Irinjalakuda,0.878,2,286825
+69,Kaipamangalam,205412,67,Kodungallur,0.762,2,444721
+88,Devikulam (SC),202608,83,Devicolam,0.86,1,205739
+73,Kodungallur,262102,62,Mala,0.613,2,212069
+75,Angamaly,213051,68,Ankamali,0.535,2,196620
+87,Kothamangalam,205742,83,Devicolam,0.714,2,205739
+78,Paravur,205006,76,Alwaye,0.4,3,269608
+79,Vypeen,237324,71,Narakal,0.208,3,95520
+76,Aluva,239993,67,Kodungallur,0.257,5,444721
+74,Perumbavoor,238404,77,Perumbavoor,0.778,2,214824
+77,Kalamassery,267509,70,Parur,0.292,4,152670
+84,Kunnathunad (SC),241603,81,Kothamangalam,0.891,1,565283
+82,Ernakulam,147928,72,Ernakulam,0.791,2,503087
+86,Muvattupuzha,237464,78,Kunnathunad,0.547,2,163875
+83,Thrikkakara,257458,72,Ernakulam,0.468,3,503087
+90,Thodupuzha,280981,82,Thodupuzha,0.594,2,231109
+89,Udumbanchola,234779,85,Udumbanchola,0.877,1,335381
+81,Thripunithura,189553,75,Thrippunithura,0.371,3,247670
+85,Piravom,234023,79,Piravom,0.585,2,212391
+80,Kochi,353299,74,Palluruthy,0.255,3,194410
+91,Idukki,217214,84,Idukki,0.757,2,236157
+102,Aroor,243855,98,Sherthalai,0.345,2,297242
+94,Kaduthuruthy,231874,94,Palai,0.619,2,303399
+95,Vaikom (SC),203966,96,Vaikom,0.489,2,162407
+93,Pala,221848,94,Palai,0.54,2,303399
+103,Cherthala,267097,98,Sherthalai,0.406,2,297242
+92,Peerumade,177454,86,Peermade,0.884,1,174727
+101,Poonjar,230116,87,Kanjirappally,0.466,2,247076
+96,Ettumanoor,202217,91,Ettumanoor,0.427,3,120561
+98,Puthuppally,229798,92,Puthuppally,0.736,2,304230
+104,Alappuzha,233747,99,Mararikulam,0.544,1,280792
+97,Kottayam,200473,92,Puthuppally,0.558,2,304230
+100,Kanjirappally,226474,87,Kanjirappally,0.523,2,247076
+106,Kuttanad,234035,102,Kuttanad,0.498,1,340396
+99,Changanassery,217092,89,Changanacherry,0.614,2,164302
+105,Ambalappuzha,225724,102,Kuttanad,0.658,3,340396
+111,Thiruvalla,247407,105,Thiruvalla,0.458,2,183064
+114,Konni,263138,113,Konni,0.899,1,206363
+112,Ranni,209405,111,Ranni,0.545,3,132889
+113,Aranmula,263549,112,Pathanamthitta,0.519,2,219072
+107,Haripad,230731,103,Haripad,0.612,3,165518
+110,Chengannur,220291,108,Chengannur,0.768,2,203775
+109,Mavelikkara (SC),221457,110,Pandalam,0.687,2,231274
+108,Kayamkulam,252793,109,Mavelikara,0.561,2,247473
+115,Adoor (SC),236677,119,Adoor,0.441,4,114149
+120,Pathanapuram,238161,114,Pathanapuram,0.761,2,213304
+116,Karunagappally,250815,121,Karunagapally,0.574,3,176109
+118,Kunnathur (SC),259562,123,Kundara,0.38,3,255774
+121,Punalur,222993,115,Punaloor,0.63,2,246194
+119,Kottarakkara,261478,117,Kottarakara,0.603,2,230249
+117,Chavara,255933,123,Kundara,0.51,3,255774
+123,Kundara,267498,126,Chathanoor,0.451,3,310940
+124,Kollam,223511,125,Eravipuram,0.468,3,365051
+122,Chadayamangalam,246694,116,Chadayamangalam,0.658,2,203631
+125,Eravipuram,179113,125,Eravipuram,0.647,2,365051
+126,Chathannoor,222694,126,Chathanoor,0.591,4,310940
+127,Varkala,213239,129,Kilimanoor,0.471,2,284784
+131,Vamanapuram,233462,130,Vamanapuram,0.688,2,234138
+128,Attingal (SC),266126,129,Kilimanoor,0.673,2,284784
+129,Chirayinkeezhu,262421,133,Kazhakuttam,0.56,4,213200
+136,Aruvikkara,271586,131,Ariyanad,0.903,1,236796
+130,Nedumangad,228637,132,Nedumangad,0.644,3,259524
+132,Kazhakoottam,236193,134,Trivandrum North,0.363,3,118571
+137,Parassala,270203,139,Neyyattinkara,0.802,2,309944
+133,Vattiyoorkavu(SC),148044,136,Trivandrum East,0.519,3,404543
+138,Kattakkada,210675,137,Nemom,0.832,2,276582
+134,Thiruvananthapura,317026,136,Trivandrum East,0.691,3,404543
+135,Nemom,186510,138,Kovalam,0.729,3,301379
+140,Neyyattinkara,221755,140,Parassala,0.535,2,273345
+139,Kovalam,229893,138,Kovalam,0.677,2,301379

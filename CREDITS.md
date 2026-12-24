@@ -20,3 +20,6 @@ Balk, D., Montgomery, M. R., Engin, H., Lin, N., Major, E., Jones, B. (2020). In
 - Election Commission of India, statistical reports of general elections to state assemblies and Lok Sabha 2024 (original source of all elector counts).
 - Trivedi Centre for Political Data, Ashoka University: TCPD Indian Elections Data (Lok Dhaba), CC BY-NC-SA 4.0. Used for assembly polls up to May 2023.
 - Gaurav Sood and contributors, in-rolls/eci_results (MIT): ECI results for assembly polls November 2023 to May 2026.
+
+## Pre-2008 assembly seats (before/after comparison, 24 Dec 2026)
+Sandip Sukhtankar and Manasa Patnam, corrected pre-2008 assembly constituency map (AC_All_Final), research use with attribution. Used only to compute numbers; no outlines stored (data/outlines/SOURCE_PRE2008.md).

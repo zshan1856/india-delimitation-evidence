@@ -1,0 +1,41 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+2,Pernem (SC),39263,3,Dargalim,0.076,0,145434
+1,Mandrem,34414,3,Dargalim,0.007,0,145434
+3,Bicholim,30546,3,Dargalim,0.295,2,145434
+4,Tivim,33821,3,Dargalim,0.633,1,145434
+18,Poriem,39670,18,Poriem,0.547,1,65721
+19,Valpoi,35376,18,Poriem,0.553,2,65721
+6,Siolim,37373,2,Pernem,0.543,1,151516
+5,Mapusa,33363,2,Pernem,0.835,2,151516
+16,Maem,35253,15,Bicholim,0.467,2,88706
+10,Aldona,30964,3,Dargalim,0.712,3,145434
+8,Calangute,27432,2,Pernem,0.925,1,151516
+7,Saligao,39319,2,Pernem,0.619,2,151516
+9,Porvorim,35831,4,Tivim,0.44,3,85317
+17,Sanquelim,40144,16,Maem,0.292,3,39421
+15,Cumbarjua,31898,15,Bicholim,0.398,3,88706
+20,Priol,40212,16,Maem,0.457,4,39421
+13,St. Cruz,50325,4,Tivim,0.667,2,85317
+11,Panaji,23883,5,Mapusa,0.599,3,44964
+14,St. Andre,28784,9,Aldona,0.626,3,27777
+12,Taleigao,34158,5,Mapusa,0.524,2,44964
+38,Sanvordem,37405,35,Sanvordem,0.331,3,36688
+23,Marcaim,31182,14,Cumbarjua,0.772,2,54758
+21,Ponda,40863,21,Priol,0.572,2,71689
+24,Mormugao,15631,7,Calangute,0.858,2,101481
+25,Vasco-Da-Gama,50585,7,Calangute,0.648,2,101481
+26,Dabolim,48715,7,Calangute,0.885,1,101481
+27,Cortalim,39240,12,Santa Cruz,0.407,3,21268
+22,Siroda,41995,21,Priol,0.66,2,71689
+28,Nuvem,38633,13,St. Andre,0.589,3,21079
+29,Curtorim,28160,22,Marcaim,0.876,1,35095
+30,Fatorda,29351,26,Cortalim,0.822,2,117635
+32,Benaulim,44127,26,Cortalim,0.504,3,117635
+34,Cuncolim,35240,31,Curtorim,0.351,3,19469
+31,Margao,51240,26,Cortalim,0.917,1,117635
+33,Navelim,31768,27,Loutolim,0.901,1,60633
+37,Curchorem,35936,23,Siroda,0.894,2,60149
+35,Velim,46307,27,Loutolim,0.515,2,60633
+39,Sanguem,35364,35,Sanvordem,0.441,2,36688
+36,Quepem,34347,34,Cuncolim,0.229,5,6723
+40,Canacona,40428,38,Quepem,0.489,2,33630

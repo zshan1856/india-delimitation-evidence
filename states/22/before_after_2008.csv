@@ -1,0 +1,91 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+7,Ramanujganj (ST),266285,5,Pal,0.634,2,387406
+6,Pratappur (ST),326133,5,Pal,0.478,2,387406
+1,Bharatpur-Sonhat (S,253019,1,Manendragarh,0.613,2,430313
+5,Bhatgaon,350924,4,Surajpur,0.629,2,368130
+8,Samri (ST),304394,6,Samri,0.625,2,271771
+3,Baikunthpur,253626,2,Baikunthpur,0.636,2,279107
+4,Premnagar,295018,4,Surajpur,0.412,2,368130
+9,Lundra (ST),279637,7,Lundra,0.505,3,291122
+2,Manendragarh,162464,1,Manendragarh,0.926,1,430313
+12,Jashpur (ST),300705,11,Bagicha,0.53,2,207265
+10,Ambikapur,274449,3,Premnagar,0.717,2,174206
+24,Marwahi (ST),264258,24,Marwahi,0.633,2,277543
+11,Sitapur (ST),254395,10,Sitapur,0.63,3,205821
+23,Pali-Tanakhar (ST),333076,23,Tanakhar,0.722,2,247784
+13,Kunkuri (ST),260479,12,Jashpur,0.525,2,268937
+14,Pathalgaon (ST),295954,14,Pathalgaon,0.428,3,284037
+25,Kota,263333,25,Kota,0.756,1,228642
+20,Rampur (ST),400273,21,Rampur,0.848,1,493468
+26,Lormi,266769,26,Lormi,0.768,1,422301
+15,Lailunga (ST),250730,16,Lailunga,0.775,2,194427
+22,Katghora,352098,22,Katghora,0.887,1,540242
+72,Kawardha,424307,90,Kawardha,0.424,2,507918
+21,Korba,125318,22,Katghora,0.553,2,540242
+31,Beltara,299751,33,Sipat,0.467,4,242729
+32,Masturi (SC),303275,32,Masturi,0.551,2,288238
+28,Takhatpur,294823,29,Takhatpur,0.723,2,256586
+33,Akaltara,292189,34,Akaltara,0.67,3,348181
+19,Dharamjaigarh (ST),206966,15,Dharamjaigarh,0.441,3,107932
+18,Kharsia,318182,18,Kharsia,0.677,1,355539
+27,Mungeli (SC),298806,28,Jarhagaon,0.493,2,257004
+35,Sakti,279415,37,Sakti,0.41,3,217532
+30,Bilaspur,233600,30,Bilaspur,0.872,1,589260
+34,Janjgir-Champa,253831,36,Champa,0.675,3,329162
+29,Bilha,417367,31,Bilha,0.496,3,231429
+70,Nawagarh (SC),330239,72,Maro,0.628,2,298172
+71,Pandariya,413676,26,Lormi,0.375,3,422301
+37,Jaijaipur,274503,38,Malkharoda,0.496,4,205740
+36,Chandrapur,278894,39,Chandrapur,0.643,4,236960
+38,Pamgarh (SC),234512,35,Pamgarh,0.604,2,286218
+16,Raigarh,315402,19,Saria,0.477,3,237325
+68,Saja,322920,74,Saja,0.442,4,210807
+46,Bhatapara,329756,46,Bhatapara,0.443,3,256480
+73,Khairagarh,280789,88,Khairagarh,0.568,2,238463
+69,Bemetara,279488,73,Bemetara,0.685,2,438334
+45,Baloda Bazar,381160,47,Baloda Bazar,0.356,3,247261
+44,Kasdol,368826,48,Palari,0.516,3,265056
+17,Sarangarh (SC),329669,19,Saria,0.433,2,237325
+43,Bilaigarh (SC),356431,49,Kasdol,0.593,2,187573
+39,Saraipali (SC),278797,53,Saraipali,0.737,2,249225
+40,Basna,255232,54,Basna,0.466,4,184808
+47,Dharsiwa,254699,45,Dharsiwa,0.515,2,1125781
+74,Dongargarh (SC),269008,87,Dongargarh,0.601,2,326005
+52,Arang (SC),261762,44,Arang,0.608,2,295008
+42,Mahasamund,257944,56,Mahasamund,0.641,2,230578
+67,Ahiwara (SC),246516,75,Dhamdha,0.954,1,725614
+48,Raipur Rural,806599,40,Raipur Town,0.298,4,191387
+62,Patan,349454,78,Patan,0.476,3,145296
+76,Dongargaon,261727,85,Dongargaon,0.486,2,286022
+50,Raipur City North,131902,45,Dharsiwa,1.0,1,1125781
+63,Durg-Rural,295202,76,Durg,0.43,4,460388
+49,Raipur City West,131848,45,Dharsiwa,1.0,1,1125781
+41,Khallari,242751,55,Khallari,0.764,2,195215
+66,Vaishali Nagar,67983,75,Dhamdha,1.0,1,725614
+51,Raipur City South,203996,45,Dharsiwa,0.942,1,1125781
+64,Durg City,379438,76,Durg,0.501,3,460388
+65,Bhilai Nagar,231899,77,Bhilai,0.815,2,434476
+53,Abhanpur,233544,42,Abhanpur,0.609,3,261049
+75,Rajnandgaon,273609,86,Rajnandgaon,0.771,2,326868
+54,Rajim,305184,51,Rajim,0.817,1,275565
+77,Khujji,246892,84,Khujji,0.512,2,175507
+61,Gunderdehi,307991,76,Durg,0.463,4,460388
+57,Kurud,247678,58,Kurud,0.438,4,191186
+60,Dondi Lohara (ST),269745,82,Dondi Lohara,0.656,3,281525
+59,Sanjari Balod,286363,81,Balod,0.616,3,219167
+58,Dhamtari,271003,59,Dhamtari,0.528,3,261272
+56,Sihawa (ST),257058,57,Sihawa,0.635,2,195584
+78,Mohla-Manpur (ST),212083,83,Chowki,0.723,1,217750
+55,Bindranawagarh (ST),292974,52,Bindranawagarh,0.787,1,244821
+80,Bhanupratappur (ST),272477,60,Bhanupratappur,0.652,2,248446
+81,Kanker (ST),219793,61,Kanker,0.716,2,205812
+79,Antagarh (ST),254535,62,Narayanpur,0.774,2,315174
+82,Keshkal (ST),288546,63,Keskal,0.8,2,355753
+84,Narayanpur (ST),252836,62,Narayanpur,0.598,3,315174
+83,Kondagaon (ST),240724,64,Kondagaon,0.515,2,213683
+85,Bastar (ST),256574,66,Jagdalpur,0.516,3,377791
+89,Bijapur (ST),263000,71,Bijapur,0.891,1,290066
+87,Chitrakot (ST),249292,68,Chitrakote,0.468,3,186095
+88,Dantewada (ST),284983,69,Dantewada,0.569,3,204714
+86,Jagdalpur,252883,67,Keslur,0.612,2,156301
+90,Konta (ST),247136,70,Konta,0.809,1,197639

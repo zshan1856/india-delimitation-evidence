@@ -1,0 +1,201 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+1,Sadulshahar,558398,5,Sangaria,0.388,3,390120
+3,Karanpur,313058,8,Karanpur,0.314,4,117836
+2,Ganganagar,87946,5,Sangaria,0.587,3,390120
+7,Sangaria,283556,5,Sangaria,0.535,2,390120
+8,Hanumangarh,408683,4,Hanumangarh,0.562,2,383910
+5,Raisinghnagar(SC),361844,9,Raisinghnagar,0.593,3,310910
+9,Pilibanga (SC),469955,10,Pilibanga,0.389,4,516807
+4,Suratgarh,275700,10,Pilibanga,0.649,3,516807
+10,Nohar,338312,2,Nohar,0.911,1,395549
+6,Anupgarh (SC),318201,11,Suratgarh,0.953,1,450420
+11,Bhadra,328272,1,Bhadra,0.822,1,337413
+16,Lunkaransar,336759,12,Lunkaransar,0.947,1,842841
+12,Khajuwala(SC),400734,12,Lunkaransar,0.954,1,842841
+19,Sadulpur,292300,22,Sadulpur,0.922,1,398286
+20,Taranagar,306979,21,Taranagar,0.737,1,249702
+21,Sardarshahar,407006,19,Sardarshahar,0.853,1,421394
+22,Churu,305826,20,Churu,0.945,1,425023
+15,Kolayat,330572,14,Kolayat,0.635,2,194173
+25,Pilani (SC),328398,23,Pilani,0.442,4,141493
+28,Mandawa,259434,29,Mandawa,0.795,2,512225
+17,Dungargarh,344624,16,Dungargarh,0.697,2,444582
+26,Surajgarh,311801,24,Surajgarh,0.941,1,513931
+132,Jaisalmer,363514,181,Jaisalmer,0.871,2,596439
+23,Ratangarh,362065,18,Ratangarh,0.528,2,236978
+27,Jhunjhunu,316567,28,Jhunjhunu,0.508,3,207263
+32,Fatehpur,311470,30,Fatehpur,0.767,1,305705
+13,Bikaner West,159644,13,Bikaner,0.954,1,493022
+59,Tijara,398474,60,Tizara,0.574,2,402416
+14,Bikaner East,387107,12,Lunkaransar,0.54,2,842841
+62,Behror,281640,58,Behror,0.318,2,282531
+133,Pokaran,311013,181,Jaisalmer,0.915,1,596439
+31,Khetri,301640,25,Khetri,0.695,2,238115
+60,Kishangarh bas,348239,61,Khairthal,0.514,3,361475
+29,Nawalgarh,320937,29,Mandawa,0.477,2,512225
+61,Mundawar,288892,59,Mandawar,0.327,4,147004
+30,Udaipurwati,302244,26,Gudha,0.595,3,247938
+24,Sujangarh(SC),370444,16,Dungargarh,0.573,2,444582
+33,Lachhmangarh,325213,31,Lachhmangarh,0.758,2,374541
+38,Neema Ka Thana,310410,37,Neem-Ka-Thana,0.627,2,391012
+18,Nokha,371048,15,Nokha,0.943,1,566334
+35,Sikar,376930,32,Sikar,0.783,1,476542
+40,Kotputli,328646,56,Kotputli,0.587,2,399319
+63,Bansur,340451,57,Bansur,0.552,3,347619
+34,Dhod (SC),342355,33,Dhod,0.48,3,205917
+122,Phalodi,381925,190,Phalodi,0.793,2,477238
+70,Kaman,407399,68,Kaman,0.56,2,350488
+106,Ladnun,356819,193,Ladnu,0.768,2,293290
+65,Alwar Rural (SC),475801,66,Lachhmangarh,0.449,4,856564
+67,Ramgarh,406870,66,Lachhmangarh,0.392,3,856564
+37,Khandela,369223,36,Khandela,0.543,2,265484
+109,Nagaur,358378,191,Nagaur,0.49,3,447646
+39,Srimadhopur,294947,35,Srimadhopur,0.617,2,389178
+36,Danta Ramgarh,374018,34,Danta - Ramgarh,0.757,1,413009
+108,Jayal (SC),330441,192,Jayal,0.835,1,390867
+41,Viratnagar,272349,55,Bairath,0.506,4,289121
+71,Nagar,357204,69,Nagar,0.63,3,414156
+66,Alwar Urban,219040,63,Alwar,0.599,2,345872
+107,Deedwana,301471,194,Deedwana,0.91,1,391630
+72,Deeg-Kumher,328217,70,Deeg,0.429,3,197183
+64,Thanagazi,322394,64,Thanagazi,0.762,2,371194
+123,Lohawat,363679,190,Phalodi,0.399,3,477238
+110,Khinwsar,388523,191,Nagaur,0.516,2,447646
+69,Kathumar (SC),299965,67,Kathumar,0.445,2,249215
+42,Shahpura,273995,55,Bairath,0.464,3,289121
+115,Nawan,306656,195,Nawan,0.741,2,299544
+68,Rajgarh-Laxmangarh (ST),318828,66,Lachhmangarh,0.469,2,856564
+43,Chomu,277636,38,Chomu,0.776,2,388936
+44,Phulera,305626,45,Phulera,0.362,4,279484
+113,Makrana,353264,196,Makrana,0.578,3,436226
+47,Amber,511498,39,Amber,0.712,2,765980
+48,Jamwa Ramgarh (ST),273692,54,Jamwa Ramgarh,0.713,2,330192
+114,Parbatsar,317488,197,Parbatsar,0.562,2,280634
+74,Nadbai,457380,74,Nadbai,0.391,3,370533
+73,Bharatpur,276105,71,Kumher,0.908,1,532220
+46,Jhotwara,646373,45,Phulera,0.414,3,279484
+86,Mahuwa,323688,87,Mahuwa,0.545,3,321925
+112,Degana,309763,198,Degana,0.827,2,365316
+85,Bandikui,307951,51,Bandikui,0.648,3,382374
+75,Weir (SC),370148,75,Weir,0.417,4,196355
+125,Osian,346543,183,Jodhpur,0.839,1,456823
+88,Dausa,327576,52,Dausa,0.679,1,360604
+99,Pushkar,335371,97,Pushkar,0.362,4,914758
+50,Vidhyadhar Nagar,110370,41,Hawamahal,0.74,2,1794810
+126,Bhopalgarh(SC),361434,189,Osian,0.349,4,154075
+124,Shergarh,386636,182,Shergarh,0.955,1,518860
+57,Bassi (ST),302337,53,Bassi,0.524,3,346240
+76,Bayana (SC),354339,73,Rupbas,0.388,3,200973
+87,Sikrai (SC),299661,50,Sikrai,0.749,2,341268
+45,Dudu (SC),318842,46,Dudu,0.66,1,269990
+81,Todabhim(ST),399726,88,Toda Bhim,0.564,2,558098
+111,Merta (SC),337072,199,Merta,0.899,1,356955
+56,Bagru (SC),1686826,43,Kishanpole,0.309,4,201235
+80,Rajakhera,293522,77,Rajakhera,0.519,2,309460
+78,Bari,317781,79,Bari,0.425,2,138328
+98,Kishangarh,366925,94,Kishangarh,0.573,3,252132
+79,Dholpur,301944,78,Dholpur,0.693,2,347891
+82,Hindaun (SC),328524,88,Toda Bhim,0.771,2,558098
+77,Baseri (SC),297097,79,Bari,0.484,3,138328
+83,Karauli,401670,86,Hindaun,0.352,3,124177
+58,Chaksu (SC),311933,47,Sanganer,0.33,4,149922
+89,Lalsot (ST),386048,49,Lalsot,0.699,3,340122
+134,Sheo,406273,180,Sheo,0.814,1,430723
+91,Bamanwas(ST),355811,84,Bamanwas,0.551,4,444851
+130,Luni,513343,186,Luni,0.482,2,324382
+131,Bilara (SC),341718,187,Biiara,0.545,2,310869
+94,Malpura,343802,93,Malpura,0.665,2,260387
+136,Baytoo,338191,176,Pachpadra,0.41,3,524747
+100,Ajmer North,369221,97,Pushkar,0.984,1,914758
+102,Nasirabad,301830,97,Pushkar,0.414,2,914758
+95,Niwai (SC),345890,89,Niwai,0.617,3,370898
+116,Jaitaran,355080,159,Jaitaran,0.589,2,289493
+129,Soorsagar,665173,185,Sursagar,0.718,2,1101251
+127,Sardarpura,250956,185,Sursagar,1.0,1,1101251
+101,Ajmer South (SC),176328,95,Ajmer East,0.649,2,143677
+90,Gangapur,345921,85,Gangapur,0.556,2,263907
+137,Pachpadra,313844,176,Pachpadra,0.958,1,524747
+84,Sapotra (ST),261378,81,Sapotra,0.759,2,220886
+128,Jodhpur,73506,185,Sursagar,0.999,1,1101251
+92,Sawai Madhopur,299693,83,Sawai Madhopur,0.643,2,255183
+135,Barmer,371082,177,Barmer,0.793,2,510738
+96,Tonk,333491,90,Tonk,0.437,3,295898
+104,Masuda,357431,100,Masuda,0.482,3,262726
+117,Sojat (SC),290157,161,Sojat,0.624,2,272535
+105,Kekri,329033,102,Kekri,0.439,3,248405
+103,Beawar,332754,160,Raipur,0.563,3,394726
+93,Khandar (SC),358036,82,Khandar,0.726,3,438828
+118,Pali,273843,164,Pali,0.829,2,376907
+97,Deoli-Uniara,402517,91,Uniara,0.476,3,321113
+138,Siwana,373758,175,Siwana,0.722,3,347495
+121,Sumerpur,426908,165,Sumerpur,0.495,3,382129
+177,Asind,400717,158,Asind,0.421,2,216309
+119,Marwar Junction,302276,162,Kharchi,0.498,3,176693
+141,Ahore,308956,174,Ahore,0.754,2,278415
+173,Bhim,281328,150,Bhim,0.677,3,363778
+181,Shahpura(SC),312268,156,Shahpura,0.475,2,260689
+140,Chohtan (SC),429148,179,Chohtan,0.932,1,463115
+184,Hindoli,363188,103,Hindoli,0.457,4,334131
+185,Keshoraipatan(SC),315367,104,Nainwa,0.669,2,309013
+139,Gudha Malani,365285,178,Gudamalani,0.9,1,482557
+187,Pipalda,311611,110,Pipalda,0.458,3,268324
+178,Mandal,406268,151,Mandal,0.547,3,640716
+182,Jahazpur,320636,155,Jahazpur,0.598,3,265970
+142,Jalore (SC),383606,173,Jalore,0.436,2,283362
+143,Bhinmal,386245,172,Bhinmal,0.623,2,432928
+179,Sahara,351853,152,Sahada,0.581,2,232282
+120,Bali,379963,166,Bali,0.463,3,227010
+186,Bundi,381943,106,Bandi,0.563,2,409422
+183,Mandalgarh,343504,154,Mandalgarh,0.763,2,325703
+174,Kumbhalgarh,276199,149,Kumbhalgarh,0.691,2,422513
+180,Bhilwara,297901,151,Mandal,0.915,1,640716
+146,Sirohi,333239,167,Sirohi,0.679,2,267904
+193,Anta,309518,109,Digod,0.426,3,362429
+194,Kishanganj,306229,112,Kishanganj,0.603,2,223584
+188,Sangod,281983,109,Digod,0.454,4,362429
+144,Sanchore,401750,170,Sanchore,0.914,1,486778
+175,Rajsamand,357959,140,Rajsamand,0.77,2,453837
+191,Ladpura,492369,108,Ladpura,0.911,1,642297
+189,Kota North,248372,105,Patan,0.763,2,472024
+167,Kapasan(SC),344171,123,Kapasin,0.526,3,300060
+145,Raniwara,341597,171,Raniwara,0.683,2,351489
+149,Gogunda(ST),273701,148,Gongunda,0.553,3,190962
+190,Kota South,30085,108,Ladpura,0.895,2,642297
+192,Ramganj Mandi (SC),652198,115,Ramganjmandi,0.524,3,333664
+176,Nathdwara,297905,140,Rajsamand,0.367,3,453837
+195,Baran?Atru (SC),288232,113,Atru,0.644,2,222197
+169,Chittorgarh,319424,124,Chittorgarh,0.509,3,280311
+147,Pindwara Abu (ST),334352,168,Pindwara Abu,0.827,1,429215
+168,Begun,382094,121,Begun,0.613,2,264911
+154,Mavli,252576,139,Mavli,0.619,2,268239
+148,Reodar(SC),365763,169,Reodar,0.715,2,298872
+196,Chhabra,311867,114,Chhabra,0.66,2,265824
+199,Khanpur,294572,116,Khanpur,0.447,4,201772
+150,Jhadol(ST),442899,147,Phalasia,0.602,2,411891
+155,Vallabhnagar,300765,138,Vallabhnagar,0.743,2,310135
+170,Nimbahera,369804,125,Nimbahera,0.552,3,277676
+171,Bari Sadri,369298,126,Badi Sadri,0.579,2,299624
+152,Udaipur Rural(ST),366281,142,Udaipur,0.448,3,497681
+153,Udaipur,363300,141,Nathdwara,0.548,2,435332
+198,Jhalrapatan,411532,119,Pirawa,0.336,3,188341
+156,Salumber(ST),411439,144,Salumber,0.34,3,279512
+197,Dag (SC),350969,120,Dag,0.487,1,391878
+200,Manohar Thana,344660,117,Manohar Thana,0.617,2,234035
+157,Dhariawad(ST),369135,137,Lasadia,0.571,3,290158
+151,Kherwara(ST),419367,146,Kherwara,0.464,3,371191
+172,Pratapgarh(ST),334826,127,Pratapgarh,0.743,3,274293
+159,Aspur (ST),402840,136,Aspur,0.428,2,305888
+158,Dungarpur(ST),296147,135,Dungarpur,0.625,2,581871
+162,Ghatol (ST),408406,130,Ghatol,0.779,2,557360
+160,Sagwara(ST),321860,135,Dungarpur,0.4,3,581871
+161,Chorasi (ST),361528,134,Chorasi,0.496,2,260847
+163,Garhi (ST),380699,131,Banswara,0.349,4,298786
+164,Banswara(ST),373249,129,Danpur,0.563,3,182413
+165,Bagidora(ST),379940,132,Bagidora,0.621,2,460647
+166,Kushalgarh(ST),363709,128,Kushalgarh,0.601,2,213934
+55,Sanganer,328327,41,Hawamahal,0.999,1,1794810
+54,Malviya Nagar,232997,41,Hawamahal,1.0,1,1794810
+52,KIshan Pole,42117,41,Hawamahal,0.993,1,1794810
+53,Adarsh Nagar,170135,40,Jaipur Rural,0.781,2,623925
+49,Hawa Mahal,47063,41,Hawamahal,0.671,2,1794810
+51,Civil Lines,140337,41,Hawamahal,1.0,1,1794810

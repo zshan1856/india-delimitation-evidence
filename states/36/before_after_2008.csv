@@ -1,0 +1,120 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+8,Boath (ST),288294,241,Boath,0.512,2,252366
+7,Adilabad,271899,242,Adilabad,0.73,1,430375
+5,Asifabad (ST),291052,244,Asifabad,0.393,2,281993
+1,Sirpur,279871,246,Sirpur,0.756,1,315549
+6,Khanapur (ST),265458,243,Khanapur,0.649,2,317513
+10,Mudhole,310733,239,Mudhole,0.776,1,368285
+9,Nirmal,290522,240,Nirmal,0.606,2,319367
+3,Bellampalle (SC),218763,244,Asifabad,0.321,4,281993
+4,Mancherial,281365,245,Luxettipet,0.873,2,396782
+21,Jagtial,296544,257,Buggaram,0.555,3,359275
+22,Dharmapuri (SC),276226,257,Buggaram,0.302,4,359275
+2,Chennur (SC),249989,247,Chinnur,0.913,1,457358
+20,Koratla,294452,258,Metpalli,0.472,3,225233
+11,Armur,212097,230,Balkonda,0.459,4,265793
+19,Balkonda,267732,230,Balkonda,0.466,3,265793
+12,Bodhan,270834,236,Bodhan,0.622,2,295581
+28,Vemulawada,264209,259,Sircilla,0.373,3,300420
+24,Manthani,315183,248,Manthani,0.755,1,311323
+23,Ramagundam,248033,250,Mydaram,0.562,2,306982
+18,Nizamabad (Rural),486351,231,Armoor,0.468,3,273934
+27,Choppadandi (SC),283619,255,Choppadandi,0.519,2,302204
+17,Nizamabad (Urban),187870,238,Dichpalli,0.966,1,553067
+14,Banswada,267467,235,Banswada,0.754,2,273939
+25,Peddapalle,295698,249,Peddapalli,0.699,2,278941
+119,Bhadrachalam (ST),308405,274,Bhadrachalam,0.853,1,367291
+13,Jukkal (SC),256661,234,Jukkal,0.619,2,259460
+109,Mulug (ST),282856,273,Mulug,0.687,2,271472
+29,Sircilla,282616,260,Nerella,0.469,2,237793
+15,Yellareddy,339177,233,Yellareddy,0.683,1,381032
+26,Karimnagar,352146,255,Choppadandi,0.689,2,302204
+108,Bhupalpalle,304623,272,Parkal,0.54,2,245781
+16,Kamareddy,251253,232,Kamareddy,0.754,2,280789
+30,Manakondur (SC),284691,254,Karimnagar,0.278,5,401231
+31,Huzurabad,283901,252,Kamalapur,0.652,3,257847
+35,Narayankhed,296921,226,Narayankhed,0.582,3,312373
+32,Husnabad,292618,253,Indurthi,0.484,2,210711
+33,Siddipet,308140,220,Siddipet,0.597,2,321242
+41,Dubbak,225688,221,Dommat,0.5,3,225255
+104,Parkal,253577,271,Shyampet,0.658,2,292109
+34,Medak,309347,232,Kamareddy,0.281,4,280789
+107,Waradhanapet (SC),387797,267,Wardhannapet,0.343,4,211927
+110,Pinapaka (ST),286492,275,Burgampahad,0.612,2,317988
+103,Narsampet,291998,266,Narsampet,0.668,3,337416
+36,Andole (SC),319187,229,Andole,0.502,3,363049
+99,Ghanpur (Station) (SC),314675,268,Ghanpur,0.477,3,194661
+42,Gajwel,314337,222,Gajwel,0.502,3,247164
+98,Jangoan,273750,261,Cheriyal,0.598,3,178259
+37,Narsapur,298843,223,Narsapur,0.438,3,694858
+105,Warangal West,279078,270,Hanamkonda,0.994,1,704074
+38,Zahirabad (SC),327500,225,Zahirabad,0.6,2,258255
+106,Warangal East,258894,270,Hanamkonda,0.577,2,704074
+102,Mahabubabad (ST),283193,265,Mahbubabad,0.554,2,296044
+117,Kothagudem,279825,276,Kothagudem,0.599,2,311589
+97,Alair,266973,291,Alair,0.468,3,258049
+40,Patancheru,388890,223,Narsapur,0.853,2,694858
+100,Palakurthi,316727,263,Chennur,0.444,3,267417
+39,Sangareddy,308185,229,Andole,0.498,3,363049
+111,Yellandu (ST),300386,282,Yellandu,0.708,2,310863
+43,Medchal,392786,219,Medchal,0.585,3,3484615
+55,Vicarabad (SC),244447,202,Vicarabad,0.707,2,279935
+45,Quthbullapur,328016,219,Medchal,0.969,1,3484615
+94,Bhongir,261582,291,Alair,0.398,3,258049
+118,Aswaraopeta (ST),234871,275,Burgampahad,0.46,3,317988
+101,Dornakal (ST),268315,264,Dornakal,0.584,3,222729
+44,Malkajgiri,1002862,219,Medchal,0.963,1,3484615
+115,Wyra (ST),210455,281,Shujatnagar,0.678,3,465565
+53,Chevella (SC),260277,204,Chevella,0.592,3,269992
+52,Serilingampally,392853,210,Khairatabad,0.397,4,936352
+46,Kukatpalle,700128,219,Medchal,0.899,1,3484615
+96,Thungathurthi (SC),282960,283,Tungaturthi,0.486,3,289884
+47,Uppal,570067,219,Medchal,0.898,1,3484615
+71,Secunderabad Cantt. (SC,153032,211,Secunderabad Cantonment,0.536,3,101138
+56,Tandur,260342,201,Tandur,0.728,1,294620
+62,Sanathnagar,424792,210,Khairatabad,0.505,3,936352
+70,Secunderabad,136988,209,Secunderabad,0.546,3,543161
+59,Amberpet,71041,209,Secunderabad,0.588,3,543161
+61,Jubilee Hills,68697,208,Sanathnagar,0.56,3,140468
+57,Musheerabad,227510,209,Secunderabad,0.99,1,543161
+51,Rajendranagar,526849,204,Chevella,0.337,4,269992
+63,Nampally,83898,210,Khairatabad,0.687,3,936352
+60,Khairatabad,136051,209,Secunderabad,0.514,2,543161
+64,Karwan,507404,210,Khairatabad,0.832,2,936352
+58,Malakpet,163551,206,Musheerabad,0.891,1,505269
+65,Goshamahal,206314,206,Musheerabad,0.865,2,505269
+48,Ibrahimpatnam,279633,205,Ibrahimpatnam,0.527,2,237801
+69,Bahadurpura,309502,207,Himayatnagar,0.832,1,916751
+113,Palair,427523,279,Palair,0.473,3,194938
+66,Charminar,234872,207,Himayatnagar,0.426,3,916751
+112,Khammam,183513,281,Shujatnagar,0.974,1,465565
+95,Nakrekal (SC),295726,290,Ramannapet,0.451,3,282530
+49,Lal Bahadur Nagar,275840,219,Medchal,0.928,1,3484615
+68,Yakutpura,191144,207,Himayatnagar,0.991,1,916751
+93,Munugode,308936,293,Mungode,0.532,3,267383
+67,Chandrayangutta,236607,207,Himayatnagar,0.724,2,916751
+54,Pargi,305950,203,Pargi,0.627,2,351510
+50,Maheswaram,502246,205,Ibrahimpatnam,0.547,2,237801
+91,Suryapet,287821,283,Tungaturthi,0.564,2,289884
+116,Sathupalle (SC),291888,277,Sathupalli,0.65,3,412438
+90,Kodad,270164,285,Kodad,0.52,3,333839
+72,Kodangal,307959,200,Kodangal,0.733,2,368313
+84,Shadnagar,309195,191,Shadnagar,0.623,3,312882
+114,Madhira (SC),284145,278,Madhira,0.469,2,266570
+92,Nalgonda,295356,289,Nalgonda,0.617,2,253847
+88,Miryalaguda,304301,286,Miryalguda,0.414,3,389229
+83,Kalwakurthy,278742,190,Kalwakurthi,0.646,2,278237
+75,Jadcherla,258495,192,Jadcherla,0.402,3,364037
+89,Huzurnagar,321238,286,Miryalguda,0.451,2,389229
+86,Devarakonda (ST),306712,294,Deverkonda,0.686,2,248948
+87,Nagarjuna Sagar,277240,287,Chalakurthi,0.658,3,267717
+73,Narayanpet,260100,200,Kodangal,0.413,4,368313
+74,Mahbubnagar,302385,203,Pargi,0.421,3,351510
+82,Achampet (SC),279886,188,Achampet,0.814,2,302453
+81,Nagarkurnool,271189,189,Nagarkurnool,0.456,3,286078
+77,Makthal,276882,199,Makthal,0.445,2,178358
+76,Devarkadra,269070,193,Mahbubnagar,0.328,3,284822
+78,Wanaparthy,341691,194,Wanaparthy,0.582,2,350669
+85,Kollapur,280035,195,Kollapur,0.699,2,238690
+79,Gadwal,327337,197,Gadwal,0.675,2,341276
+80,Alampur (SC),287934,196,Alampur,0.573,2,618227

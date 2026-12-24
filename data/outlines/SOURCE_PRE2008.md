@@ -1,0 +1,6 @@
+# Pre-2008 assembly seats (not stored in this repository)
+
+`inputs/old_ac/AC_All_Final.shp` (4,109 seats; corrected pre-2008 assembly map of the 1976 framework). Credit: Sandip Sukhtankar and Manasa Patnam (https://uva.theopenscholar.com/sandip-sukhtankar/data).
+Terms as recorded by the electoral-boundaries audit of 28 Nov 2026 (yashveeeeeeer/india-geodata): free research use with attribution; the authors ask that improvements be shared. It is **not** an open licence and does not grant redistribution. We therefore use the file only to compute numbers and store no outlines from it: `states/<code>/before_2008/` holds estimates and seat names (numbers), `states/<code>/before_after_2008.csv` and `docs/BEFORE_AFTER_2008_summary.csv` hold overlap shares. File hashes: `data/INPUTS_SHA256.txt`.
+Use is non-commercial research, in line with the licence of this repository. A request to the authors for permission to redistribute the outlines (and to share our corrections) is still open: it would allow a before/after map in the explorer.
+Field quirks: the `State` column is unreliable (stray seats carry another state's name), so `ST_CODE` is used; seat counts per `ST_CODE` equal the pre-2008 counts except J&K (76 of 87 seats, not used). Delhi and Goa have three seats each with no people in our estimate (outline problems), left out of those states' comparison numbers.

@@ -1,0 +1,71 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+3,Gangotri,122229,2,Gangotri,0.941,1,119958
+1,Purola (SC),103612,1,Purola,0.857,1,121382
+4,Badrinath,126747,38,Badrinath,0.906,1,104266
+2,Yamunotri,112872,3,Yamnotri,0.621,2,94349
+15,Chakrata (ST),126318,10,Chakrata,0.833,1,114375
+9,Ghanshali (SC),113513,6,Ghansali,0.902,1,126283
+7,Kedarnath,139088,37,Kedarnath,0.866,1,105813
+42,Dharchula,114698,70,Dharchula,0.937,1,103038
+14,Dhanolti,98357,9,Dhanolti,0.971,1,112895
+12,Pratapnagar,91476,4,Pratapnagar,0.608,2,76169
+8,Rudraprayag,100098,36,Rudraprayag,0.605,2,110064
+16,Vikasnagar,178403,11,Vikasnagar,0.786,1,192595
+22,Mussoorie,169178,16,Mussoorie,0.777,2,91782
+17,Sahaspur,185670,12,Sahaspur,0.699,2,267179
+13,Tehri,99976,5,Tehri,0.708,2,106867
+19,Raipur,126328,15,Rajpur,0.285,4,297041
+20,Rajpur Road (SC,148549,15,Rajpur,0.65,2,297041
+10,Deoprayag,106001,7,Deoprayag,0.891,1,115695
+6,Karnprayag,138485,40,Karanprayag,0.82,2,130687
+21,Dehradun Cantt.,36246,14,Dehradun,0.698,2,64104
+5,Tharali (SC),128667,41,Pindar,0.669,2,87981
+18,Dharampur,340261,13,Laxman Chowk,0.645,2,199473
+11,Narendranagar,115999,8,Narendranagar,0.946,1,113062
+23,Doiwala,223209,17,Rishikesh,0.49,2,179621
+46,Kapkote,118307,42,Kapkot,0.622,2,57402
+27,Jwalapur (SC),179569,25,Bahadrabad,0.609,2,303638
+38,Srinagar,133689,35,Thalisain,0.817,2,96779
+37,Pauri (SC),111892,33,Pauri,0.55,2,66997
+24,Rishikesh,130692,17,Rishikesh,0.791,1,179621
+36,Yamkeshwar,185129,28,Yamakeshwar,0.688,3,184298
+26,B.H.E.L. Ranipu,251935,25,Bahadrabad,0.904,1,303638
+39,Chaubattakhal,84840,31,Bironkhal,0.516,3,57579
+28,Bhagwanpur (SC),177381,19,Bhagwanpur,0.479,2,185272
+47,Bageshwar (SC),153763,44,Bageshwar,0.61,2,103993
+25,Hardwar,70834,27,Laldhang,0.429,3,376637
+30,Pirankaliyar,165960,23,Landhaur,0.399,3,251342
+35,Hardwar Rural,233151,27,Laldhang,0.406,1,376637
+49,Salt,103904,47,Salt,0.651,2,83297
+48,Dwarahat,94517,45,Dwarahat,0.723,2,74353
+29,Jhabrera (SC),203964,21,Iqbalpur,0.5,2,208503
+31,Roorkee,137607,20,Roorkee,0.495,2,174696
+40,Lansdowne,95397,30,Dhumakot,0.678,2,67673
+32,Khanpur,205490,24,Laksar,0.272,2,204076
+45,Gangolihat (SC),116425,67,Gangolihat,0.701,2,98102
+51,Someshwar (SC),97144,49,Someshwar,0.775,2,83706
+43,Didihat,95746,69,Kanalichhina,0.582,2,57164
+34,Laksar,136681,24,Laksar,0.576,2,204076
+33,Manglaur,123596,23,Landhaur,0.596,2,251342
+41,Kotdwar,93517,29,Kotdwar,0.978,1,139276
+50,Ranikhet,99835,48,Ranikhet,0.532,3,85164
+52,Almora,130682,50,Almora,0.711,2,126964
+44,Pithoragarh,148336,66,Pithoragarh,0.914,1,152632
+53,Jageshwar,99032,51,Jageshwar,0.832,1,90555
+58,Nainital (SC),150351,52,Mukteshwar,0.644,2,125159
+61,Ramnagar,165057,56,Ramnagar,0.976,1,239860
+57,Bhimtal,123214,53,Dhari,0.693,2,287628
+54,Lohaghat,134130,65,Lohaghat,0.758,2,119838
+60,Kaladhungi,162312,56,Ramnagar,0.376,3,239860
+62,Jaspur,176032,57,Jaspur,0.765,1,246830
+55,Champawat,124036,64,Champawat,0.965,1,137270
+63,Kashipur,211580,58,Kashipur,0.515,2,191395
+64,Bajpur (SC),206427,59,Bajpur,0.494,3,169033
+56,Lalkuwa,248805,53,Dhari,0.951,1,287628
+59,Haldwani,140327,54,Haldwani,0.99,1,308376
+65,Gadarpur,144563,60,Pantnagar,0.407,3,361135
+70,Khatima,132423,63,Khatima,0.881,1,242260
+68,Sitarganj,151921,62,Sitarganj,0.843,1,181421
+66,Rudrapur,233429,60,Pantnagar,0.873,1,361135
+67,Kichha,187666,61,Rudrapur-Kichha,0.371,3,128930
+69,Nanak Matta (ST,169023,63,Khatima,0.492,3,242260

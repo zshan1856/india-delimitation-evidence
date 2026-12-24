@@ -20,6 +20,7 @@ The estimator is deterministic (no random numbers), so a rebuild from identical 
 | `inputs/datameet/India_AC.shp` (+ `.dbf .shx .prj`) | Assembly seat outlines | DataMeet, built from Election Commission data (CC BY 2.5 India) | github.com/datameet/maps, `assembly-constituencies` |
 | `inputs/grid/india-spatial-india-census-2011_population-<xx>.tif` (35 state files) | 1 km 2011 population grid used to split towns across seats | Balk et al. 2020, NASA SEDAC / CIESIN, Columbia University | sedac.ciesin.columbia.edu, "Spatial Data from the 2011 India Census" |
 | `inputs/electors/inrolls_AE_2023_2026.csv.gz`, `tcpd_All_States_AE.csv.gz` | Registered electors per assembly seat (only for `core/build_electors.py`; the derived `data/electors/electors_by_seat.csv` is committed) | in-rolls/eci_results (MIT) from Election Commission of India reports; TCPD Lok Dhaba archive, Ashoka University (CC BY-NC-SA 4.0) | `data/electors/SOURCE.md` |
+| `inputs/old_ac/AC_All_Final.{shp,dbf,shx,prj}` | Pre-2008 assembly seats (only for `core/run_before_2008.py`) | Sandip Sukhtankar and Manasa Patnam; research use with attribution, no redistribution grant | `data/outlines/SOURCE_PRE2008.md` |
 | (in repo) `data/census2011/` | C-01 religion and C-16 mother tongue tables, tidy | Census of India; built by `core/build_census_tables.py` from the Census workbooks (workbooks not stored) | `data/census2011/SOURCE.md` |
 
 Other outlines, patches and order text that the pipeline needs are in `data/outlines/` and `data/order_2008/` with their credits. Paths can be changed with the environment variables `CENSUS_DIR`, `SHRUG`, `DM_AC` and `TOWN_GRID_DIR`. Without the grid, towns are split by area and the estimates differ (`docs/TOWN_GRID_TEST.md`).
@@ -30,10 +31,11 @@ Other outlines, patches and order text that the pipeline needs are in `data/outl
 2. `run_all_states.py`: estimates for every state; Andhra Pradesh and Telangana run as one and split; Dhanbad/Jharia and Chennai exact-count steps; writes `states/<code>/seat_estimates_*`, `seat_languages_*`, `seat_districts_census2011.csv`.
 3. `grid_crosscheck.py`: each seat against the 1 km grid.
 4. `build_pc_estimates.py`: Lok Sabha seats from Table B of the 2008 order.
-5. `electors_test.py`, `truth_units.py`, `calibrate_ranges.py`: the error tests and the working ranges written into `states/*/config.json` (docs/RANGES.md).
-6. `build_indicators.py`: size, shape, neighbour, district, reservation and group indicators.
-7. `build_site_data.py`, `add_pcs_to_site.py`, `add_indicators_to_site.py`, `add_electors_to_site.py`: the explorer's data.
-8. `check_outputs.py`: scripts compile, no workspace paths, state files and site data complete, credit files clean (also runs in CI, which has no inputs).
+5. `run_before_2008.py`, `compare_before_after.py`: 2011 people on the pre-2008 seats and the before/after comparison (docs/BEFORE_AFTER_2008.md).
+6. `electors_test.py`, `truth_units.py`, `calibrate_ranges.py`: the error tests and the working ranges written into `states/*/config.json` (docs/RANGES.md).
+7. `build_indicators.py`: size, shape, neighbour, district, reservation and group indicators.
+8. `build_site_data.py`, `add_pcs_to_site.py`, `add_indicators_to_site.py`, `add_electors_to_site.py`, `add_before_after_to_site.py`: the explorer's data.
+9. `check_outputs.py`: scripts compile, no workspace paths, state files and site data complete, credit files clean (also runs in CI, which has no inputs).
 
 ## Not part of the one-command rebuild
 

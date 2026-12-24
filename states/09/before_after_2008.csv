@@ -1,0 +1,404 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+1,Behat,503762,403,Muzaffarabad,0.902,1,604966
+2,Nakur,519965,398,Sarsawa,0.613,2,389284
+4,Saharanpur,517902,401,Harora,0.507,3,461890
+3,Saharanpur Nagar,316261,402,Saharanpur,1.0,1,663362
+6,Rampur Maniharan(SC),653485,399,Nagal,0.588,2,441992
+5,Deoband,417898,400,Deoband,0.579,2,491115
+7,Gangoh,521190,397,Nakur,0.678,3,557591
+17,Najibabad,449573,5,Nazibabad,0.925,1,724288
+19,Barhapur,419198,3,Afzalgarh,0.672,2,319050
+13,Purqazi (SC),456021,393,Charthawal,0.452,3,432302
+8,Kairana,468844,396,Thana Bhawan,0.58,2,731726
+9,Thana Bhawan,426704,396,Thana Bhawan,0.853,1,731726
+12,Charthawal,491651,393,Charthawal,0.378,3,432302
+22,Bijnor,559184,6,Bijnor,0.844,1,878344
+18,Nagina (SC),551485,5,Nazibabad,0.434,3,724288
+16,Meerapur,331033,390,Jansath,0.504,2,473434
+10,Shamli,436943,395,Kairana,0.481,3,445558
+14,Muzaffar Nagar,508789,392,Muzaffarnagar,0.979,1,722950
+11,Budhana,490554,388,Kandhla,0.464,2,512588
+15,Khatauli,512300,390,Jansath,0.497,2,473434
+20,Dhampur,362844,4,Nagina,0.895,1,907191
+21,Nehtaur (SC),416058,6,Bijnor,0.504,2,878344
+50,Chhaprauli,463261,386,Barnawa,0.402,3,344680
+44,Sardhana,499628,379,Sardhana,0.668,3,618848
+23,Chandpur,524898,7,Chandpur,0.591,4,347607
+45,Hastinapur (SC),489614,378,Hastinapur,0.51,2,317456
+26,Thakurdwara,471084,19,Thakurdwara,0.906,1,607086
+43,Siwalkhas,528042,380,Meerut Cantonment,0.431,3,1557356
+24,Noorpur,364817,1,Seohara,0.432,3,278054
+51,Baraut,452395,387,Chhaprauli,0.555,2,521264
+25,Kanth,799561,16,Moradabad West,0.353,3,1517250
+34,Suar,416231,20,Suartanda,0.893,1,572982
+46,Kithore,503432,377,Kithore,0.263,4,392818
+39,Dhanaura (SC),500372,10,Hasanpur,0.826,1,723931
+47,Meerut Cantt.,722029,380,Meerut Cantonment,0.432,3,1557356
+40,Naugawan Sadat,368955,9,Amroha,0.376,3,261798
+52,Baghpat,413592,384,Khekra,0.466,2,2283739
+27,Moradabad Rural,411873,18,Moradabad Rural,0.457,3,459428
+35,Chamraua,729548,20,Suartanda,0.459,3,572982
+48,Meerut,469906,380,Meerut Cantonment,1.0,1,1557356
+36,Bilaspur,558524,22,Bilaspur,0.554,2,303818
+49,Meerut South,245953,380,Meerut Cantonment,1.0,1,1557356
+29,Kundarki,894281,18,Moradabad Rural,0.484,3,459428
+57,Modi Nagar,540045,383,Siwalkhas,0.583,3,526273
+41,Amroha,451670,16,Moradabad West,0.505,2,1517250
+54,Muradnagar,229611,384,Khekra,0.508,2,2283739
+60,Garhmukteshwar,468425,376,Garhmukteshwar,0.556,4,363422
+118,Baheri,370527,40,Baheri,0.856,1,417712
+28,Moradabad Nagar,234494,16,Moradabad West,1.0,1,1517250
+53,Loni,763005,384,Khekra,0.859,1,2283739
+127,Pilibhit,331055,41,Pilibhit,0.695,2,353711
+32,Asmoli,530595,12,Sambhal,0.373,3,850670
+37,Rampur,177444,23,Shahabad,0.924,1,1388291
+42,Hasanpur,491801,11,Gangeshwari,0.566,2,370722
+33,Sambhal,614515,12,Sambhal,0.924,1,850670
+59,Hapur (SC),519269,375,Hapur,0.375,3,265955
+128,Barkhera,663457,42,Barkhera,0.446,4,511968
+129,Puranpur (SC),452828,44,Puranpur,0.931,1,520438
+58,Dholana,694479,373,Muradnagar,0.535,2,749740
+119,Meerganj,485291,39,Kawar,0.335,3,398265
+120,Bhojipura,759078,39,Kawar,0.418,3,398265
+56,Ghaziabad,624611,384,Khekra,0.364,3,2283739
+66,Syana,521034,366,Siana,0.487,3,277824
+55,Sahibabad,465117,384,Khekra,0.771,1,2283739
+38,Milak (SC),397661,23,Shahabad,0.918,1,1388291
+61,Noida,1153714,371,Dadri,0.482,2,839634
+30,Bilari,406023,15,Kundarki,0.418,4,210701
+137,Palia,493552,56,Nighasan,0.545,2,875047
+62,Dadri,461803,371,Dadri,0.904,1,839634
+65,Bulandshahr,472046,368,Bulandshahr,0.445,3,557704
+64,Sikandrabad,437581,370,Sikandrabad,0.551,2,671891
+121,Nawabganj,537874,37,Nawabganj,0.809,1,454127
+67,Anupshahr,482999,365,Anupshahr,0.519,3,554731
+31,Chandausi (SC),505634,13,Bahjoi,0.567,2,468640
+126,Aonla,427295,32,Aonla,0.731,2,579365
+63,Jewar,526210,370,Sikandrabad,0.432,3,671891
+111,Gunnaur,548468,25,Gunnour,0.769,1,560773
+138,Nighasan,501993,56,Nighasan,0.917,1,875047
+112,Bisauli (SC),529574,24,Bisauli,0.745,1,489305
+134,Powayan (SC),601038,45,Powayan,0.929,1,726463
+124,Bareilly,700402,33,Sunha,0.509,3,584647
+123,Bithari Chainpur,583322,32,Aonla,0.436,3,579365
+69,Shikarpur,489800,363,Khurja,0.311,3,398920
+130,Bisalpur,489450,43,Bisalpur,0.896,1,547950
+68,Debai,458405,364,Debai,0.651,2,438178
+282,Balha (SC),489686,133,Nanpara,0.907,1,703311
+122,Faridpur (SC),528525,34,Faridpur,0.771,2,451640
+70,Khurja (SC),505983,363,Khurja,0.441,3,398920
+125,Bareilly Cantt.,40196,33,Sunha,1.0,1,584647
+113,Sahaswan,595734,26,Sahaswan,0.514,3,403352
+139,Gola Gokrannath,535045,53,Paila,0.463,2,572727
+115,Badaun,456767,30,Binawar,0.676,2,406657
+131,Katra,548086,47,Tilhar,0.35,4,397302
+133,Tilhar,493049,46,Nigohi,0.372,4,337050
+114,Bilsi,441704,27,Bilsi,0.422,3,352725
+71,Khair (SC),506352,361,Khair,0.504,3,396131
+117,Dataganj,489875,31,Dataganj,0.545,2,346112
+73,Atrauli,441922,356,Atrauli,0.591,3,343762
+72,Barauli,632823,360,Barauli,0.667,3,533217
+144,Mohammdi,505803,51,Mohammadi,0.65,3,551266
+140,Sri Nagar (SC),499996,55,Srinagar,0.668,3,448939
+141,Dhaurahra,495310,57,Dhaurehara,0.627,2,341856
+116,Shekhupur,633155,29,Usehat,0.509,2,513040
+100,Kasganj,517021,331,Kasganj,0.692,2,523679
+283,Nanpara,526950,134,Charda,0.329,3,631732
+135,Shahjahanpur,485987,50,Shahjahanpur,0.993,1,654456
+77,Iglas (SC),753433,359,Iglas,0.516,4,490008
+82,Mant,489971,349,Mat,0.815,1,632550
+74,Chharra,560590,355,Gangiri,0.303,4,369325
+136,Dadraul,521633,49,Dadraul,0.78,2,465498
+142,Lakhimpur,528636,54,Lakhimpur,0.551,2,587458
+81,Chhata,511235,348,Chhata,0.636,2,814400
+76,Aligarh,674259,358,Koil,0.524,2,929150
+143,Kasta (SC),461878,52,Haiderabad,0.421,4,605565
+101,Amanpur,429341,330,Soron,0.673,2,428082
+289,Bhinga,512962,135,Bhinga,0.815,2,562172
+284,Matera,450298,134,Charda,0.498,3,631732
+75,Koil,124840,358,Koil,0.731,2,929150
+102,Patiyali,515919,328,Patiyali,0.636,3,337903
+147,Hargaon (SC),499416,62,Laharpur,0.356,3,479149
+290,Shrawasti,610092,136,Bahraich,0.377,4,755212
+80,Sikandra Rao,534067,354,Sikandara Rao,0.656,2,590070
+145,Maholi,592445,65,Misrikh,0.658,2,611265
+291,Tulsipur,540672,139,Tulsipur,0.656,2,380141
+78,Hathras (SC),486682,353,Sasni,0.446,3,358725
+132,Jalalabad,457375,48,Jalalabad,0.801,2,603545
+105,Marhara,442585,333,Nidhauli Kalan,0.583,3,506668
+148,Laharpur,537149,62,Laharpur,0.506,3,479149
+155,Shahabad,528790,72,Pihani,0.621,3,597239
+157,Gopamau (SC),430801,72,Pihani,0.39,3,597239
+285,Mahasi,471595,132,Mahsi,0.751,2,662765
+192,Kaimganj (SC),559524,297,Kaimganj,0.64,2,441181
+154,Sawaijpur,527501,74,Bilgram,0.435,4,548729
+150,Sevata,454297,58,Behta,0.622,2,480385
+292,Gainsari,511147,138,Gainsari,0.698,3,375420
+83,Goverdhan,932168,346,Goverdhan,0.44,3,444067
+149,Biswan,501659,59,Biswan,0.732,2,448412
+103,Aliganj,482503,327,Aliganj,0.743,2,512031
+79,Sadabad,540712,350,Gokul,0.37,3,571442
+193,Amritpur,401324,298,Mohammdabad,0.358,3,742749
+104,Etah,400333,332,Etah,0.497,3,217738
+106,Jalesar (SC),406828,334,Jalesar,0.599,3,351466
+286,Bahraich,492030,136,Bahraich,0.578,4,755212
+146,Sitapur,444759,63,Sitapur,0.851,1,660378
+85,Baldev (SC),417069,350,Gokul,0.339,4,571442
+84,Mathura,124773,347,Mathura,0.964,1,570545
+156,Hardoi,492909,71,Bawan,0.581,3,519044
+294,Balrampur (SC),573182,140,Balrampur,0.711,2,616503
+96,Jasrana,434832,324,Jasrana,0.675,2,525695
+287,Payagpur,533016,137,Ikauna,0.592,3,509500
+153,Misrikh (SC),503222,66,Machhrehta,0.566,2,435830
+151,Mahmoodabad,459716,60,Mahmoodabad,0.745,2,535857
+302,Shohratgarh,555594,156,Shohratgarh,0.617,2,538514
+107,Mainpuri,461671,326,Mainpuri,0.674,3,566005
+288,Kaiserganj,530248,130,Kaiserganj,0.551,2,421354
+316,Nautanwa,539408,174,Luxmipur,0.809,1,545712
+194,Farrukhabad,476428,295,Kamalganj,0.551,2,505274
+303,Kapilvastu (SC),572627,157,Naugarh,0.676,2,558876
+108,Bhongaon,400661,320,Bhongara,0.741,2,378984
+86,Etmadpur,580263,339,Etmadpur,0.558,3,816295
+295,Mehnaun,493952,144,Mujehna,0.949,1,702644
+152,Sidhauli (SC),490321,61,Sidhauli,0.656,2,549797
+305,Itwa,383232,155,Itwa,0.78,2,516741
+317,Siswa,498655,175,Siswa,0.881,1,558890
+158,Sandi (SC),646581,70,Hardoi,0.428,3,365122
+95,Tundla (SC),623666,339,Etmadpur,0.493,3,816295
+195,Bhojpur,436485,298,Mohammdabad,0.679,2,742749
+293,Utraula,554491,141,Utraula,0.59,2,616816
+110,Karhal,524934,325,Ghiror,0.367,4,195363
+297,Katra Bazar,565176,146,Katra Bazar,0.63,3,423104
+160,Balamau (SC),585405,68,Sandila,0.507,3,494975
+318,Maharajganj (SC),529503,176,Maharajganj,0.792,2,552070
+266,Kursi,571903,128,Fatehpur,0.715,2,504138
+91,Fatehpur Sikri,488699,345,Fatehpur Sikri,0.595,2,683640
+90,Agra Rural (SC),534554,345,Fatehpur Sikri,0.297,4,683640
+315,Pharenda,506097,173,Pharenda,0.788,1,489490
+267,Ram Nagar,482593,129,Ramnagar,0.827,1,482271
+329,Khadda,486322,178,Naurangia,0.867,1,548710
+306,Domariyaganj,611622,154,Domariaganj,0.57,3,626576
+304,Bansi,438976,158,Bansi,0.766,2,974466
+89,Agra North,494971,350,Gokul,0.361,4,571442
+98,Shikohabad,783045,335,Firozabad,0.303,5,160817
+99,Sirsaganj,375916,323,Shikohabad,0.783,2,605566
+109,Kishani (SC),519236,321,Kishni,0.605,3,428600
+296,Gonda,465225,145,Gonda,0.752,2,556067
+159,Bilgram-Mallanwan,475758,75,Mallawan,0.751,2,459151
+88,Agra South,377001,340,Dayalbagh,0.894,1,1104181
+196,Chhibramau,540332,294,Chhibramau,0.713,2,567860
+161,Sandila,413675,67,Beniganj,0.757,2,489717
+87,Agra Cantt. (SC),598251,343,Agra West,0.643,3,479515
+97,Firozabad,244574,338,Tundla,1.0,1,866926
+198,Kannauj (SC),593704,292,Kannauj,0.627,3,474057
+93,Fatehabad,486820,337,Fatehabad,0.619,2,378786
+300,Mankapur (SC),536052,148,Dixir,0.622,2,587032
+298,Colonelganj,474813,147,Colonelganj,0.865,1,593433
+301,Gaura,478369,143,Mankapur,0.775,2,562182
+169,Bakshi Kaa Talab,581916,84,Mohana,0.671,2,521225
+320,Caimpiyarganj,488998,172,Paniara,0.595,3,455051
+309,Rudhauli,540944,154,Domariaganj,0.387,3,626576
+268,Barabanki,562525,127,Nawabganj,0.771,2,526867
+299,Tarabganj,413642,148,Dixir,0.489,2,587032
+92,Kheragarh,433958,344,Kheragarh,0.498,2,350708
+168,Malihabad (SC),506897,83,Malihabad,0.598,1,340616
+312,Menhdawal,659992,158,Bansi,0.484,2,974466
+319,Paniyra,639046,168,Pipraich,0.393,4,992797
+197,Tirwa,527654,291,Bidhuna,0.461,3,1033714
+330,Padrauna,521933,181,Padrauna,0.838,1,879924
+269,Zaidpur (SC),511194,126,Masauli,0.679,2,423751
+162,Bangermau,490913,76,Bangarmau,0.808,2,507230
+199,Jaswantnagar,445880,288,Etawah,0.49,3,746675
+94,Bah,432711,336,Bah,0.687,2,351088
+270,Dariyabad,591049,123,Dariyabad,0.57,2,430251
+164,Mohan (SC),451084,82,Hasanganj,0.87,1,630458
+335,Ramkola (SC),450875,179,Ramkola,0.463,2,533536
+308,Kaptanganj,434678,153,Ramnagar,0.467,2,747696
+163,Safipur (SC),459188,77,Safipur,0.512,3,306881
+307,Harraiya,583783,149,Harraiya,0.746,2,475836
+209,Bilhaur (SC),539583,283,Bilhaur,0.419,3,294652
+202,Bidhuna,509489,291,Bidhuna,0.899,1,1033714
+321,Pipraich,560091,168,Pipraich,0.506,2,992797
+172,Lucknow North,417976,86,Lucknow West,0.74,2,1238199
+313,Khalilabad,548641,161,Khalilabad,0.424,3,528564
+200,Etawah,535405,288,Etawah,0.506,2,746675
+173,Lucknow East,506357,86,Lucknow West,0.724,2,1238199
+171,Lucknow West,551188,87,Lucknow Central,0.782,2,678063
+332,Fazilnagar,526370,182,Seorahi,0.441,4,811328
+324,Sahajanwa,558141,171,Sahjanwa,0.563,2,501475
+334,Hata,498027,180,Hata,0.608,2,550290
+333,Kushinagar,468086,181,Padrauna,0.608,3,879924
+331,Tamkuhi Raj,573455,182,Seorahi,0.837,1,811328
+310,Basti Sadar,409804,153,Ramnagar,0.659,2,747696
+201,Bharthana (SC),581470,287,Lakhna,0.407,3,308270
+174,Lucknow Central,508878,86,Lucknow West,0.931,1,1238199
+271,Rudauli,495775,122,Rudauli,0.543,2,337031
+170,Sarojini Nagar,638529,89,Sarojini Nagar,0.73,2,419497
+322,Gorakhpur Urban,498765,170,Maniram,0.492,3,617487
+175,Lucknow Cantt.,397912,88,Lucknow Cantonment,0.935,1,729708
+176,Mohanlalganj (SC),489072,90,Mohanlalganj,0.846,1,479773
+205,Rasulabad (SC),446015,284,Derapur,0.504,3,553075
+274,Bikapur,531018,121,Sohawal,0.589,2,458445
+275,Ayodhya,483728,118,Ayodhya,0.668,3,693643
+203,Dibiyapur,487248,291,Bidhuna,0.49,3,1033714
+323,Gorakhpur Rural,419312,168,Pipraich,0.417,3,992797
+272,Haidergarh (SC),481300,125,Haidergarh,0.748,2,430770
+338,Pathardeva,472244,185,Gauri Bazar,0.423,3,575200
+326,Chauri-Chaura,439581,167,Mundera Bazar,0.468,2,389607
+311,Mahadewa (SC),467107,160,Menhdawal,0.345,4,465957
+273,Milkipur (SC),535230,120,Milkipur,0.555,3,341834
+276,Goshainganj,486226,119,Bikapur,0.568,2,627754
+337,Deoria,495133,185,Gauri Bazar,0.607,3,575200
+165,Unnao,624229,78,Unnao,0.77,2,815491
+314,Dhanghata (SC),478336,161,Khalilabad,0.43,2,528564
+325,Khajani (SC),501638,163,Bansgaon,0.526,2,385588
+277,Katehari,563891,113,Katehari,0.505,2,322856
+167,Purwa,590271,81,Purwa,0.576,3,400778
+184,Jagdishpur (SC),510550,107,Jagdishpur,0.643,2,553335
+210,Bithoor,593894,277,Sarsaul,0.467,3,349204
+327,Bansgaon (SC),438162,166,Kauriram,0.598,2,289758
+339,Rampur Karkhana,473836,187,Deoria,0.474,3,639157
+204,Auraiya (SC),387399,285,Auraiya,0.776,2,382967
+206,Akbarpur-Raniya,421050,281,Sarvankhera,0.861,2,575503
+177,Bachhrawan (SC),477319,91,Bachhrawan,0.708,1,383951
+278,Tanda,389484,117,Tanda,0.735,2,650308
+178,Tiloi,511285,92,Tiloi,0.678,2,383669
+336,Rudrapur,451369,186,Rudrapur,0.669,2,353157
+207,Sikandra,454861,284,Derapur,0.466,3,553075
+211,Kalyanpur,550053,275,Govind Nagar,0.709,2,1154568
+281,Akbarpur,392655,114,Akbarpur,0.803,2,568838
+279,Alapur (SC),457578,116,Jahangirganj,0.696,3,470724
+187,Isauli,546797,108,Isauli,0.498,2,420428
+328,Chillupar,534285,164,Dhuriapar,0.464,2,433877
+214,Arya Nagar,103713,271,Aryanagar,0.487,3,481530
+213,Sishamau,67799,275,Govind Nagar,0.638,2,1154568
+212,Govindnagar,407877,275,Govind Nagar,0.972,1,1154568
+166,Bhagwantnagar,529422,80,Bhagwant Nagar,0.563,2,438475
+185,Gauriganj,464836,106,Gauriganj,0.603,2,609033
+216,Kanpur Cantt.,364599,272,Sisamau,0.507,2,418979
+188,Sultanpur,426752,109,Sultanpur,0.677,2,960127
+219,Madhaugarh,585059,316,Konch,0.396,2,434173
+342,Barhaj,386000,190,Barhaj,0.505,3,284025
+215,Kidwai Nagar,281658,271,Aryanagar,0.724,2,481530
+340,Bhatpar Rani,445405,188,Bhatpar Rani,0.863,1,635425
+280,Jalalpur,585852,115,Jalalpur,0.545,2,443988
+220,Kalpi,592532,318,Kalpi,0.582,2,362310
+343,Atrauliya,476641,197,Atraulia,0.569,3,317774
+217,Maharajpur,1171920,277,Sarsaul,0.434,2,349204
+179,Harchandpur,453397,93,Rae Bareli,0.566,2,846456
+189,Sadar,501588,112,Kadipur,0.295,3,469460
+344,Gopalpur,498799,194,Gopalpur,0.799,1,581452
+341,Salempur (SC),406605,189,Salempur,0.848,1,623284
+208,Bhognipur,468185,279,Bhognipur,0.53,3,320079
+180,Rae Bareli,554512,93,Rae Bareli,0.897,1,846456
+345,Sagri,387186,193,Sagri,0.672,4,505047
+218,Ghatampur (SC),475528,278,Ghatampur,0.795,1,600851
+191,Kadipur (SC),405539,112,Kadipur,0.588,2,469460
+186,Amethi,445918,106,Gauriganj,0.592,2,609033
+353,Madhuban,501566,191,Nathupur,0.465,3,326165
+349,Phoolpur-Pawai,404225,198,Phulpur,0.746,2,444220
+190,Lambhua,455610,111,Chanda,0.535,2,518885
+182,Sareni,521941,95,Sareni,0.38,4,245032
+181,Salon (SC),465079,97,Salon,0.934,1,892841
+238,Jahanabad,438993,269,Jahanabad,0.545,3,387050
+354,Ghosi,603571,192,Ghosi,0.617,3,575913
+221,Orai (SC),500328,317,Orai,0.52,3,350593
+365,Shahganj,484178,240,Shahganj,0.629,3,546747
+357,Belthara Road (SC),431587,206,Siar,0.731,2,534539
+348,Nizamabad,417168,196,Nizamabad,0.364,3,502105
+244,Rampur Khas,369732,100,Rampurkhas,0.73,2,518357
+228,Hamirpur,609854,305,Hamirpur,0.459,2,328996
+359,Sikanderpur,486719,208,Sikanderpur,0.814,2,603871
+239,Bindki,428957,270,Bindki,0.519,3,343945
+346,Mubarakpur,553937,202,Mubarakpur,0.74,2,679915
+347,Azamgarh,496310,195,Azamgarh,0.621,3,574286
+355,Muhammadabad-Gohna (SC),436512,203,Muhammadabad Gohna,0.552,3,336069
+183,Unchahar,422289,96,Dalmau,0.536,2,407643
+242,Husainganj,431440,265,Khaga,0.51,3,467118
+248,Pratapgarh,471933,101,Garwara,0.457,3,754811
+249,Patti,433141,104,Patti,0.448,3,385546
+350,Didarganj,479228,199,Saraimir,0.625,2,371059
+240,Fatehpur,489621,268,Fatehpur,0.958,1,793927
+247,Bishwavnathganj,538202,101,Garwara,0.716,3,754811
+366,Jaunpur,429954,240,Shahganj,0.514,3,546747
+356,Mau,594382,204,Mau,0.334,4,577867
+362,Bansdih,524434,209,Bansdih,0.859,1,683427
+364,Badlapur,450673,242,Garwara,0.425,4,521793
+358,Rasara,504915,207,Chilkahar,0.35,3,254578
+225,Garautha,460744,315,Garautha,0.65,1,438091
+352,Mehnagar (SC),512680,200,Mehnagar,0.537,4,528933
+363,Bairia,410873,210,Doaba,0.516,2,298954
+351,Lalganj (SC),474693,200,Mehnagar,0.42,3,528933
+250,Raniganj,416901,102,Pratapgarh,0.692,3,382775
+229,Rath (SC),554567,307,Rath,0.634,2,414121
+245,Babaganj (SC),452542,100,Rampurkhas,0.39,3,518357
+241,Ayah Shah,359917,267,Haswa,0.58,2,252645
+360,Phephana,327513,212,Kopachit,0.819,2,543049
+232,Tindwari,555521,302,Tindwari,0.52,3,308318
+367,Malhani,740838,238,Jaunpur,0.445,2,658908
+377,Zahoorabad,560375,213,Zahoorabad,0.558,2,479401
+376,Jangipur (SC),471954,218,Jakhania,0.573,2,882255
+361,Ballia Nagar,553305,211,Ballia,0.457,3,241838
+373,Jakhanian,553100,218,Jakhania,0.572,2,882255
+371,Zafrabad,398326,235,Mariahu,0.324,3,477301
+368,Mungra Badshahpur,527318,243,Machhlishahr,0.47,2,634009
+243,Khaga (SC),467454,266,Kishunpur,0.51,2,308377
+251,Sirathu,547482,264,Sirathu,0.77,2,574530
+246,Kunda,532752,98,Kunda,0.75,2,674583
+372,Kerakat (SC),514521,237,Bayalsi,0.456,3,315941
+255,Soraon (SC),443591,258,Nawabganj,0.533,3,439165
+254,Phaphamau,661397,257,Soraon,0.798,1,1059240
+369,Machhlishahr (SC),517863,243,Machhlishahr,0.616,3,634009
+233,Baberu,459378,301,Baberu,0.766,1,611028
+224,Mauranipur (SC),559056,314,Mauranipur,0.688,2,517526
+378,Mohammadabad,438817,214,Mohammadabad,0.704,2,404290
+374,Saidpur (SC),460313,219,Sadat,0.57,3,513440
+370,Mariyahu,457506,235,Mariahu,0.501,2,477301
+257,Pratappur,630464,256,Pratappur,0.483,4,363212
+222,Babina,553914,313,Babina,0.467,1,979132
+375,Ghazipur,526923,218,Jakhania,0.544,3,882255
+230,Mahoba,356045,309,Mahoba,0.588,3,302856
+256,Phulpur,529638,254,Jhusi,0.541,3,560947
+253,Chail,908171,262,Chail,0.555,2,447653
+231,Charkhari,447528,308,Charkhari,0.622,3,391606
+384,Pindra,437802,229,Kolasla,0.662,2,379521
+385,Ajagara (SC),424240,228,Chiraigaon,0.321,5,602274
+223,Jhansi Nagar,433738,313,Babina,0.781,2,979132
+379,Zamania,626343,215,Dildarnagar,0.415,3,285672
+236,Chitrakoot,486042,300,Karwi,0.718,2,505519
+381,Sakaldiha,447631,221,Dhanapur,0.5,4,442558
+252,Manjhanpur (SC),568197,263,Manjhanpur,0.755,2,529552
+392,Bhadohi,678924,233,Bhadohi,0.446,3,631454
+262,Allahabad North,234465,257,Soraon,0.639,3,1059240
+382,Saiyadraja,463421,222,Chandauli,0.424,3,484899
+261,Allahabad West,172541,257,Soraon,0.758,2,1059240
+235,Banda,301639,303,Banda,0.396,3,362004
+258,Handia,398836,255,Handia,0.864,1,633438
+263,Allahabad South,443623,259,Allahabad North,0.99,1,797697
+386,Shivpur,556113,228,Chiraigaon,0.687,2,602274
+393,Gyanpur,528379,233,Bhadohi,0.358,3,631454
+260,Karachhana,467937,254,Jhusi,0.451,3,560947
+234,Naraini (SC),536010,304,Naraini,0.636,2,515552
+391,Sevapuri,409955,231,Aurai,0.672,2,850996
+237,Manikpur,461396,299,Manikpur,0.693,2,314172
+387,Rohaniya,602023,230,Gangapur,0.454,3,896894
+388,Varanasi North,510824,230,Gangapur,0.596,2,896894
+394,Aurai (SC),404690,231,Aurai,0.712,2,850996
+264,Bara (SC),556226,253,Bara,0.843,1,739107
+389,Varanasi South,246544,226,Varanasi South,0.707,2,598361
+380,Mughalsarai,565449,224,Mughalsarai,0.583,4,444121
+259,Meja,499628,252,Karchana,0.678,3,434687
+390,Varanasi Cantt.,427342,226,Varanasi South,0.567,3,598361
+397,Majhawan,785657,248,Majhwa,0.553,2,369721
+395,Chhanbey (SC),527925,250,Chhanbey,0.817,1,558067
+226,Lalitpur,636218,311,Lalitpur,0.558,1,642167
+383,Chakia (SC),524057,223,Chakiya,0.786,2,409704
+396,Mirzapur,206209,250,Chhanbey,0.344,4,558067
+398,Chunar,399468,247,Chunar,0.506,2,466488
+265,Koraon (SC),489405,251,Meja,0.697,2,400381
+399,Marihan,592544,246,Rajgarh,0.419,3,549902
+227,Mehroni (SC),586708,310,Mehroni,0.796,2,555106
+400,Ghorawal,468889,246,Rajgarh,0.75,2,549902
+401,Robertsganj,399396,245,Robertsganj,0.638,2,461250
+402,Obra,421672,244,Dudhi,0.774,2,931688
+403,Duddhi (SC),521547,244,Dudhi,0.972,1,931688

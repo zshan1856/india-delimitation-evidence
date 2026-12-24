@@ -1,0 +1,71 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+1,Nerela,285252,54,Narela,0.538,1,588296
+7,Bawana (SC),358503,22,Bawana,0.571,1,1393296
+2,Burari,494361,54,Narela,0.513,2,588296
+70,Karawal Nagar,466182,55,Bhalswa Jahan,0.596,2,1118959
+8,Mundka,360608,22,Bawana,0.693,1,1393296
+5,Badli,194728,54,Narela,0.925,1,588296
+13,Rohini,172619,21,Sahibabad Dau,0.839,2,1116351
+6,Rithala,184047,21,Sahibabad Dau,0.542,2,1116351
+4,Adarsh Nagar,188801,20,Badli,0.614,2,699056
+14,Shalimar Bagh,251146,21,Sahibabad Dau,0.681,2,1116351
+3,Timarpur,371150,55,Bhalswa Jahan,0.813,2,1118959
+69,Mustafabad,197752,52,Qarawal Nagar,0.949,1,1084371
+9,Kirari,217298,22,Bawana,1.0,1,1393296
+12,Mangol Puri (SC),254675,22,Bawana,0.618,2,1393296
+18,Model Town,224415,20,Badli,0.423,4,699056
+68,Gokalpur (SC),439658,52,Qarawal Nagar,0.395,1,1084371
+10,Sultan Pur Majra(SC),200518,22,Bawana,1.0,1,1393296
+17,Wazirpur,290240,20,Badli,0.791,2,699056
+16,Tri Nagar,246071,21,Sahibabad Dau,0.767,2,1116351
+15,Shakur Basti,324889,21,Sahibabad Dau,0.744,2,1116351
+66,Ghonda,285955,61,Timarpur,0.464,2,364702
+20,Chandni Chowk,290600,61,Timarpur,0.35,3,364702
+67,Babarpur,276750,52,Qarawal Nagar,0.794,2,1084371
+64,Rohtas Nagar,189211,52,Qarawal Nagar,0.85,2,1084371
+63,Seemapuri (SC),153209,46,Nand Nagari,0.671,2,209763
+11,Nangloi Jat,201981,22,Bawana,0.634,2,1393296
+62,Shahdara,51046,46,Nand Nagari,0.469,3,209763
+65,Seelam Pur,177216,61,Timarpur,0.684,2,364702
+35,Najafgarh,221702,28,Najafgarh,0.456,1,633251
+19,Sadar Bazar,147661,19,Shalimar Bagh,0.543,3,191080
+31,Vikaspuri,338029,25,Nanloi Jat,0.401,3,794211
+26,Madipur (SC),140312,24,Mangolpuri,0.461,3,93984
+25,Moti Nagar,249415,18,Shakurbasti,0.618,2,312686
+61,Gandhi Nagar,53872,50,Ghonda,0.428,3,140219
+24,Patel Nagar (SC),133182,18,Shakurbasti,0.632,2,312686
+23,Karol Bagh (SC),135565,53,Wazirpur,0.374,3,141921
+59,Vishwas Nagar,242825,48,Babarpur,0.211,6,34883
+27,Rajouri Garden,124378,23,Sultanpur Majr,0.398,4,56136
+29,Tilak Nagar,154707,25,Nanloi Jat,0.824,1,794211
+22,Ballimaran,140253,53,Wazirpur,0.526,3,141921
+60,Krishna Nagar,121362,50,Ghonda,0.62,2,140219
+39,Rajinder Nagar,395436,65,Moti Nagar,0.375,2,150266
+41,Jangpura,315214,2,Gole Market,0.322,3,370203
+21,Matia Mahal,83144,64,Sadar Bazar,0.556,2,50691
+28,Hari Nagar,214956,25,Nanloi Jat,0.546,4,794211
+40,New Delhi,238674,67,Rajinder Nagar,0.271,4,84017
+58,Laxmi Nagar,463837,58,Matia Mahal,0.349,4,206356
+34,Matiala,841654,28,Najafgarh,0.675,2,633251
+30,Janakpuri,185692,25,Nanloi Jat,0.716,2,794211
+38,Delhi Cantt,262632,11,Delhi Cantonment,0.198,5,464798
+32,Uttam Nagar,169797,27,Hastsal,0.934,1,1183885
+57,Patparganj,157287,40,Geeta Colony,0.371,4,203464
+56,Kondli (SC),168991,43,Vishwas Naga,0.847,2,179766
+33,Dwarka,249987,27,Hastsal,0.893,1,1183885
+37,Palam,303752,27,Hastsal,0.794,2,1183885
+55,Trilokpuri (SC),396430,3,Minto Road,0.6,3,534308
+44,R.K. Puram,144972,11,Delhi Cantonment,0.952,1,464798
+42,Kasturba Nagar,153617,2,Gole Market,0.912,1,370203
+36,Bijwasan,466584,30,Palam,0.543,2,544499
+54,Okhla,209507,3,Minto Road,0.393,3,534308
+51,Kalkaji,109542,4,Kasturba Nagar,0.321,3,77296
+43,Malviya Nagar,173623,10,R.K.Puram,0.414,3,135996
+45,Mehrauli,332312,11,Delhi Cantonment,0.463,2,464798
+50,Greater Kailash,159799,1,Sarojini Nagar,0.665,2,138469
+52,Tughlakabad,137834,8,Malviya Nagar,0.408,3,146345
+48,Ambedkar Nagar(SC),97007,9,Hauz Khas,0.687,3,169165
+53,Badarpur,295176,6,Okhla,0.45,3,170282
+47,Deoli (SC),139022,32,Mehrauli,0.688,2,151162
+49,Sangam Vihar,125615,8,Malviya Nagar,0.469,2,146345
+46,Chhatarpur,243701,32,Mehrauli,0.479,2,151162

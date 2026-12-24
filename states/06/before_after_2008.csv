@@ -1,0 +1,91 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+1,Kalka,203745,1,Kalka,0.693,1,514349
+2,Panchkula,298339,1,Kalka,0.961,1,514349
+3,Naraingarh,305887,2,Naraingarh,0.602,2,200108
+5,Ambala City,285780,10,Naggal,0.491,2,158068
+7,Sadhaura (SC),291507,3,Sadhaura,0.617,2,272456
+4,Ambala Cantt.,310580,8,Ambala Cantonment,0.378,2,236861
+8,Jagadhri,231554,4,Chhachhrauli,0.864,1,246453
+6,Mulana (SC),260818,7,Mullana,0.624,2,227930
+12,Shahbad (SC),261631,20,Shahabad,0.651,3,213428
+9,Yamunanagar,272845,5,Yamunanagar,0.504,2,238428
+15,Guhla (SC),258889,24,Guhla,0.854,1,279521
+10,Radaur,433270,21,Radaur,0.42,3,209349
+11,Ladwa,206233,21,Radaur,0.527,2,209349
+14,Pehowa,215265,23,Pehowa,0.701,1,226941
+43,Dabwali,266459,84,Dabwali,0.6,2,237045
+13,Thanesar,288410,22,Thanesar,0.672,3,378243
+20,Indri,360394,11,Indri,0.68,2,214395
+42,Kalanwali (SC),268289,83,Rori,0.453,2,220616
+17,Kaithal,206514,25,Kaithal,0.647,3,325480
+18,Pundri,262093,26,Pundri,0.48,3,161699
+19,Nilokheri(SC),298328,12,Nilokheri,0.531,2,212215
+16,Kalayat,355989,44,Kalayat,0.372,3,251047
+38,Narwana (SC),231963,45,Narwana,0.732,2,266743
+39,Tohana,301436,76,Tohana,0.532,3,264482
+41,Ratia (SC),280823,77,Ratia,0.626,2,280579
+44,Rania,219401,81,Ellenabad,0.735,2,301352
+21,Karnal,337177,13,Karnal,0.567,3,377323
+23,Assandh,284895,16,Assandh,0.468,2,286457
+22,Gharaunda,257047,15,Gharaunda,0.875,2,341242
+45,Sirsa,273180,80,Darba Kalan,0.593,2,229187
+37,Uchana Kalan,348589,46,Uchana Kalan,0.471,4,187576
+46,Ellenabad,268651,80,Darba Kalan,0.545,2,229187
+40,Fatehabad,329488,78,Fatehabad,0.419,3,300350
+48,Uklana (SC),284925,70,Barwala,0.334,4,188362
+35,Safidon,244460,50,Safidon,0.549,3,186538
+24,Panipat Rural,356570,19,Naultha,0.446,4,633950
+26,Israna (SC),218034,19,Naultha,0.604,2,633950
+27,Samalkha,314197,18,Sambhalka,0.822,1,278567
+47,Adampur,232478,73,Bhattu Kalan,0.474,3,279890
+36,Jind,205477,48,Jind,0.576,3,303299
+49,Narnaund,303513,71,Narnaund,0.63,2,249041
+51,Barwala,209728,75,Ghirai,0.586,3,253807
+25,Panipat City,273122,19,Naultha,0.803,2,633950
+34,Julana,306179,49,Julana,0.665,2,197210
+33,Baroda,282595,38,Baroda,0.529,2,152548
+53,Nalwa,193247,79,Adampur,0.641,2,217861
+50,Hansi,231645,75,Ghirai,0.433,3,253807
+52,Hisar,288538,74,Hissar,1.0,1,433633
+32,Gohana,212159,39,Gohana,0.422,3,244992
+28,Ganaur,244096,40,Kailana,0.797,2,292527
+61,Garhi Sampla-Kilo,344055,29,Kiloi,0.534,2,280956
+59,Bawani Khera (SC),286923,69,Bawani Khera,0.387,3,224546
+60,Meham,261498,31,Meham,0.628,2,180237
+29,Rai,306416,42,Rai,0.849,2,287823
+54,Loharu,269706,68,Loharu,0.67,2,254946
+31,Sonipat,223780,41,Sonepat,0.877,2,284341
+30,Kharkhauda (SC),198284,43,Rohat,0.691,2,176957
+58,Tosham,334733,67,Tosham,0.814,2,290653
+63,Kalanaur (SC),267223,32,Kalanaur,0.583,2,196704
+62,Rohtak,205094,30,Rohtak,0.807,2,248370
+64,Bahadurgarh,253291,37,Bahadurgarh,0.729,2,272331
+67,Beri,259889,33,Beri,0.444,4,145962
+57,Bhiwani,252235,66,Bhiwani,0.588,2,301448
+56,Dadri,259213,64,Dadri,0.462,2,185141
+66,Jhajjar (SC),192263,34,Salhawas,0.467,3,240573
+65,Badli,262671,35,Jhajjar,0.564,3,247487
+55,Badhra,210455,63,Badhra,0.816,1,263033
+76,Badshahpur,468426,61,Gurgaon,0.459,3,968186
+75,Pataudi (SC),319489,62,Pataudi,0.691,2,310354
+90,Tigaon,429282,52,Mewla Maharajpur,0.742,2,1582530
+77,Gurgaon,538938,61,Gurgaon,0.897,1,968186
+69,Mahendragarh,276633,88,Mahendragarh,0.311,4,142043
+87,Badkhal,386681,52,Mewla Maharajpur,0.32,1,1582530
+68,Ateli,231730,87,Jatusana,0.519,2,340730
+73,Kosli,310649,87,Jatusana,0.467,3,340730
+78,Sohna,367892,60,Sohna,0.553,2,325031
+89,Faridabad,173852,52,Mewla Maharajpur,1.0,1,1582530
+86,Faridabad NIT,155839,52,Mewla Maharajpur,0.544,2,1582530
+85,Prithla,427509,53,Ballabgarh,0.535,3,191049
+88,Ballabhgarh,282028,52,Mewla Maharajpur,0.759,2,1582530
+74,Rewari,301080,86,Rewari,0.644,3,321288
+72,Bawal (SC),286131,85,Bawal,0.628,2,196309
+82,Hathin,382305,59,Taoru,0.445,5,460656
+84,Palwal,376070,54,Palwal,0.496,3,344715
+79,Nuh,249033,59,Taoru,0.437,3,460656
+70,Narnaul,201217,89,Ateli,0.355,3,185196
+71,Nangal Chaudhry,214327,90,Narnaul,0.635,2,310750
+83,Hodal (SC),269490,56,Hathin,0.505,2,201325
+80,Ferozepur Jhirka,335935,57,Ferozepur Jhirka,0.462,2,473689
+81,Punahana,302765,57,Ferozepur Jhirka,0.805,2,473689

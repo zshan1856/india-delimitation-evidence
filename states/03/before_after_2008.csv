@@ -1,0 +1,118 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+1,Sujanpur,199203,10,Pathankot,0.525,2,275448
+2,Bhoa (SC),249201,9,Narot Mehra,0.544,2,200552
+3,Pathankot,229317,11,Sujanpur,0.374,2,289074
+5,Dina Nagar (SC),235793,8,Dina Nagar,0.626,3,333162
+10,Dera Baba Nanak,284726,6,Dhariwal,0.338,3,145607
+4,Gurdaspur,290387,8,Dina Nagar,0.472,3,333162
+39,Mukerian,245343,52,Mukerian,0.674,1,318825
+11,Ajnala,213568,20,Ajnala,0.643,2,254647
+9,Fatehgarh Churian,260265,1,Fatehgarh,0.282,4,201784
+6,Qadian,127336,5,Kahnuwan,0.616,2,208829
+40,Dasuya,221902,51,Dasuya,0.606,2,177068
+12,Raja Sansi,226196,21,Raja Sansi,0.523,2,159823
+13,Majitha,214776,13,Majitha,0.608,2,191204
+7,Batala,212385,3,Qadian,0.411,3,210720
+41,Urmar,214712,50,Garhdiwala,0.666,2,269866
+8,Sri Hargobindpur (S,180146,4,Srihargobindpur,0.76,2,183155
+42,Sham Chaurasi (SC),225462,50,Garhdiwala,0.475,3,269866
+20,Attari (SC),341135,14,Verka,0.232,5,658184
+16,Amritsar West (SC),254039,16,Amritsar North,0.476,3,309183
+14,Jandiala (SC),250992,14,Verka,0.413,3,658184
+18,Amritsar East,233018,14,Verka,0.881,1,658184
+15,Amritsar North,222575,14,Verka,0.905,1,658184
+43,Hoshiarpur,235366,47,Hoshiarpur,0.572,2,216719
+17,Amritsar Central,181216,16,Amritsar North,0.568,2,309183
+25,Baba Bakala (SC),350852,24,Khadoor Sahib,0.376,2,122521
+26,Bholath,182884,40,Bholath,0.683,1,145325
+19,Amritsar South,211269,18,Amritsar Central,0.82,2,427137
+38,Adampur (SC),196237,28,Adampur,0.67,2,210309
+21,Tarn Taran,236147,23,Tarn Taran,0.45,3,306364
+33,Kartarpur (SC),582744,33,Kartarpur,0.531,2,575193
+24,Khadoor Sahib,267941,23,Tarn Taran,0.444,3,306364
+44,Chabbewal (SC),218363,47,Hoshiarpur,0.27,4,216719
+22,Khem Karan,267949,27,Valtoha,0.661,2,177978
+27,Kapurthala,209673,41,Kapurthala,0.86,2,237542
+28,Sultanpur Lodhi,203518,42,Sultanpur,0.855,2,215301
+49,Anandpur Sahib,232737,65,Nangal,0.324,3,175179
+23,Patti,165396,26,Patti,0.579,4,174268
+36,Jalandhar North,295761,33,Kartarpur,0.585,2,575193
+45,Garhshankar,213042,45,Garhshankar,0.534,2,179674
+29,Phagwara (SC),243957,43,Phagwara,0.757,2,255179
+35,Jalandhar Central,107356,29,Jullundur Cantonment,0.863,2,171926
+34,Jalandhar West (SC),157114,30,Jullundur North,0.966,1,414179
+37,Jalandhar Cantt.,122806,29,Jullundur Cantonment,0.363,4,171926
+46,Banga (SC),211384,37,Banga,0.494,4,251028
+31,Nakodar,232396,36,Nur Mahal,0.373,3,119126
+50,Rupnagar,239646,66,Anandpur Sahib - Ropar,0.458,3,178006
+32,Shahkot,225743,34,Lohian,0.613,2,201111
+48,Balachaur,197302,44,Balachaur,0.78,2,208381
+47,Nawan Shahr,212412,38,Nawan Shahr,0.546,3,168487
+30,Phillaur (SC),259961,37,Banga,0.483,3,251028
+75,Zira,250595,97,Zira,0.873,1,301281
+76,Firozpur City,234203,95,Firozepur,0.778,1,206343
+77,Firozpur Rural (SC),292714,96,Firozepur Cantonment,0.573,3,237964
+66,Gill (SC),410643,55,Dakha,0.396,3,405951
+59,Sahnewal,278556,62,Kum Kalan,0.593,3,275165
+70,Jagraon (SC),239152,53,Jagraon,0.516,3,142944
+58,Samrala,214422,62,Kum Kalan,0.535,2,275165
+68,Dakha,250508,55,Dakha,0.702,2,405951
+51,Chamkaur Sahib (SC),237277,67,Chamkaur Sahib,0.547,3,312985
+65,Ludhiana North,207978,57,Ludhiana North,0.988,1,666563
+60,Ludhiana East,314104,59,Ludhiana East,0.614,2,854085
+63,Ludhiana Central,202101,59,Ludhiana East,0.721,2,854085
+73,Moga,270938,100,Bagha Purana,0.713,3,310759
+64,Ludhiana West,217752,58,Ludhiana West,0.741,3,211774
+78,Guru Har Sahai,231146,94,Guru Har Sahai,0.939,1,310975
+52,Kharar,285555,68,Morinda,0.606,2,315134
+62,Atam Nagar,223973,59,Ludhiana East,0.767,2,854085
+61,Ludhiana South,300748,59,Ludhiana East,0.834,2,854085
+74,Dharamkot,266398,98,Dharamkot,0.686,2,194189
+71,Nihal Singhwala (SC,255987,101,Nihal Singh Wala,0.544,2,157064
+87,Faridkot,206877,104,Faridkot,0.886,1,274073
+67,Payal (SC),216140,61,Payal,0.711,2,172809
+69,Raikot (SC),207093,54,Raikot,0.444,2,147407
+72,Bhagha Purana,250460,100,Bagha Purana,0.564,2,310759
+88,Kotkapura,217157,104,Faridkot,0.418,3,274073
+57,Khanna,206477,64,Khanna,0.577,2,258552
+53,S.A.S.Nagar,306221,69,Kharar,0.734,1,462165
+54,Bassi Pathana (SC),188575,79,Sirhind,0.308,4,266087
+89,Jaitu (SC),185337,103,Kot Kapura,0.67,2,227495
+86,Muktsar,249697,105,Muktsar,0.839,1,298542
+79,Jalalabad,276540,93,Jalalabad,0.569,3,275386
+106,Amargarh,225645,80,Dhuri,0.409,3,186859
+55,Fatehgarh Sahib,205640,79,Sirhind,0.727,2,266087
+56,Amloh,221263,78,Amloh,0.552,3,190513
+112,Dera Bassi,310959,70,Banur,0.742,1,349965
+105,Malerkotla,185032,82,Sherpur,0.491,2,199112
+80,Fazilka,233359,92,Fazilka,0.568,2,227386
+104,Mehal Kalan (SC),209552,84,Bhadaur,0.36,3,163064
+90,Rampura Phul,184318,113,Rampura Phul,0.741,1,184048
+111,Rajpura,256725,71,Rajpura,0.592,3,274690
+85,Malout (SC),226182,107,Malout,0.428,3,172211
+84,Gidderbaha,204387,106,Giddar Baha,0.842,1,228429
+102,Bhadaur (SC),194328,85,Dhanaula,0.54,2,221113
+109,Nabha (SC),232654,77,Nabha,0.689,2,244479
+113,Ghanaur,181898,72,Ghanaur,0.597,2,355263
+107,Dhuri,197462,82,Sherpur,0.493,2,199112
+110,Patiala Rural,501559,77,Nabha,0.32,4,244479
+103,Barnala,258063,83,Barnala,0.638,3,282926
+91,Bhucho Mandi (SC),288808,112,Nathana,0.848,1,402592
+114,Sanour,252575,73,Dakala,0.584,2,185972
+83,Lambi,234508,108,Lambi,0.819,2,199845
+82,Balluana (SC),298719,90,Balluana,0.504,3,202430
+116,Samana,231765,75,Samana,0.648,2,292207
+108,Sangrur,229735,86,Sangrur,0.476,3,232829
+95,Maur,248970,114,Joga,0.537,2,283662
+93,Bathinda Rural (SC),213835,111,Bhatinda,0.447,3,284375
+115,Patiala,49985,75,Samana,0.519,2,292207
+92,Bathinda Urban,250089,111,Bhatinda,0.726,2,284375
+101,Sunam,250851,88,Sunam,0.406,3,275444
+81,Abohar,190449,91,Abohar,0.95,1,261831
+96,Mansa,245731,114,Joga,0.598,3,283662
+100,Dirba (SC),238535,88,Sunam,0.512,2,275444
+117,Shutrana (SC),247800,74,Shutrana,0.885,1,273267
+94,Talwandi Sabo,214116,109,Talwandi Sabo,0.521,2,207065
+98,Budhlada (SC),239884,116,Budhlada,0.677,2,149728
+97,Sardulgarh,274730,117,Sardulgarh,0.684,2,198296
+99,Lehra,224250,89,Lehra,0.756,2,159220

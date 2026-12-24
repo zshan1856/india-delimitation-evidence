@@ -1,0 +1,225 @@
+seat,name,people_now,main_old_seat,main_old_seat_name,area_share_from_main_old_seat,old_seats_with_10pct_of_area,people_main_old_seat
+52,Aurad (SC),276641,1,Aurad,0.591,1,449113
+51,Bhalki,286192,2,Bhalki,0.469,2,459843
+50,Bidar,235809,1,Aurad,0.54,2,449113
+47,Basavakalyan,275884,6,Basavakalyan,0.425,2,239985
+49,Bidar South,299116,5,Humnabad,0.379,3,195278
+48,Homnabad,329945,3,Hulsoor,0.53,4,396647
+46,Aland,272135,9,Alland,0.433,2,172640
+43,Gulbarga Rural(SC),283891,8,Kamalapur,0.458,3,471827
+42,Chincholi (SC),258476,7,Chincholi,0.511,2,261553
+31,Nagthan (SC),275678,222,Ballolli,0.469,2,347820
+44,Gulbarga Dakshin,110838,12,Afzalpur,0.352,4,442361
+40,Chittapur (SC),312601,13,Chitapur,0.45,3,227082
+41,Sedam,272889,14,Sedam,0.453,2,279978
+45,Gulbarga Uttar,480375,10,Gulbarga,0.471,3,399030
+34,Afzalpur,277563,12,Afzalpur,0.486,3,442361
+32,Indi,287660,222,Ballolli,0.463,2,347820
+33,Sindgi,282404,223,Indi,0.56,3,276493
+35,Jevargi,301216,15,Jewargi,0.628,3,299971
+29,Babaleshwar,285243,220,Tikota,0.622,1,584416
+4,Kagwad,243898,209,Athani,0.255,2,429613
+3,Athani,285349,209,Athani,0.72,1,429613
+27,Devar Hippargi,247296,224,Sindgi,0.623,2,217886
+30,Bijapur City,277856,220,Tikota,0.857,2,584416
+39,Gurmitkal,281478,16,Gurmitkal,0.496,3,269623
+37,Shahapur,281227,18,Shahapur,0.507,2,387595
+38,Yadgir,274854,17,Yadgir,0.497,3,199117
+21,Jamkhandi,254383,211,Bilgi,0.396,4,457577
+28,Basavana Bagevadi,252923,219,Basavana-Bagewadi,0.677,2,292957
+1,Nippani,274792,205,Sadalga,0.25,2,405401
+5,Kudachi (SC),244084,207,Raibag,0.525,2,317083
+2,Chikkodi-Sadalga,220424,205,Sadalga,0.499,2,405401
+6,Raybag (SC),289849,207,Raibag,0.371,4,317083
+20,Terdal,277721,210,Jamkhandi,0.487,2,307633
+36,Shorapur (ST),334174,19,Shorapur,0.573,2,281457
+26,Muddebihal,260406,218,Huvin-Hippargi,0.495,2,252440
+22,Bilgi,316620,211,Bilgi,0.469,3,457577
+56,Devadurga (ST),281817,20,Deodurg,0.623,3,274481
+19,Mudhol (SC),263347,212,Mudhol,0.519,3,178700
+8,Arabhavi,307376,201,Arabhavi,0.414,3,303818
+7,Hukkeri,250621,206,Chikkodi,0.405,3,236308
+53,Raichur Rural (ST),285225,22,Kalmala,0.444,2,364439
+9,Gokak,305998,201,Arabhavi,0.4,3,303818
+24,Bagalkot,239889,213,Bagalkot,0.428,4,159076
+57,Lingsugur (SC),283871,24,Lingsugur,0.493,3,291679
+10,Yemkanmardi (ST),278679,203,Sankeshwar,0.387,2,134488
+25,Hungund,264340,216,Hungund,0.485,3,232645
+54,Raichur,253442,21,Raichur,0.653,2,232551
+18,Ramdurg,256902,192,Ramdurg,0.645,3,283012
+17,Saundatti Yellamma,243474,193,Parasgad,0.579,3,254465
+55,Manvi (ST),278348,23,Manvi,0.358,3,226625
+23,Badami,283126,214,Badami,0.432,3,204422
+59,Maski (ST),260322,24,Lingsugur,0.505,3,291679
+16,Bailhongal,245038,194,Bailhongal,0.609,3,282554
+15,Kittur,241121,195,Kittur,0.54,3,210176
+13,Belgaum Rural,323222,199,Bagewadi,0.462,2,721236
+60,Kushtagi,286318,26,Kushtagi,0.491,4,308548
+11,Belgaum Uttar,331065,199,Bagewadi,0.946,1,721236
+12,Belgaum Dakshin,172026,198,Uchagaon,0.786,2,196924
+58,Sindhanur,285280,25,Sindhnoor,0.779,2,427131
+68,Nargund,276023,190,Naragund,0.436,4,161820
+14,Khanapur,269265,196,Khanapur,0.581,1,161803
+67,Ron,278498,189,Ron,0.38,3,172999
+92,Siruguppa (ST),270158,31,Siruguppa,0.627,2,724350
+63,Yelburga,271103,27,Yelburga,0.664,3,269170
+69,Navalgund,265110,191,Navalgund,0.566,3,221886
+71,Dharwad,221238,174,Dharwad Rural,0.333,4,403816
+61,Kanakagiri (SC),277154,28,Kanakagiri,0.78,2,326768
+76,Haliyal,217740,172,Karwar,0.5,3,220162
+62,Gangawati,256069,29,Gangavathi,0.391,4,456823
+75,Kalghatgi,258778,178,Kalghatgi,0.337,3,131630
+66,Gadag,239687,188,Gadag,0.845,1,319667
+74,Hubli-Dharwad- West,281252,174,Dharwad Rural,0.536,2,403816
+73,Hubli-Dharwad-Central,280566,175,Dharwad,0.539,3,436354
+91,Kampli (ST),274259,31,Siruguppa,0.471,4,724350
+64,Koppal,301152,30,Koppal,0.648,2,365245
+72,Hubli-Dharwad-East(SC),286643,176,Hubli,0.966,1,381098
+70,Kundgol,263521,179,Kundgol,0.427,4,228968
+90,Vijayanagara,300939,34,Hospet,0.461,2,123247
+65,Shirahatti (SC),268909,186,Shirhatti,0.487,2,219208
+93,Bellary (ST),292350,33,Bellary,0.567,2,149035
+95,Sandur (ST),289662,35,Sandur,0.717,2,313425
+89,Hagaribommanahalli(SC),276974,36,Kudligi,0.659,2,302064
+81,Yellapur,233447,173,Haliyal,0.558,2,269864
+83,Shiggaon,277168,180,Shiggaon,0.463,2,331296
+94,Bellary City,278419,31,Siruguppa,0.815,2,724350
+88,Hadagalli (SC),227178,38,Hadagalli,0.357,4,237816
+77,Karwar,264476,172,Karwar,0.432,2,220162
+84,Haveri (SC),270334,186,Shirhatti,0.345,3,219208
+97,Molakalmuru (ST),297108,46,Molakalmuru,0.637,2,286640
+96,Kudligi (ST),246584,37,Kottur,0.594,3,238380
+82,Hangal,254731,181,Hanagal,0.569,3,238908
+104,Harapanahalli,248935,38,Hadagalli,0.5,2,237816
+85,Byadgi,273768,185,Haveri,0.45,3,235978
+80,Sirsi,237038,171,Ankola,0.482,3,309596
+87,Ranibennur,276481,183,Ranibennur,0.646,2,344210
+103,Jagalur (ST),226718,45,Jagalur,0.522,4,261186
+116,Sorab,232304,166,Sorab,0.565,3,179475
+78,Kumta,219165,170,Kumta,0.523,2,215945
+105,Harihar,261180,40,Harihar,0.499,3,227846
+86,Hirekerur,238758,182,Hirekerur,0.599,2,209169
+106,Davanagere North,172793,39,Harapanahalli,0.522,3,269397
+115,Shikaripura,236451,167,Shikaripur,0.66,3,205145
+108,Mayakonda (SC),250784,41,Davangere,0.26,5,479665
+107,Davanagere South,321827,41,Davangere,0.845,2,479665
+102,Holalkere (SC),284206,49,Holalkere,0.52,3,192655
+79,Bhatkal,262393,169,Bhatkal,0.692,2,242134
+98,Challakere (ST),253449,47,Challakere,0.643,3,220553
+110,Honnali,234338,161,Honnali,0.552,4,243439
+117,Sagar,240272,165,Sagar,0.691,2,193572
+99,Chitradurga,301300,43,Bharamasagara,0.474,3,334095
+137,Pavagada (SC),245520,51,Pavagada,0.665,1,253923
+109,Channagiri,226718,158,Channagiri,0.471,3,175796
+100,Hiriyur,283598,48,Hiriyur,0.477,3,163617
+111,Shimoga Rural (SC),299077,164,Hosanagar,0.45,3,529259
+136,Sira,268148,52,Sira,0.638,3,221994
+118,Byndoor,258252,149,Baindur,0.67,2,286040
+114,Tirthahalli,236628,163,Tirthahalli,0.591,2,170086
+113,Shimoga,248779,164,Hosanagar,0.992,1,529259
+101,Hosadurga,234308,50,Hosadurga,0.817,2,250156
+112,Bhadravati,255959,159,Holehonnur,0.514,3,209052
+126,Tarikere,222571,157,Tarikere,0.583,3,177203
+140,Bagepalli,237036,67,Bagepalli,0.515,2,232365
+138,Madhugiri,237245,55,Madhugiri,0.478,2,251204
+123,Sringeri,203978,152,Sringeri,0.713,2,182405
+128,Chiknayakanhalli,258475,53,Kallambella,0.399,2,186207
+127,Kadur,244165,156,Kadur,0.574,3,164097
+139,Gauribidanur,247437,64,Gowribidanur,0.481,2,217255
+119,Kundapura,231530,148,Coondapur,0.753,2,164112
+134,Koratagere (SC),242123,56,Koratagere,0.396,3,202227
+141,Chikkaballapur,252362,65,Chikballapur,0.726,2,275477
+142,Sidlaghatta,247463,66,Sidlaghatta,0.703,2,247786
+143,Chintamani,261044,68,Chintamani,0.578,2,206426
+120,Udupi,253613,147,Brahmavar,0.637,2,284550
+125,Chikmagalur,258621,155,Birur,0.495,2,215811
+122,Karkal,215660,150,Karkal,0.71,1,208736
+135,Gubbi,217527,60,Gubbi,0.399,3,188853
+194,Arsikere,262722,130,Arsikere,0.621,3,192586
+144,Srinivaspur,264451,69,Srinivasapur,0.668,1,217686
+133,Tumkur Rural,499002,58,Kunigal,0.374,3,219124
+121,Kapu,218848,147,Brahmavar,0.352,3,284550
+180,Doddaballapur,258537,97,Doddaballapur,0.779,1,289789
+124,Mudigere (SC),211162,153,Mudigere,0.576,3,142181
+129,Tiptur,224489,62,Tiptur,0.612,2,191900
+179,Devanahalli (SC),254134,98,Devanahalli,0.507,3,395074
+195,Belur,232019,129,Belur,0.588,3,181500
+132,Tumkur City,51801,57,Tumkur,1.0,1,400485
+181,Nelamangala (SC),248732,96,Nelamangala,0.486,2,339268
+130,Turuvekere,211911,61,Turuvekere,0.6,2,152902
+145,Mulbagal (SC),256141,70,Mulbagal,0.758,1,262095
+148,Kolar,298850,74,Vemgal,0.704,2,308669
+200,Belthangady,271711,140,Belthangady,0.781,2,273327
+196,Hassan,248948,131,Gandsi,0.517,3,190283
+201,Moodabidri,226742,151,Moodabidri,0.481,3,203057
+178,Hosakote,292554,99,Hosakote,0.825,1,893183
+150,Yelahanka,509973,96,Nelamangala,0.456,1,339268
+193,Shravanabelagola,241516,132,Sravanabelagola,0.88,1,254154
+197,Holenarasipur,262994,133,Holenarasipur,0.423,3,217873
+182,Magadi,280414,95,Magadi,0.63,2,220472
+152,Byatarayanapura,590691,98,Devanahalli,0.748,1,395074
+147,Bangarapet (SC),228640,72,Bethamangala,0.471,2,265870
+131,Kunigal,222643,59,Huliyurdurga,0.577,2,122580
+202,Mangalore City North,98262,141,Bantwal,0.338,3,186148
+203,Mangalore City South,495297,144,Surathkal,0.673,2,464871
+199,Sakleshpur (SC),252155,136,Sakleshpur,0.752,1,195081
+205,Bantval,262329,141,Bantwal,0.457,2,186148
+174,Mahadevapura,722917,90,Varthur,0.41,3,1200281
+149,Malur,243126,75,Malur,0.807,1,218456
+155,Dasarahalli,390439,82,Basavanagudi,0.462,3,682067
+191,Nagamangala,232539,101,Nagamangala,0.76,1,182565
+151,K.R.Pura,350899,99,Hosakote,0.608,2,893183
+146,Kolar Gold Field(SC),247198,72,Bethamangala,0.655,2,265870
+154,Rajarajeshwarinagar,697349,89,Uttarahalli,0.725,2,2169537
+153,Yeshvanthapura,417069,89,Uttarahalli,0.607,2,2169537
+160,Sarvagnanagar,376355,90,Varthur,0.526,3,1200281
+158,Hebbal,234494,84,Shanthinagar,0.81,2,1255972
+157,Malleshwaram,275899,78,Gandhinagar,0.599,3,314497
+159,Pulakeshinagar(SC),298535,84,Shanthinagar,0.844,2,1255972
+156,Mahalakshmi Layout,355117,82,Basavanagudi,0.674,2,682067
+204,Mangalore,237202,143,Ullal,0.414,3,100511
+162,Shivajinagar,167624,83,Jayanagar,0.556,2,1919981
+161,C.V. Raman Nagar(SC),339153,90,Varthur,0.707,2,1200281
+164,Gandhi Nagar,180074,83,Jayanagar,1.0,1,1919981
+165,Rajaji Nagar,171434,83,Jayanagar,0.861,2,1919981
+166,Govindraj Nagar,327111,89,Uttarahalli,0.884,2,2169537
+163,Shanti Nagar,288804,84,Shanthinagar,0.736,2,1255972
+167,Vijay Nagar,249623,89,Uttarahalli,0.857,2,2169537
+168,Chamrajpet,254867,83,Jayanagar,0.841,2,1919981
+207,Sullia (SC),248889,137,Sullia,0.7,2,193562
+169,Chickpet,229284,83,Jayanagar,1.0,1,1919981
+170,Basavanagudi,269566,83,Jayanagar,0.698,2,1919981
+172,B.T.M Layout,326685,84,Shanthinagar,0.588,3,1255972
+206,Puttur,246802,138,Puttur,0.709,2,227584
+171,Padmanaba Nagar,295392,83,Jayanagar,0.935,1,1919981
+173,Jayanagar,204900,83,Jayanagar,0.89,2,1919981
+177,Anekal (SC),432654,100,Anekal,0.837,1,540760
+175,Bommanahalli,261498,89,Uttarahalli,0.804,2,2169537
+176,Bangalore South,378178,100,Anekal,0.642,2,540760
+192,Krishnarajpet,261601,109,Krishnarajpet,0.748,2,218432
+208,Madikeri,255070,128,Somwarpet,0.65,2,237950
+198,Arkalgud,275464,134,Arkalgud,0.621,2,208447
+183,Ramanagaram,256605,91,Kanakapura,0.483,2,195812
+185,Channapatna,264964,93,Channapatna,0.68,3,229613
+187,Maddur,247937,102,Maddur,0.559,2,200597
+189,Mandya,228476,106,Keragodu,0.594,3,148487
+188,Melukote,245273,108,Pandavapura,0.646,2,229332
+211,Krishnarajanagara,247184,124,Krishnarajanagar,0.72,2,206282
+184,Kanakapura,255327,92,Sathanur,0.721,2,170177
+210,Piriyapatna,249394,125,Periyapatna,0.91,1,263234
+209,Virajpet,288817,126,Virajpet,0.519,2,164422
+190,Shrirangapattana,304695,107,Srirangapatna,0.623,3,227293
+186,Malavalli (SC),278954,104,Malavalli,0.736,2,205215
+215,Chamundeshwari,515013,117,Chamundeswari,0.836,1,779227
+212,Hunsur,296235,123,Hunsur,0.881,1,279030
+220,T.Narasipur (SC),252211,112,Bannur,0.583,2,168705
+217,Chamaraja,64437,117,Chamundeswari,0.847,1,779227
+219,Varuna,256230,113,T. Narasipur,0.423,3,258645
+218,Narasimharaja,164557,117,Chamundeswari,0.985,1,779227
+216,Krishnaraja,451859,115,Chamaraja,0.324,4,177274
+213,Heggadadevankote(ST),263710,122,Heggadadevanakote,0.925,1,253909
+221,Hanur,251664,110,Hanur,0.916,1,228996
+222,Kollegal (SC),256843,111,Kollegal,0.625,3,212710
+214,Nanjangud (SC),246872,118,Nanjangud,0.657,3,121988
+223,Chamarajanagar,254526,120,Chamarajanagar,0.835,2,268128
+224,Gundlupet,262810,121,Gundlupet,0.873,2,286336
