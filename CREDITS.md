@@ -8,3 +8,5 @@ Built on the work of:
 - **Raphael Susewind** (Bielefeld University), "Where to Vote" constituency boundaries 2014, CC BY-NC-SA 4.0: shapes for Bihar seats 199 to 202 only (`data/outlines/patches/`), via the release files collected by **ramSeraph** (https://github.com/ramSeraph/indian_admin_boundaries).
 - **Election Commission of India** and the **Delimitation Commission of India**: orders, papers and notifications.
 More are added per state as they are used.
+
+- **Election Commission of India**: Delimitation of Parliamentary and Assembly Constituencies Order, 2008 (consolidated), source of Table B (parliamentary constituencies) used in `data/pc_2008/`.
