@@ -66,3 +66,5 @@ Order unit lists came from PDF text and summaries and are not compared with the 
 
 - **Delhi seat sizes follow the grid by construction.** Delhi's town shapes overlap and do not match the Census rows, so all towns are pooled and split by the 1 km grid. The grid cross-check is therefore not an independent test for Delhi, and the seats that come out very small (Shahdara 51,000, Gandhi Nagar 54,000) may point to outline problems that were not checked. See `docs/GRID_CROSSCHECK.md`.
 - **Still more than 2 times from the grid:** Jharia (outline), Aizawl West-I (area split) and Chanapora in Srinagar (0.36, slipped after the fuller growth, not looked at). Pimpri (SC) and Bangalore South are about 0.6 of the grid.
+
+- **Past results are seat-level only.** Booth-level results re-counted inside new lines (the proposal's "electoral effect" layer) are not built: the polling-station dataset (Scientific Data 2025) links booths to villages for 2009 to 2019 national elections only, and Form 20 is scanned PDFs.

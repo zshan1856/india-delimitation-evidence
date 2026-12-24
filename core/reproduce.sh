@@ -19,6 +19,7 @@ python3 core/build_site_data.py
 python3 core/add_pcs_to_site.py
 python3 core/add_indicators_to_site.py
 python3 core/add_electors_to_site.py
+python3 core/add_results_to_site.py                               # past results per seat (data/results, committed; rebuilt by build_results.py when the elector inputs are present)
 python3 core/add_before_after_to_site.py
 python3 core/test_new_map_tool.py                                # the new-map tool must reproduce the published Bihar before/after row
 python3 core/check_outputs.py
