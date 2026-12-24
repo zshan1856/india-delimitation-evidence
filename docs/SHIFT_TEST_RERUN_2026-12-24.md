@@ -33,3 +33,9 @@ A bug found on the way: while adding the blend option, `core/estimate_seats.py` 
 ## Third re-run, with the town-growth step (24 Dec 2026, later)
 
 The shift tests were run again for the same 25 states after the grid town split gained the growth step (`docs/TOWN_GRID_TEST.md`, second step). No working range is below its new 90th percentile, so no range changed. The 90th percentile fell in several states (Delhi religion from 68 to 23 points, Punjab religion from 24 to 17, Puducherry unchanged at 87). The ranges that were raised on the second re-run stay. They are still placeholders: a range above the p90 can be too wide as well as too narrow, and the district-mix fallback test was not re-run. Andhra Pradesh, Telangana and Jammu and Kashmir were not re-run.
+
+## Fourth re-run (24 Dec, night): after pooling, container shapes and 95% growth
+
+All 25 earlier states plus Andhra Pradesh (run as the undivided state; Telangana shares the result) were re-run. Delhi used its one-pool setting. Jammu and Kashmir was not re-run. The 90th-percentile change is below the working range everywhere except Andhra Pradesh and Telangana SC/ST (p90 6.7 points against a range of 5); both ranges are now 8. The ranges are still placeholders, not confidence intervals. The test files `states/<code>/TEST_outline_shift_5km.csv` were replaced.
+
+Chanapora (Srinagar) is 0.36 of the grid with the current settings. Re-running Jammu and Kashmir with the container rule off puts the seven Srinagar seats between 0.63 and 1.6 of the grid, and with growth filled to 100% between 0.65 and 1.46, so the Srinagar split depends on method options within roughly a factor of two and is not settled. Nothing was changed for it.

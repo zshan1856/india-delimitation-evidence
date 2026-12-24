@@ -7,7 +7,7 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 6,Rampur Maniharan(SC),38.9,10.0,5.2,0.1,10.7
 7,Gangoh,31.7,2.6,2.5,0.0,2.7
 8,Kairana,46.8,2.9,1.0,0.0,3.1
-9,Thana Bhawan,33.0,4.8,3.1,0.0,5.2
+9,Thana Bhawan,33.0,4.8,3.1,0.0,5.1
 10,Shamli,40.7,4.1,1.5,0.0,4.5
 11,Budhana,40.0,2.6,1.4,0.0,2.4
 12,Charthawal,40.6,2.5,3.3,0.0,3.1
@@ -29,37 +29,37 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 28,Moradabad Nagar,54.6,0.5,4.3,0.0,0.8
 29,Kundarki,51.3,3.9,2.2,0.0,4.1
 30,Bilari,42.7,6.3,2.2,0.0,6.4
-31,Chandausi (SC),32.1,2.7,2.0,0.0,2.8
+31,Chandausi (SC),32.1,2.8,1.9,0.0,2.8
 32,Asmoli,39.0,6.4,2.0,0.0,6.4
 33,Sambhal,47.9,2.3,2.2,0.0,2.4
 34,Suar,61.3,1.6,1.4,0.0,2.3
 35,Chamraua,60.8,8.3,2.8,0.0,6.8
 36,Bilaspur,38.0,4.1,0.9,0.0,2.8
-37,Rampur,57.2,11.4,4.3,0.0,11.6
+37,Rampur,57.1,11.3,4.3,0.0,11.5
 38,Milak (SC),36.4,3.4,4.2,0.0,3.5
 39,Dhanaura (SC),39.4,3.4,2.2,0.0,3.3
 40,Naugawan Sadat,39.1,9.4,3.8,0.0,9.6
 41,Amroha,53.6,6.9,3.0,0.0,6.8
 42,Hasanpur,31.6,5.6,1.2,0.0,5.6
-43,Siwalkhas,32.3,3.0,2.7,0.1,4.1
+43,Siwalkhas,32.3,3.0,2.6,0.1,4.1
 44,Sardhana,33.1,1.5,2.0,0.1,2.0
 45,Hastinapur (SC),32.2,0.8,3.1,0.1,0.7
-46,Kithore,31.4,2.6,1.5,0.1,3.1
-47,Meerut Cantt.,37.6,1.4,4.8,0.0,1.8
+46,Kithore,31.3,2.7,1.5,0.1,3.1
+47,Meerut Cantt.,37.6,1.4,4.7,0.0,1.8
 48,Meerut,37.7,5.3,1.3,0.2,7.3
-49,Meerut South,36.2,7.0,2.9,0.2,8.1
+49,Meerut South,36.2,7.0,3.1,0.2,8.1
 50,Chhaprauli,28.5,4.5,0.9,0.0,4.5
 51,Baraut,28.4,0.8,0.4,0.0,1.3
 52,Baghpat,27.9,0.8,1.5,0.1,1.0
-53,Loni,24.1,1.2,0.5,0.1,1.1
-54,Muradnagar,26.7,3.1,2.1,0.1,2.5
-55,Sahibabad,21.8,3.8,1.3,0.1,3.3
-56,Ghaziabad,21.5,3.7,1.6,0.0,3.6
+53,Loni,24.1,1.3,0.5,0.1,1.1
+54,Muradnagar,26.4,2.8,2.0,0.1,2.2
+55,Sahibabad,21.8,3.1,1.2,0.1,2.7
+56,Ghaziabad,21.5,3.4,1.4,0.0,3.3
 57,Modi Nagar,25.2,1.8,1.8,0.0,1.8
-58,Dholana,26.8,4.6,3.9,0.1,4.1
+58,Dholana,26.8,4.5,3.9,0.1,4.3
 59,Hapur (SC),26.3,2.8,4.2,0.0,2.0
 60,Garhmukteshwar,33.1,2.5,1.4,0.0,2.6
-61,Noida,16.4,2.6,1.9,0.0,2.2
+61,Noida,16.6,2.5,2.0,0.0,2.1
 62,Dadri,12.9,1.6,1.6,0.1,1.4
 63,Jewar,14.5,0.8,1.8,0.0,1.0
 64,Sikandrabad,25.8,3.7,2.0,0.0,3.6
@@ -80,15 +80,15 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 79,Sadabad,8.4,1.7,1.6,0.0,1.8
 80,Sikandra Rao,8.6,2.1,1.8,0.0,2.2
 81,Chhata,11.9,1.1,1.5,0.0,1.1
-82,Mant,7.5,2.2,2.1,0.0,2.4
-83,Goverdhan,9.0,2.6,2.4,0.0,2.9
-84,Mathura,12.0,8.8,5.9,0.1,9.0
-85,Baldev (SC),4.3,3.4,3.3,0.1,3.6
-86,Etmadpur,9.5,3.8,1.6,0.2,4.6
-87,Agra Cantt. (SC),15.9,5.0,11.4,0.2,6.2
-88,Agra South,16.0,1.5,5.1,0.1,1.8
+82,Mant,7.5,2.3,2.1,0.0,2.4
+83,Goverdhan,9.0,2.6,2.4,0.0,2.8
+84,Mathura,12.0,8.8,6.0,0.1,9.0
+85,Baldev (SC),4.3,3.4,3.3,0.1,3.5
+86,Etmadpur,9.4,3.8,1.6,0.2,4.7
+87,Agra Cantt. (SC),15.9,5.1,11.6,0.2,6.3
+88,Agra South,16.0,1.5,4.4,0.1,1.9
 89,Agra North,15.8,10.6,5.2,0.4,13.1
-90,Agra Rural (SC),6.4,5.9,5.7,0.2,7.3
+90,Agra Rural (SC),6.4,6.0,5.7,0.2,7.4
 91,Fatehpur Sikri,6.6,0.2,1.4,0.0,0.3
 92,Kheragarh,5.4,0.4,0.8,0.1,0.6
 93,Fatehabad,4.1,1.2,1.5,0.0,1.3
@@ -97,8 +97,8 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 96,Jasrana,4.7,6.1,2.8,0.1,6.9
 97,Firozabad,28.7,17.5,5.0,0.3,19.9
 98,Shikohabad,14.5,4.4,1.4,0.1,5.0
-99,Sirsaganj,6.0,1.0,1.5,0.0,1.1
-100,Kasganj,15.8,4.3,1.6,0.0,4.3
+99,Sirsaganj,6.0,1.5,1.5,0.0,1.7
+100,Kasganj,15.8,4.4,1.6,0.0,4.4
 101,Amanpur,12.1,4.3,1.9,0.0,4.4
 102,Patiyali,16.0,4.6,1.9,0.0,4.6
 103,Aliganj,8.7,2.1,1.5,0.0,2.1
@@ -110,31 +110,31 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 109,Kishani (SC),4.2,2.4,1.9,0.0,2.6
 110,Karhal,4.9,0.9,0.6,0.0,1.0
 111,Gunnaur,12.7,2.4,2.0,0.0,2.4
-112,Bisauli (SC),21.4,3.4,1.9,0.0,3.4
-113,Sahaswan,23.4,3.8,2.2,0.0,3.8
+112,Bisauli (SC),21.4,3.3,1.9,0.0,3.5
+113,Sahaswan,23.4,3.7,2.2,0.0,3.7
 114,Bilsi,24.2,3.9,2.5,0.0,3.9
 115,Badaun,27.8,8.4,2.7,0.0,8.2
 116,Shekhupur,25.5,4.4,0.6,0.0,4.2
 117,Dataganj,15.4,1.9,1.0,0.0,1.8
 118,Baheri,38.5,2.5,4.0,0.0,2.6
-119,Meerganj,30.8,7.5,2.5,0.1,7.7
-120,Bhojipura,40.3,3.0,1.0,0.1,3.1
+119,Meerganj,30.8,7.4,2.4,0.1,7.6
+120,Bhojipura,40.1,3.1,1.0,0.1,3.3
 121,Nawabganj,32.5,2.5,2.0,0.0,2.4
-122,Faridpur (SC),24.6,3.9,2.0,0.0,3.7
-123,Bithari Chainpur,32.4,7.9,1.4,0.1,8.1
+122,Faridpur (SC),24.6,4.1,2.1,0.0,3.8
+123,Bithari Chainpur,33.1,8.6,1.3,0.1,8.9
 124,Bareilly,46.9,2.2,0.9,0.1,2.5
-125,Bareilly Cantt.,46.4,3.7,7.2,0.2,4.3
+125,Bareilly Cantt.,46.6,3.2,6.0,0.1,3.7
 126,Aonla,21.5,3.7,2.7,0.0,3.6
 127,Pilibhit,27.0,5.2,2.4,0.0,4.7
 128,Barkhera,27.1,4.6,3.9,0.0,3.4
 129,Puranpur (SC),24.5,1.1,1.1,0.1,1.2
 130,Bisalpur,18.6,0.7,1.5,0.0,0.9
-131,Katra,14.2,2.8,1.7,0.0,2.8
+131,Katra,14.2,2.8,1.7,0.0,2.9
 132,Jalalabad,12.8,2.2,1.5,0.0,2.1
-133,Tilhar,16.3,2.1,4.3,0.0,1.7
+133,Tilhar,16.1,2.5,4.2,0.0,1.9
 134,Powayan (SC),16.8,0.9,1.9,0.0,0.8
-135,Shahjahanpur,30.9,5.1,2.4,0.1,4.4
-136,Dadraul,18.0,4.3,1.7,0.0,4.3
+135,Shahjahanpur,32.5,5.5,2.7,0.0,5.0
+136,Dadraul,14.6,7.1,2.7,0.0,7.1
 137,Palia,15.8,1.0,2.2,2.5,1.0
 138,Nighasan,19.9,0.5,1.3,1.1,0.5
 139,Gola Gokrannath,21.6,0.5,2.1,0.1,0.8
@@ -150,7 +150,7 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 149,Biswan,24.9,1.7,2.3,0.0,1.6
 150,Sevata,23.3,0.5,3.6,0.1,0.5
 151,Mahmoodabad,24.2,2.2,3.1,0.1,2.3
-152,Sidhauli (SC),14.9,1.2,2.2,0.0,1.3
+152,Sidhauli (SC),14.9,1.3,2.3,0.0,1.3
 153,Misrikh (SC),10.2,2.9,2.9,0.0,2.9
 154,Sawaijpur,7.6,2.5,1.0,0.0,2.5
 155,Shahabad,17.8,1.4,3.7,0.0,1.6
@@ -163,25 +163,25 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 162,Bangermau,15.7,1.3,2.6,0.0,1.4
 163,Safipur (SC),13.0,1.5,2.1,0.0,1.4
 164,Mohan (SC),10.4,1.0,0.6,0.2,1.0
-165,Unnao,17.1,2.9,3.7,0.0,3.0
-166,Bhagwantnagar,6.2,6.7,8.2,0.0,7.4
-167,Purwa,7.6,0.3,0.9,0.1,0.3
-168,Malihabad (SC),17.5,4.7,12.5,0.1,5.3
-169,Bakshi Kaa Talab,19.3,4.4,7.1,0.1,4.8
-170,Sarojini Nagar,15.0,7.4,16.3,0.1,8.1
-171,Lucknow West,26.3,5.0,9.6,0.0,5.6
-172,Lucknow North,26.3,3.8,4.8,0.1,4.2
-173,Lucknow East,26.4,1.6,1.2,0.0,1.7
-174,Lucknow Central,26.4,1.1,3.8,0.1,1.2
-175,Lucknow Cantt.,26.4,6.0,9.1,0.1,6.6
-176,Mohanlalganj (SC),9.6,2.2,2.4,0.1,2.2
-177,Bachhrawan (SC),8.3,2.6,2.2,0.0,2.6
+165,Unnao,17.2,3.0,3.9,0.0,3.1
+166,Bhagwantnagar,6.2,6.7,8.1,0.0,7.4
+167,Purwa,7.6,0.4,0.9,0.1,0.4
+168,Malihabad (SC),15.5,6.3,16.5,0.1,7.1
+169,Bakshi Kaa Talab,17.3,5.9,9.6,0.1,6.5
+170,Sarojini Nagar,20.9,8.1,14.3,0.1,8.8
+171,Lucknow West,26.3,9.5,17.9,0.1,10.5
+172,Lucknow North,26.3,7.1,8.8,0.1,7.8
+173,Lucknow East,26.4,1.9,1.7,0.0,2.0
+174,Lucknow Central,26.4,1.3,0.4,0.0,1.4
+175,Lucknow Cantt.,26.4,2.9,3.8,0.0,3.1
+176,Mohanlalganj (SC),9.6,1.7,1.6,0.1,1.7
+177,Bachhrawan (SC),8.3,2.6,2.3,0.0,2.6
 178,Tiloi,24.2,3.6,1.5,0.0,3.7
-179,Harchandpur,6.0,4.0,1.7,0.1,4.1
-180,Rae Bareli,15.6,0.4,2.0,0.1,0.4
+179,Harchandpur,6.0,4.2,1.8,0.1,4.4
+180,Rae Bareli,15.6,0.5,2.1,0.1,0.5
 181,Salon (SC),15.0,1.6,1.3,0.0,1.7
-182,Sareni,7.2,0.9,0.8,0.1,0.9
-183,Unchahar,6.9,2.1,1.8,0.0,2.0
+182,Sareni,7.2,0.9,0.9,0.1,0.9
+183,Unchahar,7.0,2.0,1.8,0.0,1.9
 184,Jagdishpur (SC),25.5,1.5,1.1,0.0,1.6
 185,Gauriganj,16.7,1.6,3.4,0.0,1.6
 186,Amethi,8.0,4.0,0.7,0.0,3.8
@@ -196,11 +196,11 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 195,Bhojpur,13.7,2.3,1.4,0.1,2.5
 196,Chhibramau,17.7,3.4,1.1,0.0,3.3
 197,Tirwa,11.2,2.7,2.0,0.0,2.8
-198,Kannauj (SC),20.1,1.0,1.4,0.0,0.9
+198,Kannauj (SC),20.1,0.9,1.4,0.0,0.9
 199,Jaswantnagar,4.4,0.3,1.4,0.0,0.4
 200,Etawah,11.8,1.7,1.9,0.0,1.8
 201,Bharthana (SC),5.3,0.5,1.2,0.0,0.6
-202,Bidhuna,6.6,0.5,1.5,0.0,0.5
+202,Bidhuna,6.7,0.4,1.4,0.0,0.4
 203,Dibiyapur,7.1,0.7,1.1,0.0,0.7
 204,Auraiya (SC),8.7,1.5,2.6,0.0,1.5
 205,Rasulabad (SC),8.4,0.5,0.5,0.1,0.5
@@ -208,20 +208,20 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 207,Sikandra,8.3,1.4,1.2,0.1,1.5
 208,Bhognipur,13.4,1.2,1.6,0.0,1.2
 209,Bilhaur (SC),9.0,1.1,1.6,0.0,1.1
-210,Bithoor,9.3,7.6,6.9,0.1,8.5
-211,Kalyanpur,20.4,9.8,4.9,0.0,11.0
-212,Govindnagar,20.5,2.1,2.0,0.0,2.3
-213,Sishamau,20.7,15.1,2.5,0.1,16.8
-214,Arya Nagar,21.3,15.6,12.6,0.1,17.1
-215,Kidwai Nagar,20.7,1.5,1.3,0.0,1.6
-216,Kanpur Cantt.,20.7,1.9,0.6,0.0,1.4
-217,Maharajpur,18.6,4.0,3.7,0.0,4.4
+210,Bithoor,9.2,7.7,6.9,0.1,8.5
+211,Kalyanpur,20.4,9.9,4.9,0.0,11.1
+212,Govindnagar,20.5,2.1,2.0,0.0,2.4
+213,Sishamau,20.7,15.1,2.4,0.1,16.8
+214,Arya Nagar,21.4,15.7,12.6,0.1,17.1
+215,Kidwai Nagar,20.7,1.5,1.4,0.0,1.7
+216,Kanpur Cantt.,20.7,1.7,0.8,0.0,1.2
+217,Maharajpur,18.5,4.0,3.8,0.0,4.5
 218,Ghatampur (SC),6.5,1.7,2.5,0.1,1.7
 219,Madhaugarh,8.5,0.6,0.6,0.0,0.6
 220,Kalpi,9.4,1.0,1.3,0.0,1.0
 221,Orai (SC),12.9,1.5,1.5,0.0,1.5
-222,Babina,7.4,1.3,0.6,0.2,1.4
-223,Jhansi Nagar,13.8,0.9,0.6,0.1,1.0
+222,Babina,6.7,1.7,0.7,0.2,1.9
+223,Jhansi Nagar,13.8,0.9,0.6,0.1,1.1
 224,Mauranipur (SC),4.9,0.3,0.9,0.0,0.4
 225,Garautha,5.2,0.4,0.5,0.0,0.5
 226,Lalitpur,3.6,2.0,1.1,1.5,3.5
@@ -237,10 +237,10 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 236,Chitrakoot,3.6,0.9,1.3,0.0,0.9
 237,Manikpur,3.4,1.2,1.9,0.0,1.2
 238,Jahanabad,10.5,1.3,1.2,0.0,1.3
-239,Bindki,11.2,3.6,2.1,0.1,3.7
-240,Fatehpur,17.5,2.4,2.5,0.0,2.5
-241,Ayah Shah,10.0,0.7,4.1,0.0,0.7
-242,Husainganj,13.3,1.7,1.3,0.0,1.6
+239,Bindki,11.5,3.2,1.8,0.1,3.3
+240,Fatehpur,17.4,2.4,2.4,0.0,2.4
+241,Ayah Shah,10.0,0.8,4.1,0.0,0.9
+242,Husainganj,13.3,1.7,1.3,0.0,1.7
 243,Khaga (SC),15.7,2.1,2.2,0.0,2.1
 244,Rampur Khas,12.6,0.4,3.7,0.1,0.3
 245,Babaganj (SC),10.3,0.5,1.1,0.0,0.5
@@ -251,35 +251,35 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 250,Raniganj,18.9,2.5,1.7,0.1,2.6
 251,Sirathu,16.7,1.3,3.2,0.0,1.3
 252,Manjhanpur (SC),10.5,1.1,3.3,0.0,1.2
-253,Chail,18.0,4.1,7.1,0.1,4.4
-254,Phaphamau,13.0,5.1,4.4,0.1,5.7
+253,Chail,18.0,4.1,6.9,0.1,4.4
+254,Phaphamau,13.0,5.1,4.7,0.1,5.7
 255,Soraon (SC),12.3,1.4,1.8,0.0,1.5
-256,Phulpur,13.4,5.3,5.1,0.2,6.0
+256,Phulpur,13.4,5.3,5.3,0.2,5.9
 257,Pratappur,11.9,0.7,0.9,0.0,0.7
 258,Handia,11.7,1.9,1.9,0.1,2.0
 259,Meja,8.3,0.5,2.8,0.0,0.5
 260,Karachhana,12.2,7.3,4.4,0.1,7.9
-261,Allahabad West,23.7,4.9,6.6,0.1,5.4
-262,Allahabad North,23.6,8.8,2.9,0.1,9.8
-263,Allahabad South,23.7,4.6,4.4,0.2,4.9
-264,Bara (SC),6.9,1.5,1.6,0.2,1.6
+261,Allahabad West,23.7,4.9,1.9,0.1,5.4
+262,Allahabad North,23.6,8.8,4.3,0.1,9.8
+263,Allahabad South,23.7,4.6,4.6,0.1,4.9
+264,Bara (SC),6.9,1.5,1.6,0.2,1.5
 265,Koraon (SC),6.4,0.4,2.7,0.1,0.4
 266,Kursi,25.3,2.0,3.6,0.0,2.0
 267,Ram Nagar,22.7,1.8,2.8,0.0,1.9
-268,Barabanki,29.5,2.6,1.2,0.0,2.5
+268,Barabanki,29.5,2.5,1.2,0.0,2.5
 269,Zaidpur (SC),22.7,2.5,3.5,0.0,2.4
 270,Dariyabad,20.4,1.2,2.7,0.1,1.2
 271,Rudauli,23.7,1.9,0.9,0.0,1.9
 272,Haidergarh (SC),14.7,2.5,1.1,0.1,2.5
 273,Milkipur (SC),10.8,3.5,1.1,0.0,3.6
-274,Bikapur,14.0,1.4,3.0,0.0,1.5
-275,Ayodhya,17.9,2.1,1.2,0.1,2.2
-276,Goshainganj,8.0,1.9,1.6,0.0,1.9
-277,Katehari,12.5,7.7,2.6,0.0,7.8
-278,Tanda,27.3,6.3,2.7,0.2,6.3
+274,Bikapur,14.1,1.5,3.1,0.0,1.5
+275,Ayodhya,17.8,2.1,1.2,0.1,2.2
+276,Goshainganj,8.1,1.8,1.6,0.0,1.9
+277,Katehari,12.7,7.3,2.4,0.0,7.3
+278,Tanda,27.3,6.3,2.6,0.2,6.4
 279,Alapur (SC),12.5,1.6,1.7,0.0,1.6
 280,Jalalpur,13.3,1.6,0.8,0.0,1.5
-281,Akbarpur,22.4,4.6,2.3,0.0,4.6
+281,Akbarpur,22.2,3.9,2.0,0.0,3.9
 282,Balha (SC),34.0,2.7,1.1,0.4,2.2
 283,Nanpara,36.8,2.4,0.7,0.0,2.4
 284,Matera,32.4,5.7,2.2,0.0,5.8
@@ -298,7 +298,7 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 297,Katra Bazar,21.2,2.5,1.5,0.0,2.5
 298,Colonelganj,19.8,3.0,1.7,0.0,3.1
 299,Tarabganj,10.8,5.4,2.0,0.0,5.6
-300,Mankapur (SC),15.4,1.6,0.5,0.0,1.5
+300,Mankapur (SC),15.5,1.5,0.5,0.0,1.5
 301,Gaura,19.6,5.1,1.9,0.1,5.1
 302,Shohratgarh,28.8,1.5,0.8,0.1,1.5
 303,Kapilvastu (SC),27.3,2.0,1.0,0.1,2.0
@@ -306,7 +306,7 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 305,Itwa,36.5,2.2,0.7,0.1,2.3
 306,Domariyaganj,31.8,3.6,0.6,0.1,3.8
 307,Harraiya,11.7,0.9,1.1,0.1,0.8
-308,Kaptanganj,12.7,1.2,1.2,0.0,1.4
+308,Kaptanganj,12.6,1.3,1.2,0.0,1.4
 309,Rudhauli,20.9,2.8,1.5,0.1,2.9
 310,Basti Sadar,16.1,2.9,1.1,0.0,2.9
 311,Mahadewa (SC),13.0,5.5,1.6,0.1,5.4
@@ -344,17 +344,17 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 343,Atrauliya,7.5,2.6,0.9,0.1,2.6
 344,Gopalpur,13.8,1.5,1.6,0.1,1.5
 345,Sagri,14.7,6.3,2.5,0.5,6.2
-346,Mubarakpur,21.7,5.5,3.1,0.1,5.5
-347,Azamgarh,20.0,4.1,3.4,0.2,4.1
+346,Mubarakpur,21.6,5.4,3.1,0.1,5.5
+347,Azamgarh,20.0,4.1,3.4,0.2,4.2
 348,Nizamabad,22.9,5.2,1.4,0.1,5.4
 349,Phoolpur-Pawai,17.8,2.6,1.3,0.1,2.6
 350,Didarganj,18.3,3.0,3.7,0.1,3.1
 351,Lalganj (SC),10.5,1.4,2.9,0.1,1.5
 352,Mehnagar (SC),10.1,1.6,1.1,0.2,1.5
 353,Madhuban,10.9,1.2,1.6,0.2,1.1
-354,Ghosi,17.6,8.3,1.8,0.3,8.2
-355,Muhammadabad-Gohna (SC),15.8,4.1,5.6,0.4,4.1
-356,Mau,30.1,10.6,2.6,0.3,10.6
+354,Ghosi,18.7,7.3,2.0,0.3,7.2
+355,Muhammadabad-Gohna (SC),15.8,4.1,5.8,0.4,4.2
+356,Mau,29.3,10.0,2.2,0.3,9.9
 357,Belthara Road (SC),8.0,0.7,0.9,0.2,0.6
 358,Rasara,5.8,0.8,0.9,0.4,0.8
 359,Sikanderpur,7.7,0.8,1.7,0.5,0.8
@@ -369,26 +369,26 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 368,Mungra Badshahpur,8.3,2.2,1.2,0.1,2.2
 369,Machhlishahr (SC),8.1,0.8,1.6,0.0,0.9
 370,Mariyahu,9.0,4.1,1.5,0.2,4.1
-371,Zafrabad,8.6,3.0,4.9,0.1,3.1
+371,Zafrabad,8.6,2.9,4.9,0.1,3.1
 372,Kerakat (SC),6.9,0.7,3.2,0.2,0.6
 373,Jakhanian,5.9,0.7,1.7,0.1,0.7
 374,Saidpur (SC),7.4,0.6,2.6,0.1,0.7
 375,Ghazipur,12.0,6.1,5.0,0.4,6.3
 376,Jangipur (SC),6.8,3.5,3.4,0.2,3.4
-377,Zahoorabad,8.8,3.3,1.8,0.2,3.2
+377,Zahoorabad,8.8,3.8,1.7,0.2,3.7
 378,Mohammadabad,11.0,2.2,2.3,0.4,2.2
 379,Zamania,17.4,1.0,1.1,0.1,0.9
-380,Mughalsarai,17.0,5.3,7.1,0.7,5.5
-381,Sakaldiha,7.6,3.7,1.6,0.5,3.8
+380,Mughalsarai,17.0,5.2,7.1,0.7,5.4
+381,Sakaldiha,7.6,3.8,1.6,0.5,3.9
 382,Saiyadraja,9.1,0.6,0.9,0.1,0.6
 383,Chakia (SC),10.1,0.9,2.4,0.8,0.8
 384,Pindra,6.9,0.5,3.1,0.1,0.4
-385,Ajagara (SC),6.2,1.5,2.3,0.2,1.6
-386,Shivpur,9.9,8.7,5.1,0.1,9.0
-387,Rohaniya,14.3,5.9,2.3,0.2,6.1
-388,Varanasi North,26.1,16.4,4.5,0.1,16.9
-389,Varanasi South,26.5,3.5,4.9,0.1,3.6
-390,Varanasi Cantt.,25.9,12.0,8.5,0.3,12.4
+385,Ajagara (SC),6.2,1.5,2.3,0.2,1.5
+386,Shivpur,9.9,8.9,5.3,0.1,9.1
+387,Rohaniya,14.3,5.8,2.3,0.2,6.0
+388,Varanasi North,26.1,16.5,3.5,0.1,17.0
+389,Varanasi South,26.5,3.5,3.6,0.1,3.6
+390,Varanasi Cantt.,25.9,12.1,8.4,0.2,12.5
 391,Sevapuri,7.1,1.2,2.4,0.2,1.2
 392,Bhadohi,15.3,2.3,1.1,0.1,2.4
 393,Gyanpur,7.9,1.7,0.9,0.1,1.7
@@ -400,5 +400,5 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 399,Marihan,6.5,1.1,3.6,0.9,1.1
 400,Ghorawal,4.8,0.4,3.3,1.1,0.5
 401,Robertsganj,5.1,0.5,1.0,5.2,0.6
-402,Obra,7.1,1.0,4.6,1.8,1.3
-403,Duddhi (SC),5.4,0.7,0.6,4.7,0.7
+402,Obra,7.1,1.0,4.5,1.5,1.2
+403,Duddhi (SC),5.4,0.7,0.6,4.4,0.7

@@ -2,13 +2,13 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 1,Kalka,4.6,0.3,2.7,0.0,2.1
 2,Panchkula,3.5,0.3,1.4,0.0,0.6
 3,Naraingarh,3.7,1.0,3.8,0.0,0.7
-4,Ambala Cantt.,1.6,0.1,3.2,0.0,0.5
+4,Ambala Cantt.,1.6,0.1,3.0,0.0,0.5
 5,Ambala City,1.6,0.1,7.1,0.0,2.6
-6,Mulana (SC),1.8,1.5,7.6,0.0,1.5
-7,Sadhaura (SC),12.9,2.8,6.2,0.0,1.6
-8,Jagadhri,22.2,8.0,4.0,0.0,6.2
-9,Yamunanagar,6.5,9.6,12.9,0.0,6.9
-10,Radaur,7.3,0.7,4.5,0.0,0.4
+6,Mulana (SC),1.8,1.5,7.5,0.0,1.5
+7,Sadhaura (SC),12.9,2.8,6.3,0.0,1.6
+8,Jagadhri,22.2,7.9,3.8,0.0,6.1
+9,Yamunanagar,6.6,9.5,12.8,0.0,6.9
+10,Radaur,7.3,0.7,4.4,0.0,0.4
 11,Ladwa,1.8,1.6,3.3,0.0,0.7
 12,Shahbad (SC),1.8,0.1,1.6,0.0,1.3
 13,Thanesar,1.6,0.1,2.2,0.0,0.6
@@ -18,9 +18,9 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 17,Kaithal,0.8,0.0,2.6,0.0,3.2
 18,Pundri,0.8,0.2,1.9,0.0,1.7
 19,Nilokheri(SC),1.2,0.4,1.8,0.0,0.5
-20,Indri,2.8,0.7,2.4,0.0,0.9
-21,Karnal,1.4,0.5,6.1,0.0,0.1
-22,Gharaunda,4.3,1.2,2.2,0.0,0.2
+20,Indri,2.8,0.7,2.2,0.0,0.9
+21,Karnal,1.4,0.5,5.3,0.0,0.1
+22,Gharaunda,4.3,1.2,2.1,0.0,0.2
 23,Assandh,1.2,0.5,1.6,0.0,1.2
 24,Panipat Rural,6.0,1.2,5.2,0.0,0.9
 25,Panipat City,7.4,2.9,6.2,0.0,3.5
@@ -35,8 +35,8 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 34,Julana,1.3,0.2,1.1,0.0,0.8
 35,Safidon,1.7,0.2,0.9,0.0,1.3
 36,Jind,1.6,0.0,2.2,0.0,0.5
-37,Uchana Kalan,1.9,0.1,0.8,0.0,0.6
-38,Narwana (SC),2.0,0.3,2.3,0.0,3.4
+37,Uchana Kalan,1.9,0.1,0.8,0.0,0.5
+38,Narwana (SC),2.0,0.3,2.0,0.0,3.5
 39,Tohana,1.0,0.1,2.3,0.0,2.5
 40,Fatehabad,0.9,0.0,1.3,0.0,2.2
 41,Ratia (SC),0.8,0.1,3.0,0.0,4.9
@@ -73,16 +73,16 @@ seat,name,muslim_pct_base,max_abs_change_muslim,max_abs_change_sc,max_abs_change
 72,Bawal (SC),0.6,0.1,0.8,0.0,0.4
 73,Kosli,0.6,0.0,0.9,0.0,0.0
 74,Rewari,0.8,3.6,0.9,0.0,3.5
-75,Pataudi (SC),2.0,4.5,2.0,0.0,4.5
-76,Badshahpur,4.1,0.8,2.6,0.0,1.0
+75,Pataudi (SC),2.0,4.5,2.1,0.0,4.5
+76,Badshahpur,4.2,0.7,2.3,0.0,0.9
 77,Gurgaon,5.0,0.2,0.5,0.0,0.1
-78,Sohna,35.5,11.3,2.2,0.0,10.8
+78,Sohna,34.3,10.9,2.1,0.0,10.4
 79,Nuh,74.8,13.8,2.9,0.0,13.5
 80,Ferozepur Jhirka,84.6,1.6,0.8,0.0,1.5
 81,Punahana,85.7,5.4,0.4,0.0,5.4
-82,Hathin,49.3,17.7,5.9,0.0,17.6
+82,Hathin,48.9,18.1,5.8,0.0,17.9
 83,Hodal (SC),8.9,15.5,3.4,0.0,15.5
-84,Palwal,5.2,1.6,0.9,0.0,1.6
+84,Palwal,5.2,1.6,0.6,0.0,1.5
 85,Prithla,8.3,0.7,5.8,0.0,1.7
 86,Faridabad NIT,13.4,6.5,0.8,0.0,4.8
 87,Badkhal,7.3,1.2,0.5,0.0,0.8
