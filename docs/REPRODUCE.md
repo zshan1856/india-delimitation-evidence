@@ -31,7 +31,7 @@ Other outlines, patches and order text that the pipeline needs are in `data/outl
 2. `run_all_states.py`: estimates for every state; Andhra Pradesh and Telangana run as one and split; Dhanbad/Jharia and Chennai exact-count steps; writes `states/<code>/seat_estimates_*`, `seat_languages_*`, `seat_districts_census2011.csv`.
 3. `grid_crosscheck.py`: each seat against the 1 km grid.
 4. `build_pc_estimates.py`: Lok Sabha seats from Table B of the 2008 order.
-5. `run_before_2008.py`, `compare_before_after.py`, `null_model_2008.py`: 2011 people on the pre-2008 seats, the before/after comparison and the equal-size random-seat comparison (docs/BEFORE_AFTER_2008.md, docs/NULL_MODEL_2008.md).
+5. `run_before_2008.py`, `compare_before_after.py`, `null_model_2008.py`, `null_model_units.py`: 2011 people on the pre-2008 seats, the before/after comparison and the equal-size random-seat comparison (docs/BEFORE_AFTER_2008.md, docs/NULL_MODEL_2008.md, docs/NULL_MODEL_UNITS.md).
 6. `electors_test.py`, `truth_units.py`, `calibrate_ranges.py`: the error tests and the working ranges written into `states/*/config.json` (docs/RANGES.md).
 7. `build_indicators.py`: size, shape, neighbour, district, reservation and group indicators.
 8. `build_site_data.py`, `add_pcs_to_site.py`, `add_indicators_to_site.py`, `add_electors_to_site.py`, `add_results_to_site.py`, `add_before_after_to_site.py`: the explorer's data.

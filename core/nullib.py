@@ -20,7 +20,7 @@ with open('data/census2011/c01_religion_2011_subdistrict.csv') as f:
         if x[4]=='Rural' and x[2]!='00000':
             v=[int(y) for y in x[5:14]]; t=v[0]
             if t>0: MIX[(x[0],x[1],x[2])]=[v[1]/t,v[2]/t,v[3]/t]
-def load_villages(st,nseats):
+def load_villages(st,nseats,return_sd=False):
     vil={}
     with open('inputs/census/pca_village.csv') as f:
         r=csv.reader(f); next(r)
@@ -37,7 +37,7 @@ def load_villages(st,nseats):
     TDT={(a,c):(a,b,c) for (a,b,c) in twn if b=='99999'}
     tot=sum(v[0] for v in vil.values())+sum(v[0] for v in twn.values()); unit=tot/nseats/6
     rng=np.random.default_rng(11)
-    xs=[];ps=[];dist=[];grp=[]
+    xs=[];ps=[];dist=[];grp=[];sdl=[]
     with open('inputs/shrug-village-pc11.geojsonl') as f:
         for l in f:
             if '"pc11_s_id": "%s"'%st not in l[:80]: continue
@@ -55,7 +55,7 @@ def load_villages(st,nseats):
                     if g.contains(q): pts.append((q.x,q.y))
                 if not pts: c=g.representative_point(); pts=[(c.x,c.y)]
                 for a,b in pts:
-                    xs.append((a,b)); ps.append(pop/len(pts)); dist.append(k[0]); grp.append([pop/len(pts)*m[0],pop/len(pts)*m[1],pop/len(pts)*m[2],sc/len(pts),stt/len(pts)])
+                    xs.append((a,b)); ps.append(pop/len(pts)); dist.append(k[0]); sdl.append('T:'+k[0]+':'+k[2]); grp.append([pop/len(pts)*m[0],pop/len(pts)*m[1],pop/len(pts)*m[2],sc/len(pts),stt/len(pts)])
                 continue
             if k not in vil: continue
             pop,sc,stt=vil[k]
@@ -65,8 +65,10 @@ def load_villages(st,nseats):
             c=g.representative_point(); xs.append((c.x,c.y))
             m=MIX.get((st,k[0],k[1]))
             if m is None: m=[np.nan]*3
-            grp.append([pop*m[0],pop*m[1],pop*m[2],sc,stt]); ps.append(pop); dist.append(k[0])
-    xy=np.array([T(a,b) for a,b in xs]); return xy,np.array(ps,float),np.array(dist),np.array(grp,float)
+            grp.append([pop*m[0],pop*m[1],pop*m[2],sc,stt]); ps.append(pop); dist.append(k[0]); sdl.append('V:'+k[0]+':'+k[1])
+    xy=np.array([T(a,b) for a,b in xs])
+    if return_sd: return xy,np.array(ps,float),np.array(dist),np.array(grp,float),np.array(sdl)
+    return xy,np.array(ps,float),np.array(dist),np.array(grp,float)
 GN=['hindu','muslim','christian','sc','st']
 def metrics(lab,w,grp,k):
     ok=lab>=0; lab=lab[ok]; w=w[ok]; g=grp[ok]
@@ -117,3 +119,39 @@ def run_null(xy,w,dist,grp,lo,ln,reps,seed=2008):
             lab[m]=base+(balanced(xy[m],w[m],kk,rng) if kk>1 else 0); base+=kk
         B.append(metrics(lab,w,grp,base))
     return ko,kn,mo,mn,A,B
+
+
+def make_units(xy,w,dist,sd,seat_target,rng,frac=0.5):
+    """Whole-unit building blocks: a sub-district (villages) or a town is one unit; a unit bigger than frac * seat_target is cut spatially into equal pieces, since a seat cannot be smaller than its units. Returns the unit id of every point."""
+    uid=np.zeros(len(w),int); nxt=0
+    for key in np.unique(sd):
+        idx=np.where(sd==key)[0]; pop=w[idx].sum(); k=int(np.ceil(pop/(frac*seat_target)))
+        if k<=1 or len(idx)<k: uid[idx]=nxt; nxt+=1
+        else:
+            lab=balanced(xy[idx],w[idx],k,rng); uid[idx]=nxt+lab; nxt+=k
+    return uid
+def balanced_units(uxy,uw,k,rng):
+    """Like balanced(), but the pieces are atomic: the cut falls at the unit boundary nearest the population quantile."""
+    lab=np.zeros(len(uw),int); nxt=[0]
+    def rec(idx,k):
+        if k==1 or len(idx)==1: lab[idx]=nxt[0]; nxt[0]+=1; return   # fewer blocks than seats: the seats are merged (rare, tiny districts)
+        P=uxy[idx]; W=uw[idx]; mu=(P*W[:,None]).sum(0)/W.sum(); C=np.cov((P-mu).T,aweights=W) if len(idx)>2 else np.eye(2)
+        ev,vec=np.linalg.eigh(C); ang=np.arctan2(vec[1,1],vec[0,1])+rng.uniform(-0.61,0.61); u=np.array([np.cos(ang),np.sin(ang)])
+        k1=k//2 if (k%2==0 or rng.random()<.5) else k//2+1
+        o=np.argsort(P@u); cw=np.cumsum(W[o]); cut=int(np.argmin(np.abs(cw-cw[-1]*k1/k)))+1; cut=min(max(cut,1),len(idx)-1)
+        rec(idx[o[:cut]],k1); rec(idx[o[cut:]],k-k1)
+    rec(np.arange(len(uw)),k); return lab
+def run_null_units(xy,w,dist,grp,sd,kn,reps,seed=2009):
+    """Metrics of `reps` random maps with kn seats built from whole units (see make_units), statewide (A) and inside districts (B)."""
+    rng=np.random.default_rng(seed); target=w.sum()/kn
+    uid=make_units(xy,w,dist,sd,target,rng); nu=uid.max()+1
+    uw=np.bincount(uid,w,nu); ux=np.bincount(uid,w*xy[:,0],nu)/uw; uy=np.bincount(uid,w*xy[:,1],nu)/uw; uxy=np.c_[ux,uy]
+    ud=np.empty(nu,dtype=dist.dtype); ud[uid]=dist   # a unit belongs to the district of its points (sub-districts do not cross districts)
+    A=[];B=[]
+    for r in range(reps):
+        a=balanced_units(uxy,uw,kn,rng)[uid]; _,a=np.unique(a,return_inverse=True); A.append(metrics(a,w,grp,a.max()+1))
+        lab=np.zeros(nu,int); base=0; spd=seats_per_district(ud,uw,kn)
+        for d,kk in spd.items():
+            m=np.where(ud==d)[0]; lab[m]=base+(balanced_units(uxy[m],uw[m],kk,rng) if kk>1 else 0); base+=kk
+        _,l2=np.unique(lab[uid],return_inverse=True); B.append(metrics(l2,w,grp,l2.max()+1))
+    return nu,A,B

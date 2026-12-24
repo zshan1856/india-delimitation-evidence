@@ -25,3 +25,6 @@ Question: the 2008 seats are slightly more concentrated by group than the pre-20
 - A real map built from whole blocks and tehsils keeps like with like more than a compact random cut does, even with no intent. We did not build a random map from whole Census units, which would be the fairer null; it would need the unit lists for each seat. Until then the result is "slightly more concentrated than compact equal-size maps", not evidence of design.
 - No partisan or turnout data is used. Rural and urban towns are treated alike apart from the mix source.
 - The same pipeline can score a new map and compare it with the same random maps.
+
+
+Follow-up with random seats built from whole sub-districts and towns: `docs/NULL_MODEL_UNITS.md` (the small excess of the 2008 map disappears there at the median state).

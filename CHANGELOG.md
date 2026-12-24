@@ -8,5 +8,6 @@ Releases are tagged by hand by the maintainer. Dates are 2026.
 - Measured error ranges replace placeholders (docs/RANGES.md), including Andhra Pradesh and Telangana.
 - Reproducible rebuild (`core/reproduce.sh --check`), inputs pinned by checksum.
 - Explorer: indicators, order-based extent score, Lok Sabha seats, electors, before/after panels, "How to read this page".
+- Whole-unit random-map comparison (docs/NULL_MODEL_UNITS.md).
 - Past results per seat (winning party, margin, turnout; last three elections on the same boundaries).
 - 30 states and union territories as unreviewed drafts.
