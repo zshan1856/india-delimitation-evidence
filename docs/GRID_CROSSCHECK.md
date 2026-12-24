@@ -54,6 +54,20 @@ Seats more than 2 times from the grid: 13 before, **5 now**: Jharia (the outline
 - The Chennai and Mumbai truth tests are unchanged (Chennai median 9.8%, Mumbai 15.1%), so pooling did not hurt them. The equal-size check improved slightly (631 to 615 seats more than 30% from their state's median, over 3,976 seats). Totals moved up in several states (Andhra Pradesh +112,000, Gujarat +90,000, Telangana +71,000, Kerala +66,000) because people in town rows without a shape are now counted instead of dropped.
 - Delhi's 5 km shift test was re-run: religion p90 14.1 points for the Hindu share, the largest of the groups (working range 70), SC p90 9.4 (range 25). One seat moves by 81 points in Hindu share when shifted, so its religion shares are unreliable. Other states were not re-run after pooling.
 
+## Update after container shapes and a fuller growth (24 Dec, night)
+
+`core/inspect_seat_grid.py` on the two big remaining seats:
+
+- **Pimpri (SC), Pune.** The Pimpri Chinchwad row (1,727,692 people) sits on a shape holding 715,000 people in the grid, and Dehu Road cantonment (48,961 people) sits on a shape holding 990,000. That shape contains Pimpri Chinchwad, and the rule that stops a growing town from taking another town's cells blocked the growth. Fix: a town whose shape holds more than 3 times its Census people in the grid (and over 100,000) is treated as a container and no longer blocks others (`TOWN_CONTAINER`, 0 = off).
+- **Bangalore South.** The BBMP row (8.44 million) is on a shape holding 6.1 million in the grid. Growth stopped at 3 km because it had reached 90% of the row, before reaching the south of the city, where the grid holds 644,000 people inside villages that the Census counts as only 108,000. The growth now stops at 95% (`TOWN_GRID_FILL`, default 0.95, was 0.9). At 1.0 and 0.98 Bangalore South came out higher (521,000 and 525,000) but Chennai's 90th-percentile error doubled (18.5% to 35.6%) and Tamil Nadu's total rose by 180,000 (people counted in Chennai's neighbours and again in the exact Chennai seats), so 0.95 was kept.
+
+| Seat | Before | Now | Grid |
+|---|---|---|---|
+| Pimpri (SC) (206) | 93,769 | 293,945 | 480,847 |
+| Bangalore South (176) | 271,794 | 378,178 | 690,858 |
+
+Seats more than 2 times from the grid: 5 before, **3 now**: Jharia (outline), Aizawl West-I (area split kept) and Chanapora in Srinagar (0.36; it was within range before, a regression from the fuller growth that was not looked at). Amritsar South is now inside the range. Both big seats are still well below the grid (0.61 and 0.55). Truth tests: Chennai 9.8% median (p90 18.5%, same as before), Mumbai 14.0% (was 15.1%). The equal-size check is slightly worse (615 to 621 seats over 30% from the state median). 5 km shift tests were not re-run after this step.
+
 ## What this check cannot tell
 
 The grid is built from the same Census counts, so it cannot find an error that both share. Where a seat is under about 50,000 grid people the comparison is not made. It does not test religion, SC, ST or language, only people.

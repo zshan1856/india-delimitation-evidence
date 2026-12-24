@@ -57,4 +57,4 @@ Order unit lists came from PDF text and summaries and are not compared with the 
 - CIESIN/SEDAC, Spatial Data from the 2011 India Census; WorldPop India 100 m; GHSL (JRC)
 
 - **Delhi seat sizes follow the grid by construction.** Delhi's town shapes overlap and do not match the Census rows, so all towns are pooled and split by the 1 km grid. The grid cross-check is therefore not an independent test for Delhi, and the seats that come out very small (Shahdara 51,000, Gandhi Nagar 54,000) may point to outline problems that were not checked. See `docs/GRID_CROSSCHECK.md`.
-- **Still more than 2 times from the grid:** Pimpri (SC) in Pune, Bangalore South, Amritsar South, Aizawl West-I and Jharia. Not yet looked at except Jharia.
+- **Still more than 2 times from the grid:** Jharia (outline), Aizawl West-I (area split) and Chanapora in Srinagar (0.36, slipped after the fuller growth, not looked at). Pimpri (SC) and Bangalore South are about 0.6 of the grid.

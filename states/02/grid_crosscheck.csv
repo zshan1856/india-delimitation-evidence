@@ -20,10 +20,10 @@ seat,name,estimate,grid_people,ratio
 19,Palampur,97872,101571,0.96
 20,Baijnath (SC),102797,102161,1.01
 21,Lahaul & Spiti (ST),31546,29312,1.08
-22,Manali,109567,110120,0.99
-23,Kullu,111240,112581,0.99
+22,Manali,109315,110120,0.99
+23,Kullu,111492,112581,0.99
 24,Banjar,106503,101882,1.05
-25,Anni (SC),112702,113147,1.0
+25,Anni (SC),112798,113147,1.0
 26,Karsog (SC),96350,94089,1.02
 27,Sundernagar,99282,96232,1.03
 28,Nachan (SC),107954,109586,0.99
@@ -64,6 +64,6 @@ seat,name,estimate,grid_people,ratio
 63,Shimla,101411,117430,0.86
 64,Shimla Rural,108861,105399,1.03
 65,Jubbal-Kotkhai,90269,90416,1.0
-66,Rampur (SC),101949,101465,1.0
+66,Rampur (SC),101853,101465,1.0
 67,Rohru (SC),101934,101067,1.01
 68,Kinnaur (ST),84157,83681,1.01

@@ -122,6 +122,16 @@ if os.environ.get('TOWN_POOL','1') in ('1','all'):
 if os.environ.get('TOWN_POOL')=='all':   # one pool for every town of the state (Delhi: its town shapes overlap and do not match the Census rows, docs/GRID_CROSSCHECK.md)
     POOL={x:('all',) for x in twn}
 GIDOF=lambda x: POOL.get(x,x)
+TOWN_FILL=float(os.environ.get('TOWN_GRID_FILL','0.95'))   # share of its Census people the grid must hold inside a grown town shape before growth stops
+TOWN_CONT=float(os.environ.get('TOWN_CONTAINER','3') or 0)
+def _gm(g):   # people the 1 km grid holds inside a shape (nearest cell at 40 x 40 sample points)
+    x0,y0,x1,y1=g.bounds; gx,gy=np.meshgrid(x0+(np.arange(40)+.5)*(x1-x0)/40,y0+(np.arange(40)+.5)*(y1-y0)/40); gx=gx.ravel(); gy=gy.ravel()
+    m=shapely.contains_xy(g,gx,gy)
+    if m.sum()<5: return 0.0
+    lon,lat=TG_INV(gx[m],gy[m]); ci=((lon-TG_T.c)/TG_T.a).astype(int); ri=((lat-TG_T.f)/TG_T.e).astype(int)
+    ok=(ci>=0)&(ci<TG_A.shape[1])&(ri>=0)&(ri<TG_A.shape[0]); v=np.zeros(m.sum()); v[ok]=TG_A[ri[ok],ci[ok]]
+    cell=(abs(TG_T.a)*111320*np.cos(np.radians(lat.mean())))*(abs(TG_T.e)*110570)
+    return float(v.mean()*g.area/cell)
 TOWNK=[]; TOWNG=[]; TTREE=None   # the state's town shapes, so that a town grown to find its people (TOWN_GRID_BUFFER_M) never takes cells that belong to another town
 if TOWN_GRID and TOWN_BUF>0:
     with open(SH) as f:
@@ -132,7 +142,11 @@ if TOWN_GRID and TOWN_BUF>0:
             if k not in vil and k not in twn and (k[0],k[2]) in TDT: k=TDT[(k[0],k[2])]
             if k in twn:
                 _g=make_valid(transform(T,shape(d['geometry'])))
-                if not _g.is_empty: TOWNK.append(k); TOWNG.append(_g)
+                if _g.is_empty: continue
+                # A small town whose shape holds many times its people in the grid (Dehu Road cantonment's shape contains Pimpri Chinchwad) is a container, not a town:
+                # it must not block other towns from growing into it (TOWN_CONTAINER = grid people / Census people, default 3; 0 = keep every shape).
+                if TOWN_CONT>0 and _gm(_g)>TOWN_CONT*max(twn[k][0],1) and _gm(_g)>100000: continue
+                TOWNK.append(k); TOWNG.append(_g)
     TTREE=STRtree(TOWNG) if TOWNG else None
 def process(kind,k,pop,sc,stt,sh,ls,g,gid):
     if g.is_empty or g.area<=0: lost[kind]+=pop; return
@@ -157,7 +171,7 @@ def process(kind,k,pop,sc,stt,sh,ls,g,gid):
             _gx=gx[ins]; _gy=gy[ins]; lon,lat=TG_INV(_gx,_gy); ci=((lon-TG_T.c)/TG_T.a).astype(int); ri=((lat-TG_T.f)/TG_T.e).astype(int)
             ok=(ci>=0)&(ci<TG_A.shape[1])&(ri>=0)&(ri<TG_A.shape[0]); wt=np.zeros(len(_gx)); wt[ok]=TG_A[ri[ok],ci[ok]]
             _cell=(abs(TG_T.a)*111320*np.cos(np.radians(lat.mean())))*(abs(TG_T.e)*110570)
-            if wt.mean()*gb.area/_cell>=0.9*pop: break
+            if wt.mean()*gb.area/_cell>=TOWN_FILL*pop: break
         if ins.sum()>=20:
             gx=_gx; gy=_gy
             owner=np.full(len(gx),-1)
