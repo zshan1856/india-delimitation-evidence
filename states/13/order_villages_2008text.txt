@@ -1,0 +1,60 @@
+1|Word;Dimapur
+2|Dimapur;Sangtam Tilla;Signal Sema;Signal Angami;Uriya Bengali;Nagarjan;Duncan;Kachali Goan;Lengrijan;Naga New Modern;Rangapahar;Thaikhu;Dimapur;Dimapur
+3|Purna Bazar;Tolovi;Bamunpukhuri;Kusiabill;Samaguri;Dobagaong;Naharbari;Phaipijang;Podumpukhuri;Eralibill;Darogajan;Singrijan;Khopanulla;Amaluma;Desagophu;Dhansiripar;Ganeshnagar;Doyapur;Manglumukh;Hazadisha;Dimapur;Dimapur
+4|Muhumi;Kiyezu;Hanimi;Sukhato;Khekiye;Chumukedima;Suhoyi;Zevoto;Zuheshe;Henito;Hetoi;Chumukedima;Sodzulhou;Shitoyi;Tokugha;Pukhoto;Gotovi;Hoito;Phuhoto;Ghokito;Ghonivi;Hevishe;Chumukedima;Hakize;Khukhiya;Selthekema;Selthekema;Pherima;Diphupar;Chekiye;Sokhuvi;Zutovi;Pimla;Gowoto;Lothavi;Sovima;Model   Tenephe;Air filed Ao;Dargapathar;Dimapur;Dimapur;Kiyevi;Jaluke;Jaluke
+5|Pherima H Q;Viphima;Tsiepama;Old Piphema;New Piphema;Khaibung;Sochunoma;Ruzaphema;Bungsnag;Molovom;Sirihangmi;Shirhima;Jhornapani;Ghaspani Pherima;Piphema Bazar;Hozukhe;Nikhekhu;Khehoi;Medziphema;Khamkaria;Zhuikhu;A Khel;Zhuikhum B Khel;Pagala Pahar;Kukidolong;Vihokhu;Nihokhu;Toshiho;Lotovi;Henici;Luzheto;Khelhozhe;Khehokhu;Nihoto Khughovi;Pishikhu;Choupa;Pherima;Dimapur;Maowa;Pedi;Jaluke
+6|Tenning H Q;Nazv;Lalong;Ntu;Nsong;Mechangbung;Chamcha;Ngaulong;Njang;Tenning;Nkio;Tepun;Songsang;Sinjol;Ncham;Sailham;Nchangram;Mbanbungwa;Nkialwa;Tesan New;Tesan Old;Mbaulwa;Tenning;Athibung;Ingbung;Beisumpui;Bongkolong;Soget;Phaikolum Khelma;Vongkithem;Chalkot;Pedi;New Chalkot;Phaizol;New Soget;Lebemphai;Gelhang;Phelhang;Thenjol;Saijang;Lilem;Phanjang;Sailhem;Bombal;Jaluke;Jaluke sub division
+7|Jaluke H Q;Samziuram;Hainakhui;Jaluke;New Jalkue;Heleilwa;Nkwarew;Jaluke;Pedi H Q;Galli;Ngolwa;Heningkunglwa;Puilwa;Benrew;Ndunglwa;Peren H  Q;Punglwa;Peren;Poliwa;Mpai;Kendung;Mhai;Peren;Peletkie;Newnglwa;Pedi;Jaluke
+8|Dakline-II;Kohima;Jatsoma;Khonoma;Dzulakema;Mezoma  Sechuma;Zubza;Keruphema;Peducha;Menghuzhuma;Thekrezuma;Zubza;Kohima Sadar
+9|E  B  I;E B;E B;E B  II;E B;E B;Kohima
+10|Angami-I E  Bs;Kohima;Kohima;Chedema;Cheiphobozu;Kohima Sadar
+11|Angami-II Gariphema;Tuephebama;Botsa;Model;Seiyhema Tichuma;Kukhroma;Nachema;Chiechama;Nerhema;Keruma;Phekerukriema;Chieziema;Chieswema;Merama;Kijumetoama;Dihama;Chiephobozu;Kohima Sadar
+12|Tseminyu H  Q;Tsesesunyu;Kontsunyu;Kontsunyu Bazar;Phenshunyu;Nyishunyu;Chunglikha;Nsuyu;Gukhanyu;Zisunyu;Tseminyu;Kashanyu;Phenwhenyu;Terogonyu;Ziphenyu;Tesophenyu;Khenyu;Rumesinyu;Njopheng;Logwesunyu;Sendenyu;Chosinyu;Tseminyu;Kohima Sadar
+13|Tsaphimi;Kitami;Ghokimi;Natsumi;Pughoboto;Mishilimi;Lazami;Kichilimi;Awohumi;Shesulimi;Mukalimi;Iphonumi;Ighanumi;Khughutomi;Kilomi;Chisholimi;Chishilimi;Hebolimi;Asukika;Ghathashi;Pughoboto;Kohima Sadar
+14|Angami-I E  Bs;Kohima;Jakhama;Kigwema;Phesama;Pfuchama;Mima;Mi-Telephe;Jakhama;Kohima sadar
+15|Angami-II Khuzama;kidima;Kezoma;Kezo;Chakhabama;Viswema;Jakhama;Kohima sadar     -    PHEK
+16|Pfutsero H  Q;Tekhouba;Lekroma;Kami;Zapami;Lasumi;Theremi;Leshimi;Khezhakenoma;Kikruma;Pfutsero
+17|Chizami H  Q;Chizami;Swemi;Thechulumi;Yesobama;Mesulumi;Chobama;Zeluma;Zhamai;Sakrabami;Gozuto;Pholami;Chizami;Puruba;Pfutsero;Upper Khomi;Middle Khomi;Lower Khomi;Phek Sadar
+18|Chazouba H  Q;Chazouba;Yorubabawa;Khesomi;Rugouzoumi;Chetheba Post;Thonizumi;Cheswomzumi;Khulazu Basa;Khulazu Bawe;Chuphuzumi;Sathazu Bawe;Sathazu Basa;Khetsami;Chazouba;Phesachanduma;Pfutsero
+19|Phek New   Post;Bible hill;Chosaba;Phek old post;Phek;New Phek;Ketsapo;Chipoketami;Khuzami;Metsalimi;Phek Sadar;Phugwimi;Sagaumi;Dzulhami;Therhutswemi;Thevopisumi;Chazouba
+20|Meluri H Q;Meluri  Akhwego;Purr;Kukeho;Yisi;Kezata;Hutsur;Satuza;Wazhiho;Molen;Leophori;Matikhru;Kanjang;Akhen;Reguri;Kalifo;Tailozu;Meluri;Zepu;Moke;Sutsur;Laruri;Avangkhu;Phokungri;Ngazu;Weselo;Thewati;Phokungri;Kotisumi;Kizare;Tezatsumi;Sowhemi;Lazaphehemi;Tehephumi;Nahatomi;Khutsokhumo;Khutsokhumo;Losami
+21|Merangkong;Tuli;Merangkong;Wamaken;Kangtsungtuluba;Anaki;Tuli;Molungyimsen;Alongkima;Asangma;chuchuyimlang
+22|Changtongya;Yaongyimsen;Changtongya yimjen;Changtongya yi msen;Akhoia;Changtongya;Unger;Kelengmen;Chuchuyimlang;Chuchuyimlang;Mokokchung Sadar
+23|Kobulong Compound;Alongchen Compound;Yisemyong Compound;Mopungchukit;Impur;Chami;Longpha;Longjang;Sungretsu;Kobulong;Yisemyong Compound;Chuchuyimland;Mokokchung Sadar
+24|E  Bs;Mokokchung;Mongsenyimti Compound;Chuchuyimlang Compound;Mongsenyimti;Chaka;Yangyimti;Longkong;Salulamang;Chuchuyimlang;Longmisa;Ongpangkong;Mokokchung Sadar
+25|E  Bs    to;Mokokchung;Longsa;Chubayimkum;Mokokchung;Chuchuyimpang;Ongpangkong;Mokokchung Sadar
+26|E  Bs;Mokokchung;Ungma;Aosettsu;Kabza;Ongpangkong;Mokokchung Sadar
+27|E  Bs;Mokokchung
+28|Sabangya Compound;Ongpangkong Compound;Lungkum;Mongmetong;Aliba;Kinunger;Chungtia;Mekeli;Khensa;Ongpangkong;Mokokchung Sadar
+29|Alongkima H Q;Chungliyimsen;Changki;Chungliyimsen;Khari;Mongchen;Dibuia;Waromong;Longnak;Merakiong;Alongkima;Mangkulemba;Mokokchung Sadar
+30|Alungtaki Compound;Yajang;Lirmen;Aonokpu;Longchem;Merinokpo;Changdang;Lakhuni;Longsemdang;Japu;Satsuk;Sahaphumi;Tzurang NAP;Longchem;Yimchenkimong;Molungkimong;Atuphumi;Alongkima
+31|V K;Shitsumi;Zhaphumi;Lumami;Alaphumi;Lumtshami;Akuluto;Shichimi;Sutemi;Lotisami;Izheto;Sasutami;Ajiqumi;Maromi;Littami Old;Littami;New;Phushumi;Mukhami;Akuluto;Mapulumi;Atoizu
+32|Atoizu H  Q;Lukobomi;Aizuto;Aochakilimi;Apukito;Sukomi;Litsami;Emlomi;Yesholtomi;Asukhto;Vekuho Old;Vekuho New;Nagatomi Old;Nagatomi New;Rotomi Old;Akuhaito;Kero ntomi;Philimi;Rotomi New;Atoizu;Shenakusa Old;shenakusa New;Usukomi;Stakha
+33|Suruhuto H  Q;Sapotimi;litshami;Yehemi;Kiyetha;Kholeboto;Seromi;Aichisaghemi;Tichipami;Vedami;Phuye;Kisheu;Suruhuto;Khumishi;Khumishi;Khumishi;Khumishi;Tuzu Island;Kathara;Yeshito;Achikuchu;Achikuchu;Asuto;Nishoshe;Tuzuhu;Kitahu;Koiboto;Achikuchu
+34|Lizuto;Ngozubo;Melahumi;Aghulito;Satami;Sahuboto;Achikuchu;Aghunato H  Q;Phuleshetomi;Keltomi;Zheishe;Lukikhe;Shevishe;Lutsumi;Lukhuyumi;Ghokishem Tsukomi;Lurishi;Viyilho;Yezashimi;Viyikhe;Aghiyilimi;Tokiye;Khetoi;Khukishe;Thokihimi;Lower Akhubami;Akhubami;Aghunato;Hoshepu School Compound;Khewoto Hoshepu Khekiye;Nehoshe;Hoshepu
+35|Zunheboto H  Q;Nathmi;Yemishe;Sakhalu;Nathami;Sheipu;Shotomi;Bhaimho;Lizu Phuyeu;Lizu Nachuto;Lizu Phutheu;Lizuei Avikato;Locho;Yeza;Asukho;Zunheboto
+36|Satakha H  Q;Zhekiye;Ghukiye;Aghuyito;Hoishe;Kuihopu;Khukiye;kilo Old;Khivi;Kivikhu;Momi;Nikuto;Shokhe;shoipu;Satakha;Vishepu;Kiyekhu;Ghukhuyi;Sukhai;Nunumi;Nasami;supetikami;Satakha;Satoi H  Q;Ikiye;Ghokhuvi;Satoi;Tsuruhu;Hosiye;Tsuteho;Thakiye;Khubukhu;Satoi;Zungti;Khukhepu;Zunheboto            WOKHA
+37|Englan;Yikhum;Nungying;Seluku;Koio;Chukitong;Tsungiki;Mongya;N Longidang;Longla;Yimkha Yanthamo;Niroyo;Longsachung;Changsu New;Changsu Old;Riphyim Old;Riphyim New;Wokha
+38|Wokha H  Q;Vangkosung;Elumyo;Humtso;Shankitong;Shaki;Phiro;Wokha;Lengsa;Pongitong;Wokha
+39|Sungro H  Q;Aree;Aree;Pangti;Okotso;Sungro;Lakhuti;Aietepeyong;Sanis H  Q;Sunglup;Yonchucho;Sanis;Meshangpen;Tsopo;Chudi;Longtsung;Morakcho;Sanis;Lotsu;Pyangsa;Moilan;Pyochu;Lotsu
+40|Bhandari H  Q;Yemgsungutsomo;Amboto;Mitilijan;Tssori New;Tssori Old;Wozhuyan;Changpang;Lio;Longidang;Yimpang;Alikhum;Menkiarang;L Longchem;Bhandari;Longayim;Merapani;Yimparsa;Ngotsok;Yimza;Mongphio;Roni;Pnagtong;Lishyuo;sungkha;Lio Wokha;Suphayan;Liphiyan;Yamhon Old;Yamhon New;Koro;Longkhang;Zukhushe;Bhandari;Mekokla;Akuk;Aietepeyong;Aietepeyong;N Longchum;Hanku;Yangkeli;Liphanyan;Ralan;Ralan;Chandalashung;Woroku;Yampha;Lotsu;Baghty;Sanis            MON
+41|Tizit H  Q;Tizit Farm;P W D   Medical CRP Colony;Tingalibam Hamlet;Nokzang;Jaboka;Loakho;Nokyuan;Yannu;Longting;Zangkham;Zakhu;Sangsa;Ngangting;Tizit;Lapa;Longlem;Tizit;Oting;Wangla;Mon
+42|Naginimara H  Q;Wakching H  Q;Namthai;Hotahoti;Tiru;Kongon;Wakching;Wanching;Shiyong;Tanhai;Chingphoi;Naginimara
+43|Shangnyu;Longpho;Tuimei;Phuktong;Lampong-singha;Tang;Mon Longkai;Hongphoy;Liangnyu;Mon;Nyasa;Phomching;Pongkong;Naginimara
+44|Phomching H  Q;Sengha Wamsa;Sengha;Mokok;Sengha Chingnyu;Sengha Tangjen;Nyanyu;Liongwa;Longzang;Wetting;Phuka;Phomching
+45|Choha Chinglen;Choha Chingnyu;Champang;Chen;Chingkao Chingcha;Chingkao Chingkao Chingnyu;Wangti;Chenloisho;Chen Wetnyn;Chen Moho;Chen
+46|Mon H  Q;C R P  Check Post;Yoting;Leangha;Chui;Totok Chingnyu;Totok Chingha;Totok chingku;Mon;Choknyu;Chen
+47|Champang H  Q;Longching;Sowa;Mohung;Aopao;Chinglong;Nganyching;Langmeing;Champang;Chingtang
+48|Angphang;Jakphang;Longnam Compound;Chinglong;Champang;Mon;Ukha;Mopong;Yakshu;Changnyu;Kenchanshu;Yonghong;Yei;Tobu;tuensang Sadar
+49|Tamlu H Q;C Kangching;Tamlu;B Namsang;Shemnuching;Ngetchungching;Bashola;Tamlu;Tangsa;Yongshei;Yongya;Nian;Yungam;Longleng;Tuensang Sadar
+50|Longleng H  Q;Yachem;Yaong;Mongnyu;Pongo;Yongpang;Yangching;Hukpang;Orangkong;Aoching;Sakchi;Mongkitang;Phomching;Longleng;Tuensang Sadar
+51|Noksen H  Q;Longra;Kongsang;Noksen;Litem;Yimrup;Kampong;Yukumsang;Yunyu;Sangtang;Longtang;Yali;Noksen;Logkong;Bhumpak;Momching;Sauchu;Nakshu;Tuensang Sadar;Tuensan Sadar
+52|Chare Yangli Mission Compound;Phire Ahire;Holongba;Sangsomong;Longkhim;Angaba;Lirise;Chungtore;Chimonger;Longkhim;Chare H  Q;Alisopur;Tonglong-sore;Longkmipek;Tronger;Old Mangakhi;New Mangakhi;New Tsatanger;Old Tsatanger;Chunglyimti;Chare;Chare;Tuensang Sadar
+53|Sadar-I Tuensang;Ngangbong;Khudeh;Halipong;Tuensang Sadar;Tuensang Sadar Sub- division
+54|Sadar-II Chingmelen;Sangsangyu;Maksha;Nyinyem;Konya;Kejok;Makchung;Tuensang;Kuthur;Sotokur;Longtokur;Sibongsang;Hak;Chengtang;Tuensang Sadar;Tuensang Sadar
+55|Tobu H  Q;Bumei School Compound;Shamnyu;Tamkong;Yangkhao;Tobu;Pessao;Monakshu;Changlangshu;Tobu;Tuensang Sadar
+56|Noklak;Yimpang;Taknyu;Waosho;Chingmei;Chentang Saddle;Noklak;Nokyan;Pangsha;Wansoi;Langanok;Anyashu;Choklan;Nokhu;Noklak;Tuensang Sadar
+57|Tsowao;Lengnyu;Yakao;Fanso;Kenyu;Noklak;Thonoknyn;Thonoknyu;Cailiso;Tuktsur;Pang;Chipur;Thongsonyu;Kensong;Pessu;Sanglao;Wue;Thonoknyu;Thonoknyu;Tuensang Sadar;Metongar;Longtsunger;Chikiponger;Pokphur;Sangkumti;Pungro;Kiphire
+58|Shamtoor H  Q;Shamatorr;Waphur;Lasihiur;sikiur;Rurur;Leanghonger;Melenchung;Chassir;Sangphur;Yahor;Shamtoor;Chessore;Chessore;Y  Aunner;Shiponger;Liutsukiur;Huker;Kephore;Aiponger;Chessore;Tuensang Sub- division
+59|Siyuchong Post;Yangphire;Thangthore;Old-Mungre;New-Mungre;Siyuchong;Shathomi;Lokhami;Phisami;Yangitong;Tsungre;Siyuchong;Sitimi;Shishimi;Sitimi Nikiya;Thazuvi;Nitoi;Honito;Kitangre;Langzanger;Natchhami;Sitimi;Shamphore;Longmatare;Ngoromi;Sanchore;Kesetong;Horongre;Keor;Amahotore;Resetsu;Kiphire;Kiphire
+60|Kiphire H  Q;Kiphire;Angkokre;Phulungre;Sirire;Longthongre;Anatongre;Purur;Hutami;Insikur;Kiphire;Pungro H  Q;Pungro;Pungron  Dethozu;Mimi;Moya;Manik;Thangamir;Penkhim;Salumi;Luthur;Iponger;Zaonger;Chomi;Zumkire;Pungro;this Table to a;August;above Order for   State;Delimitation;Parliamentay;Assembly Constitueucies Order;for   State;Nagaland

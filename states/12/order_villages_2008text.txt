@@ -1,0 +1,59 @@
+1|Kharung;Zemithang;Kudung;Pamaghar;Sakpret;Thongleng;Tawang
+2|Tawang           Kudung;Pamaghar;Sakpret;Thongleng;Shobrang;Menteng;Khamba    Lumkhang;Lhoudung;Paigong;Greling;Khaigang;Rigyang
+3|-MUKTO     Thingfu;Mukto;Shobrang;Menteng;Khamba;Lumkhang;Lhoudung;Taigong;Greling;Khaigang;Rigyang;Tawang;Bongleng;Kharung;Lumla            WEST KAMENG
+4|Dirang
+5|Kalaktang
+6|-THRIZINO-   Thrizino;BURAGAON     Bhalukpong
+7|-BOMDILA     Bomdila
+8|-BAMENG     Bameng;Khenewa;Lada
+9|-CHAYANGTAJO   Chayangtajo;Pipu-Dipu
+10|EAST         Pabua;Donigaon;Rang;Tassomalara;Serowa;Nerowa;Lai;Seppa HQ;Kachimongkhra;Tapipumokhara;Mebua;Sangrigwa;Kolongpo;Paswa;th Mile Labour Camp;Paohi;Jejudada;Mongkhara;Kapla;Goropu;Rukjiwa;Tongrang;Darlong;Moringwa;Fengche-Joyan;Pampoli;Washang;Roadside Camp;Seppa Piliji Road;Seppa Lumdung Road;Kampung;Patiwa;Mongrang;Chumbung;Path;Hambapinde;Lanchung-yamje;Talleng;T  Yante;Kakukao;SEPPA
+11|WEST         Wesi;Pankar;Talom;Kamsa;Bana;Bana Camp;Kitchang;Silla;Pitchang;Tata Tara;Tongma;Roto;Neking;Ningcho;Nepowa;Retshah;Latra;Nichaba;Kafla;Feogche;Chizang;Chekajang;Watte;Morang;Wote;Sapung;Yashey;Yashing;Ludung;Nere;Champing;Niloba;Seba;Lelung;Longpla;SEPPA
+12|-PAKKE-KASANG   Pakke-Kasang;Seijosa;Sede;Veo;Chamte
+13|-ITANAGAR     New Itanagar;Borum;Hostalam;Lekhi;Mopop;Naharlagun;Nirjuli;Papu;Sood;Tarajuli;Tarajuli Forest;Old Itanagar;OLD ITANGAR
+14|-DOIMUKH     Doimukh;Balijan;Kimin;Old Itanagar   NOT INCLUDED;-Itanagar
+15|-SAGALEE     Sagalee;Mengio
+16|Panya;Morta;Dordu;Pei;Pochu;Amji;Did;Takamposa;Mai;Chod;Chulu;Kebi;Kamchotaram;Belo;Posa;Toon;Lumra;Rup;Lalin;Yozzat;Job;Lodam;Lokio;Peil;Zara;Megozara;Yachuli;Nolibar;Talo;Joram;Aribu;Jachi;Siblipi;Pitapool;Pani;Yazali;Pit;Poh;Tago;Dodoseram;Nama;Tajo;Liniya;Tadarko;Kasimputa;Loth;Lengding;Deed;Ekhataya;Dam;Seya;Sekho;Sekhe;Mudo;Seto;Tepi;Bengtam;New Moya;Kojitayo;Maya;Takho;Poshu;Ambam;Gangte;Lumpung;Balom;Harak;Nirbing;Nyorbi;Sibyo;Poru;Yoglu;Koyam;Lema;Dilli;Taib;Lichit;Komb;Koskot;Korli;Taw;Tapopri;Sa-Sekhe;Pana;Sem;Taich;Atanyo;Yaibat;Nilam;Belo;ZIRO
+17|Ziro HQ;Hapoli Forest;Hakhetari;Siro;Sekhe;Dikopathar;Reru;Tajang;Limpia;Hari;Duta;Modantage;Hija;Old Ziro;Moyilang;Nenchalia;Keiliya;Kalong;Hong;Bri;Michi;Bamin;Sabe;Taille Valley;ZIRO
+18|-PALIN     Palin;Chambang
+19|-NYAPIN     Nyapin;Sangram       Leel;Hiba
+20|Tali
+21|-KOLORIANG     Koloriang;Sarli
+22|-NACHO     Nacho;Taksing;Limeking;Siyum
+23|Taliha       Dingnyum
+24|Hankar;Yetor;Pobo;Jibe;Mite;Gigi;Baja;Babla;Dakpe;Nguri;Muri;Mugli;Game;Ango;Gichi Lamdak;Chikipotu;Pegi;Dong;Don;Lilidong;Nikamuri;Balakmuri;Laa;Mona;Bopi;Puchigeko;Gito Rijo;Tapapu;Giba;Dingnyum;Taliha
+25|-RAGA     Raga;Niji;Hankar;Yetor;Pobo;Jibe;Mite;Gigi;Baja;Babla;Dakpe;Nguri;Muri;Mugli;Game;Ango;Gichi Lamdak;Chikipotu;Pegi;Dong;Don;Lilidong;Nikamuri;Balakmuri;Laa;Mona;Bopi;Puchigeko;Gito Rijo;Tapapu;DAPORIJO
+26|-DAMPORIJO     Damporijo
+27|-LIROMOBA     Liromoba;Darak;Yakitato;Gemotali;Kesitali;Keak;KAYING;Tegogamlin;Kadayi;ALONG
+28|-LIKABALI     Likabali;Gensi
+29|-BASAR     Basar;Tirbin
+30|WEST        Darka;Essimoku;Nyorak;Tabasora;Rime;Pushingyorak;Angu;Bagra;Doje;Sijurime;Esikago;Yami;Takpubagra;Kugi;Kabu       Wak;Bene;Dasi;Pobdi;Nikte;Rego;Essimoli;Paya;Vivek Nagar;P I  Colony;Rigo;ALONG
+31|EAST   Along;Tadin;Jelly;Beye;Ngomdir;Biru;Eyi;Logumjining;Girdingkokbu;Dego;Panya;Kombo;Pakam;New Jenning;Old Jenning;Pushi Doke;ALONG
+32|-RUMGONG     Rumgong;Payum;Kaying         Yakitoto;Gemotali;Kesitali;Keak
+33|-MECHUKA     Mechuka;Monigong;Tato            EAST SIANG
+34|-TUTING-   Tuting;YINGKIONG     Gelling;Singa;Karho;Yingkiong
+35|-PANGIN     Pangin;Boleng
+36|Nari
+37|WEST   Ruksin;Mirem;Bilat;Ledum;Mikong;Rani;Miglung;Bimin;Teme;Dogge;Remi;Miklok;Sile Camp Bazar;PASIGHAT
+38|EAST   Pasighat;Valek;Takilalung;Sibut;Tekang;Dapi;Rume;Roying;Tigra;Rongin;Rasam;Mongku;Kalek;Mirku;Mirbuk;Boying;Mirsan;Napit;Poying Pasighat;Berung;Yagrung;PASIGHAT
+39|Mebo
+40|-MARIYANG-   Mariyang
+41|-ANINI     Anini;Etalin;Anelih;Kronli
+42|-DAMBUK     Dambuk;Roing   NOT included;-Roing
+43|-ROING     Desali;Cheta I;Cheta II;Mayu;Ibuk;Raying;Balek;Chidu;Elopa;Ephoango;Chamiri;Koronu;Injuno;Simari;Abango;Itehuli;Ithingo;Iduli;Itiango;Marinda;Ekesia;Kando;Irungo;Ironda;Jamowa;Sisindo;Itugu;Aliledo;Ijungo;Alambo;Milin;Bhishmak Nagar;Injondo;Amali;Indule;Khinjili;Hydel Mode;Itini;Roing Headquarter;ROING            LOHIT
+44|-TEZU     Tezu;Sunpura
+45|-HAYULIANG     Hayuliang;Changlongam;Goiliang;Kibithoo;Walong;Hawai
+46|-CHOWKHAM     Chowkham;Wakro
+47|Namsai
+49|-BORDUMSA-   Bordumsa;DIYUM   Diyum
+50|-MIAO     Miao;Vijoynagar
+51|-NAMPONG     Nampong;Manmao;Walonglat;Sinwang;Renuk;Borsatam;Hetbook;New Bokpey;Old Bokpey;Kamloo;Manmao HQ;Sasum-I;Sasum-II;Jangman;Mamdu;Jongmo;New Lungsang;New Manmao;MANMAO
+52|Phusa   SOUTH;Motong;Ranglum;Kangtang;Longlung;Saching;Chingsa;Bubang-I;Banghill;Poniyong;Sohe;Salang;Rangram;Bubang-II;Longluk;CHANGLANG;Wasong;Koira;Tikhakuk;Hadap;Phenbiro-I;Phenbiro-II;Pollo;Kengnong;Lyngok;Lisan;Jella;Borlungsang;Harlugsang;Kongtim;Ngasajut;Khetua;M  Bong;Sinnang;Chindong;Riju;Rima;Ritang;Lyuguk-I;Lyuguk-II;Yukhi;MANMAO
+53|-CHANGLANG          Kuthung;Lengpha;Hassang;Kangkho;Old NORTH   Rongkhatu;New Rongkhatu;Changlang;Khochep-I;Longrang;Watlom;Yankang;Namdang Forest;Kangkhu;Changlang HQ;Saban;Khongka;Yunchumponthai;Phaniak;Rangban;Phonsak;Longkom;Samlam;Longtom;Yokhi;-Mile T R  Camp;Yunchum;Nganong;Longlong;Lungpang;Khongsa;Saban-II;Jomaroty;Simirk;Khochep-II;Longri;Laktang;Mile Camp;Mile Camp;MK Khutti;Changlang Camp;Lungrong;Jongram;Thamloni;Amochaing;Changlang;Changra;Phusa;Motong;KHIMIYONG             TIRAP
+54|Hukanjuri;Wathin;Sumsipathar;KHONSA cicle
+55|EAST         Lapnan;Longbow;Buting;Khonsa Rural;Khonsa HQ;Lamsa;Katang;Lainwang;Charju Project;Kolagaon;KHONSA;Kothung;Kothung;Nogna;Tutnyu;Kolem;Kolem;Thunjang;Sanliam;Pongkong;LAJU
+56|WEST          Laho;Dadam;Chinkoi;Hukan;Kheti;Bera;Kothin;Moktowa;Thinsa;KHONSA;Laju HQ;Laju Rural;Upper Chinhan;Lower Chinhan;Noglo;Longliang;Raho;Lower Senu;Upper Senu;LAJU
+57|-BORDURIA-          Longo;Tupi;Luthong;Kaimai;Borduria;BOGAPANI      Laptang;Bogapani;Jungli camp;Pullong;Paniduria;Khowathong;Chasa;Noksa;Kapu;Mile;Kamhua;Holam;Thirat Project;Khela;KHONSA;Borduria Range;Hukanjuri;NAMSANG
+58|Kanubari
+59|-LONGDING-   Longding;PUMAO     Pumao
+60|-PONGCHAO-   Pongchao;WAKKA     Wakka

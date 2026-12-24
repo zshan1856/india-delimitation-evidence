@@ -191,3 +191,15 @@ Findings:
 - The lists were replaced only where the exact text scored at least as well (Madhya Pradesh, Haryana, Himachal Pradesh, Goa, Mizoram; exact text with the earlier list as fallback). Other states keep their earlier lists.
 - West Bengal's merged run produced no score and is left unchanged.
 - Next: match village and ward names directly (as done for Nagaland and Delhi) for the seats with no Census-named unit.
+
+## Village-name matching from the order PDF (24 Dec)
+
+`core/build_order_villages.py` cuts each seat's text into candidate village names; `core/check_villages_by_name.py` matches names that are unique in the state to SHRUG village shapes and locates them in the outline seats. Coarse check (names are split automatically, wards and towns are not villages).
+
+| State | seats | names matched | inside the listed seat |
+|---|---|---|---|
+| Nagaland (all 60) | 60 | 617 | 73.7% |
+| Arunachal Pradesh | 60 | 318 | 48.4% |
+| Manipur | 60 | 164 | 23.2% |
+
+Nagaland seats 1-42 are now covered (earlier only 43-60). Arunachal and Manipur score low: many seats list towns, wards or circles, and the Manipur outline may follow different seat boundaries from this text (seat 60: 85 names, none inside). Not yet explained; treat as unresolved, not as evidence of a boundary error. Files: `states/12|13|14/order_villages_2008text.txt`, `village_name_check_orderpdf.csv`.
