@@ -2,6 +2,8 @@
 
 **Question.** The estimator spreads each Census town's people evenly over the town's SHRUG polygon, so a seat gets people in proportion to the area of the town it covers. Dense city centres therefore look too small and their outskirts too large. Would thinning people out from the town centre help?
 
+> Update 24 Dec 2026: the default is now the 1 km population grid, see `docs/TOWN_GRID_TEST.md`. This note describes the earlier even-spread default.
+
 **What was tried.** `core/estimate_seats.py` now has an optional switch, `TOWN_SPREAD=k` (default 0, meaning the published even spread). With k above 0, a town that touches more than one seat is sampled on a 40 by 40 grid and each point is weighted by a Gaussian of its distance from the town's centre, with scale k times the town's equal-area radius (k = 1.0, 0.6 and 0.35 tried; smaller means more concentrated). Totals per town are unchanged.
 
 **How it was judged.** There are no seat-level counts to test against. The only independent yardstick is the order's rule that seats are close to equal in population (within about 10% of the state average where possible). For nine states (Karnataka, Tamil Nadu, Maharashtra, West Bengal, Rajasthan, Gujarat, Madhya Pradesh, Bihar, Uttar Pradesh) we took the 292 seats that are 90% or more urban in the even run and measured their mean distance from the state's average seat size:

@@ -11,7 +11,10 @@ from shapely.affinity import translate
 from shapely import make_valid
 import warnings; warnings.filterwarnings('ignore')
 import numpy as np, shapely
-TOWN_GRID=os.environ.get('TOWN_GRID','')   # optional: path to the CIESIN/SEDAC 1 km 2011 population GeoTIFF of the state; towns that touch several seats are split by the grid's people instead of by area (docs/TOWN_GRID_TEST.md)
+_GRIDCODE={'01':'jk','02':'hp','03':'pb','05':'uk','06':'hr','07':'dl','08':'rj','09':'up','10':'br','11':'sk','12':'ar','13':'nl','14':'mn','15':'mz','16':'tr','17':'ml','18':'as','19':'wb','20':'jh','21':'od','22':'cg','23':'mp','24':'gj','27':'mh','28':'ap','29':'ka','30':'ga','32':'kl','33':'tn','34':'py','36':'ap'}
+TOWN_GRID=os.environ.get('TOWN_GRID','')
+if not TOWN_GRID and os.environ.get('TOWN_GRID_DIR') and sys.argv[1] in _GRIDCODE:   # TOWN_GRID_DIR: folder holding the CIESIN state GeoTIFFs (india-spatial-india-census-2011_population-xx.tif)
+    TOWN_GRID=os.path.join(os.environ['TOWN_GRID_DIR'],'india-spatial-india-census-2011_population-%s.tif'%_GRIDCODE[sys.argv[1]])   # optional: path to the CIESIN/SEDAC 1 km 2011 population GeoTIFF of the state; towns that touch several seats are split by the grid's people instead of by area (docs/TOWN_GRID_TEST.md)
 TOWN_K=float(os.environ.get('TOWN_SPREAD','0') or 0)   # 0 = even spread (default, the published method)
 from shapely.ops import transform,unary_union
 from pyproj import Transformer
@@ -142,7 +145,12 @@ with open(SH) as f:
                 for o,ww in zip(owner,wt):
                     if o>=0: tw[keys[o]]+=ww
                 T_=sum(tw.values())
-                if T_>0: parts=[(sk,v) for sk,v in tw.items()]; tot=T_
+                if T_>0:
+                    B_=float(os.environ.get('TOWN_GRID_BLEND','1'))   # share of the split taken from the grid; the rest stays the area split
+                    mix=collections.defaultdict(float)
+                    for sk,v in tw.items(): mix[sk]+=B_*v/T_
+                    for sk,v in parts: mix[sk]+=(1-B_)*v/tot
+                    parts=list(mix.items()); tot=sum(mix.values())
         elif kind=='urban' and TOWN_K and len(parts)>1:
             # optional test: people thin out from the town's centre (Gaussian, scale TOWN_K x the town's equal-area radius)
             # instead of being spread evenly over its polygon. Falls back to the even split if the grid misses a seat.

@@ -1,4 +1,4 @@
-# Splitting big towns by a 1 km population grid (test, 24 Dec 2026)
+# Splitting big towns by a 1 km population grid (24 Dec 2026): now the default
 
 **Problem.** A town that touches several seats is split by area overlap, so a city's seats come out near-equal (Bangalore South 0.51 m against North 3.7 m, Saidapet 549,000 in Chennai). `docs/TOWN_SPREAD_TEST.md` tried a centre-weighted spread and it did not help.
 
@@ -6,7 +6,7 @@
 
 | Chennai, 16 seats, error against the exact Census count | median | 90th percentile | worst |
 |---|---|---|---|
-| even spread by area (published default) | 14.9% | 43.8% | 64.4% |
+| even spread by area (earlier default) | 14.9% | 43.8% | 64.4% |
 | 1 km population grid (`TOWN_GRID`) | 9.8% | 16.2% | 23.2% |
 
 The 16 seats' sum is also closer to the Census total (4,644,179 against 4,646,732; the area split left 64,000 people in neighbouring seats).
@@ -20,6 +20,12 @@ The 16 seats' sum is also closer to the Census total (4,644,179 against 4,646,73
 
 The grid is better in both cities and about halves the median error in each.
 
-**Limits.** Chennai is one city, 16 seats; Mumbai is 9 seats on imperfect shapes. Nothing else has ground truth yet (Ahmedabad and Surat have exact ward counts but no shapes). The grid's own method is not described in the downloaded metadata; whether it used ward counts for large towns was not checked, so the test may be friendlier than it would be for a town without ward data. A 1 km cell is about 1 km² and a seat is 20-50 km², so small seats stay noisy. **The published estimates still use the even spread.** Switching is a decision for the maintainers because it changes the estimate of every seat that shares a town: it needs a re-run of every state, and the shift tests and error ranges redone.
+**Check on every state.** The order made seats nearly equal in population, so a seat whose estimate is far from its state's median is a warning sign. Over the 3,430 seats of the 27 states that could be compared, using the grid for towns gave: seats more than 30% from the state median 589 -> 537, more than 50% off 307 -> 286, overall median distance 10.6% -> 10.2%. A half grid, half area split was tried and was worse than the full grid on all three tests (563 seats over 30%; Chennai median error 13.0%).
+
+**Decision (24 Dec, with the maintainer's go-ahead).** The grid split is the default. `core/run_all_states.py` re-ran every state with `TOWN_GRID_DIR`. State totals did not change (the town people are only moved between seats; Tamil Nadu is 0.09% lower because Chennai's 16 seats are now exact counts). Two states are kept on the area split because the grid made their seat sizes less even: Mizoram (median distance 17.4% -> 29.1%, Aizawl) and Manipur (48.3% -> 50.7%, Imphal); their seats are small against 1 km cells. Goa, Delhi, Arunachal Pradesh, Jharkhand and Andhra Pradesh changed by under 1 point either way.
+
+**Limits.** The grid improves city seats but does not make them right: about 8% of seats are still more than 50% from their state's median, and many are city seats (some city centres now come out too large, for example Dhanbad at about 1.1 million). A 1 km cell is about 1 km² and a seat is 20-50 km², so small seats stay noisy. Chennai (16 seats) and Mumbai (9 seats, on rough shapes) are the only places with exact counts; the other states are checked only through the seat-size test above. The grid's own method is not described in the downloaded metadata; whether it used ward counts for large towns was not checked. Because the grid is the 2011 census population, the estimates remain 2011 people on 2008 seats.
+
+**Rerun.** `TOWN_GRID_DIR=<folder of the CIESIN state GeoTIFFs> python3 core/run_all_states.py` (env CENSUS_DIR, SHRUG, DM_AC as for `estimate_seats.py`). Without `TOWN_GRID_DIR` the estimator uses the area split. `TOWN_GRID_BLEND` (default 1) mixes the two.
 
 **Credit.** Balk, D., M. R. Montgomery, H. Engin, N. Lin, E. Major and B. Jones, "Spatial Data from the 2011 India Census", NASA SEDAC (CIESIN, Columbia University), edition 1.00, 2020. The grids are not stored in this repository; check the SEDAC terms before adding any.
