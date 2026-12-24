@@ -1,32 +1,32 @@
 seat,name,estimate,grid_people,ratio
 1,Yoksam-Tashiding(BL),18171,15220,1.19
-2,Yangthang,17804,17578,1.01
+2,Yangthang,19334,17578,1.1
 3,Maneybung-Dentam,19537,17386,1.12
-4,Gyalshing-Barnyak,16736,13257,1.26
+4,Gyalshing-Barnyak,15206,13257,1.15
 5,Rinchenpong(BL),18571,17731,1.05
 6,Daramdin(BL),19522,17847,1.09
-7,Soreong-Chakung,20505,18191,1.13
-8,Salghari-Zoom (SC),15614,13829,1.13
+7,Soreong-Chakung,20312,18191,1.12
+8,Salghari-Zoom (SC),15806,13829,1.14
 9,Barfung(BL),20983,19443,1.08
 10,Poklok-Kamrang,17634,16688,1.06
 11,Namchi-Singhithang,20576,22702,0.91
 12,Melli,17348,18525,0.94
-13,Namthang-Rateypani,25628,19979,1.28
-14,Temi-Namphing,20534,25845,0.79
+13,Namthang-Rateypani,21549,19979,1.08
+14,Temi-Namphing,21690,25845,0.84
 15,Rangang-Yangang,17171,15557,1.1
 16,Tumen-Lingi(BL),18489,16083,1.15
-17,Khamdong-Singtam,16742,15447,1.08
-18,West Pendam(SC),17154,26470,0.65
+17,Khamdong-Singtam,14245,15447,0.92
+18,West Pendam(SC),22218,26470,0.84
 19,Rhenock,22487,21996,1.02
 20,Chujachen,17443,16777,1.04
 21,Gnathang-Machong(BL),24843,15684,1.58
-22,Namcheybung,23629,25598,0.92
-23,Shyari(BL),42037,48629,0.86
-24,Martam-Rumtek (BL),26871,26797,1.0
-25,Upper Tadong,13583,13876,0.98
-26,Arithang,8934,8017,1.11
-27,Gangtok(BL),20141,19814,1.02
-28,Upper Burtuk,22614,18914,1.2
-29,Kabi Lungchuk(BL),13206,9614,1.37
-30,Djongu(BL),15936,10996,1.45
-31,Lachen Mangan(BL),18841,17096,1.1
+22,Namcheybung,23649,25598,0.92
+23,Shyari(BL),51256,48629,1.05
+24,Martam-Rumtek (BL),31235,26797,1.17
+25,Upper Tadong,9942,13876,0.72
+26,Arithang,6588,8017,0.82
+27,Gangtok(BL),15102,19814,0.76
+28,Upper Burtuk,20013,18914,1.06
+29,Kabi Lungchuk(BL),13584,9614,1.41
+30,Djongu(BL),15900,10996,1.45
+31,Lachen Mangan(BL),18876,17096,1.1

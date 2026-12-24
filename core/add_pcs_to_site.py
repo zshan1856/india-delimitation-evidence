@@ -33,3 +33,14 @@ for code in sorted(os.listdir('states')):
             if s['n'] in flagged: s['grid']=flagged[s['n']]; k+=1
         json.dump(d,open(p,'w'),separators=(',',':'),ensure_ascii=False)
         if k: print(tgt,k,'seats flagged by the grid cross-check')
+
+# Seat notes from states/<code>/config.json ('seat_notes': {seat number: text}), shown as a caution on the seat's panel.
+for code in sorted(os.listdir('states')):
+    cf=f'states/{code}/config.json'; p=f'site/data/{code}.json'
+    if not (os.path.exists(cf) and os.path.exists(p)): continue
+    sn=json.load(open(cf)).get('seat_notes')
+    if not sn: continue
+    d=json.load(open(p))
+    for s in d['seats']:
+        if str(s['n']) in sn: s['snote']=sn[str(s['n'])]
+    json.dump(d,open(p,'w'),separators=(',',':'),ensure_ascii=False); print(code,len(sn),'seat notes added')

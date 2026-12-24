@@ -24,4 +24,5 @@ for code in want:
     name = cfg[code].get('datameet_name') or DM[code]
     a, b = run(code, name, None)
     shutil.copy(a, f'states/{code}/seat_estimates_census2011_on_datameet_map.csv'); shutil.copy(b, f'states/{code}/seat_languages_census2011_on_datameet_map.csv')
+    if cfg[code].get('apportion_pairs'): subprocess.run(['python3', '-I', 'core/apply_pair_apportionment.py', code], check=True)
     if code == '33': subprocess.run(['python3', '-I', 'core/apply_exact_city_counts.py', 'states/33/seat_estimates_census2011_on_datameet_map.csv', 'states/33/chennai_city_seats_from_wards_2011.csv'], check=True)

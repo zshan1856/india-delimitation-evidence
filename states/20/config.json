@@ -7,5 +7,23 @@
  "range_religion": 25,
  "range_sc_st": 15,
  "notes": "Jharkhand: the 2008 order was nullified (section 10B), so the 1976-order maps still apply; this is the map now in force.",
- "seats_in_outline_file": 81
+ "seats_in_outline_file": 81,
+ "apportion_pairs": [
+  {
+   "seats": [
+    40,
+    41
+   ],
+   "weights": [
+    467636,
+    302673
+   ],
+   "source": "Registered electors, Jharkhand assembly election 2024 (ECI results; figures as shown on the English Wikipedia pages 'Dhanbad Assembly constituency' and 'Jharia Assembly constituency'): Dhanbad 467,636, Jharia 302,673",
+   "reason": "Dhanbad (M Corp.) is one Census row of 1.16 million that lies across both seats; the order defines them by police stations (Dhanbad, Putki, Kenduadih for 40; Jharia, Jorapokhar for 41) and no police-station boundary is published. The DataMeet and LGD outlines hold 1.0 million in seat 40 and 73,000 in seat 41."
+  }
+ ],
+ "seat_notes": {
+  "40": "Outline wrong: the map shape holds about 1 million people. The people shown are the pooled total of seats 40 and 41 split in the ratio of their registered electors (2024), not counted from the outline",
+  "41": "Outline wrong: the map shape holds about 73,000 people. The people shown are the pooled total of seats 40 and 41 split in the ratio of their registered electors (2024), not counted from the outline"
+ }
 }

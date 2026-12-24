@@ -29,3 +29,22 @@ The grid is better in both cities and about halves the median error in each.
 **Rerun.** `TOWN_GRID_DIR=<folder of the CIESIN state GeoTIFFs> python3 core/run_all_states.py` (env CENSUS_DIR, SHRUG, DM_AC as for `estimate_seats.py`). Without `TOWN_GRID_DIR` the estimator uses the area split. `TOWN_GRID_BLEND` (default 1) mixes the two.
 
 **Credit.** Balk, D., M. R. Montgomery, H. Engin, N. Lin, E. Major and B. Jones, "Spatial Data from the 2011 India Census", NASA SEDAC (CIESIN, Columbia University), edition 1.00, 2020. The grids are not stored in this repository; check the SEDAC terms before adding any.
+
+## Second step: a town may grow to find its people (24 Dec 2026)
+
+**Problem.** The first grid split only looked at the grid inside the town's 2011 shape. Where that shape is smaller than the built-up area, seats at the edge of the city got almost nothing: Bangalore's Padmanaba Nagar, B.T.M Layout and Jayanagar came out at 55 to 101 people each (the grid holds 200,000 to 330,000 inside each outline), and Srinagar's Central Shalteng at 12,000 (grid 182,000). `docs/GRID_CROSSCHECK.md` found these.
+
+**Method now (default).** When a town touches more than one seat, its shape is grown in 1 km steps, up to 8 km, until the grid inside the grown shape holds at least 90% of the town's Census people; the town's people are then split by the grid over the grown shape. A town that is already big enough is not grown, so Chennai and Mumbai are unchanged. A grown town never takes cells that lie inside another town's 2011 shape (without this rule a town next to a city pulled the city's people into the wrong seats: Chennai's 16 seats took 275,000 too many and Tamil Nadu's total fell). Switch off with `TOWN_GRID_BUFFER_M=0`; the step limit is `TOWN_GRID_BUFFER_M` (default 8000).
+
+**Results (10 states re-run for the test, then all).**
+
+| Test | Before growth | With growth |
+|---|---|---|
+| Seats more than 2 times away from the grid inside their outline (10 test states) | 27 | 12 |
+| Mumbai, 6 whole-ward seats, median / p90 error | 15.1% / 42.3% | 15.1% / 42.3% |
+| Chennai, 16 whole-ward seats, median / p90 error | 9.8% / 17.6% | 9.8% / 18.5% |
+| Seats more than 30% from their state's median size (3,492 seats, 27 states) | 490 | 504 |
+
+Bangalore's three seats now come out at 130,000 to 277,000 and Srinagar's Central Shalteng at 111,000. The equal-size check got slightly worse overall: better in Karnataka (34 to 25 seats over 30%) and J&K (32 to 27), worse in Telangana (14 to 23), Tamil Nadu (17 to 23), Delhi (34 to 39) and Maharashtra (50 to 56). Hyderabad's seats move towards the grid (Malakpet 272,000 to 146,000 against 112,000 in the grid) but Uppal grows to 861,000 against 482,000. The grid is built from the same Census, so agreement with it is a weaker test than the two truth cities; the truth cities did not change. The Mumbai test now uses six of the nine seats (`core/test_city_truth.py`): the order's ward numbers for seats 158, 163 and 177 include a number that the Census table does not have.
+
+**Not fixed.** Delhi (old 134-ward numbering, no ward shapes), the Vijayawada seats, Pimpri (SC) and Kothrud (Pune), and Bangalore South remain far from the grid (list in `docs/GRID_CROSSCHECK.md`).

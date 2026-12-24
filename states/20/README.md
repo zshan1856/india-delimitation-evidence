@@ -8,3 +8,5 @@ Files: `seat_estimates_census2011_on_datameet_map.csv`, `seat_languages_census20
 - Working ranges, placeholders not confidence intervals: about ±25 on religion shares, about ±15 on SC and ST shares (the larger of the tests, rounded up to 5; capped at 50).
 - Maps from the 1976 order, still in force (the 2008 order was nullified).
 - Not yet checked: seat-by-seat match with the order. Lok Sabha seat and SC/ST counts match (docs/ORDER_CHECKS.md).
+
+**Dhanbad (40) and Jharia (41).** The outlines are wrong (the DataMeet shape of Dhanbad holds about 1.0 million people, Jharia's 73,000, and the LGD layer has the same shapes). The two seats' joint total is therefore split in the ratio of registered electors in 2024 (Dhanbad 467,636, Jharia 302,673), with the same pooled SC, ST, religion and language shares for both. See `docs/GRID_CROSSCHECK.md`.

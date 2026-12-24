@@ -2,14 +2,14 @@ seat,name,estimate,grid_people,ratio
 1,Lumla,14404,12852,1.12
 2,Tawang,30150,25997,1.16
 3,Mukto,5395,8659,0.62
-4,Dirang,20239,24995,0.81
-5,Kalaktang,34550,32596,1.06
+4,Dirang,23970,24995,0.96
+5,Kalaktang,30813,32596,0.95
 6,Thrizino-Buragaon,16770,12708,1.32
-7,Bomdila,13104,10619,1.23
+7,Bomdila,13110,10619,1.23
 8,Bameng,18296,17151,1.07
 9,Chayangtajo,10016,9430,1.06
-10,Seppa East,26260,23338,1.13
-11,Seppa West,13142,14496,0.91
+10,Seppa East,24927,23338,1.07
+11,Seppa West,14475,14496,1.0
 12,Pakke-Kasang,9969,13405,0.74
 13,Itanagar,117643,100983,1.16
 14,Doimukh,37614,55986,0.67
@@ -53,9 +53,9 @@ seat,name,estimate,grid_people,ratio
 52,Changlang South,4506,4557,0.99
 53,Changlang North,19556,22111,0.88
 54,Namsang,14463,14879,0.97
-55,Khonsa East,9719,7118,1.37
-56,Khonsa West,15889,20048,0.79
-57,Borduria- Bagapani,14724,11713,1.26
+55,Khonsa East,8689,7118,1.22
+56,Khonsa West,17721,20048,0.88
+57,Borduria- Bagapani,13922,11713,1.19
 58,Kanubari,14558,14116,1.03
 59,Longding-Pumao,26138,25989,1.01
 60,Pongchou-Wakka,16666,16506,1.01
