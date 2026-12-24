@@ -1,0 +1,16 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,8.3,40,0.15,0,0,13.2
+state,,Hindu,estimate,66.1,40,0.281,33,40,92.2
+state,,Christian,estimate,25.1,40,0.285,3,0,54.5
+state,,Scheduled Caste,counted,1.7,40,0.224,0,0,4.9
+state,,Scheduled Tribe,counted,10.2,40,0.447,0,0,49.1
+district,North Goa,Muslim,estimate,7.1,23,0.116,0,0,9.5
+district,North Goa,Hindu,estimate,76.0,23,0.163,23,23,92.2
+district,North Goa,Christian,estimate,16.4,23,0.166,0,0,24.2
+district,North Goa,Scheduled Caste,counted,2.2,23,0.195,0,0,4.9
+district,North Goa,Scheduled Tribe,counted,6.9,23,0.435,0,0,26.0
+district,South Goa,Muslim,estimate,9.9,17,0.141,0,0,13.2
+district,South Goa,Hindu,estimate,53.5,17,0.19,10,17,80.2
+district,South Goa,Christian,estimate,36.1,17,0.193,3,0,54.5
+district,South Goa,Scheduled Caste,counted,1.2,17,0.218,0,0,2.3
+district,South Goa,Scheduled Tribe,counted,14.5,17,0.398,0,0,49.1

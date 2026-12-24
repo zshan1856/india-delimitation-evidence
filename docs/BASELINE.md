@@ -1,0 +1,11 @@
+# Which boundaries and which Census are the baseline? (24 Dec 2026)
+
+**Boundaries in force (what this tool measures).** Assembly and Lok Sabha seats drawn by the Delimitation Commission under the order of 2008 (Census 2001 counts), first used in the 2009 Lok Sabha election, with these exceptions: Assam (2023 order, own repository), Jammu and Kashmir (2022 order, 90 seats), and Arunachal Pradesh, Manipur, Nagaland and Jharkhand (older maps still in force; see `docs/STATE_COVERAGE.md`). Seat numbers per state have been frozen on the 1971 Census.
+
+**Population data used.** Census 2011 on those boundaries. So the explorer answers: "who lives in today's seats, by the latest published Census?". It is not what the Commission saw in 2008 (2001 counts), and growth since 2001 explains part of every size spread.
+
+**What the new delimitation will use.** The Delimitation (Second) Bill, 2026 passed the Lok Sabha on 1 December 2026 (363 to 166, SCC Online). The Constitution (132nd Amendment) Bill ties the exercise to the latest published census figures on the date of its commencement, and PRS India reads the April version of the same wording as meaning the 2011 Census, since no later census has been published. It adds 50% to the number of Lok Sabha and assembly seats, freezes inter-state shares until 2051 and brings in women's reservation. We did not re-check the later stages (Rajya Sabha, state ratification, the date the Commission is formed); a Census published before that date would change the baseline.
+
+**So the comparison will work like this.** If the 2011 Census is the base, the tool's current numbers are the "before" side: 2011 people on today's seats. Run the same pipeline on the new outlines (same Census file, same estimator, same indicators) and the "after" side is on identical data, which isolates what the new lines changed. The estimator and `core/build_indicators.py` take any set of seat outlines, so this needs only the new maps. If a later census is used instead, the "before" side should be re-run on that census's counts.
+
+Sources: PRS India (bill summaries and "Issues for consideration", 2026); SCC Online, "Lok Sabha passes Delimitation (Second) Bill, 2026", 2 Dec 2026; LiveLaw on the 132nd Amendment Bill.

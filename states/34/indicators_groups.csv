@@ -1,0 +1,16 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,6.1,30,0.379,0,0,30.7
+state,,Hindu,estimate,87.3,30,0.247,30,30,98.2
+state,,Christian,estimate,6.3,30,0.257,0,0,10.2
+state,,Scheduled Caste,counted,15.7,30,0.255,0,0,34.9
+state,,Scheduled Tribe,counted,0.0,30,,0,0,0.0
+district,Puducherry,Muslim,estimate,3.5,23,0.158,0,0,4.3
+district,Puducherry,Hindu,estimate,90.0,23,0.233,23,23,98.2
+district,Puducherry,Christian,estimate,6.2,23,0.257,0,0,8.5
+district,Puducherry,Scheduled Caste,counted,16.0,23,0.275,0,0,34.9
+district,Puducherry,Scheduled Tribe,counted,0.0,23,,0,0,0.0
+district,Karaikal,Muslim,estimate,14.4,5,0.135,0,0,20.4
+district,Karaikal,Hindu,estimate,76.2,5,0.095,5,5,83.3
+district,Karaikal,Christian,estimate,9.2,5,0.048,0,0,10.2
+district,Karaikal,Scheduled Caste,counted,17.7,5,0.139,0,0,25.0
+district,Karaikal,Scheduled Tribe,counted,0.0,5,,0,0,0.0

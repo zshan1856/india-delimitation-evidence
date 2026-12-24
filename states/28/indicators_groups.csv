@@ -1,0 +1,71 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,7.3,175,0.385,0,0,26.8
+state,,Hindu,estimate,90.9,175,0.319,175,175,99.1
+state,,Christian,estimate,1.4,175,0.316,0,0,9.7
+state,,Scheduled Caste,counted,17.1,175,0.199,0,0,35.0
+state,,Scheduled Tribe,counted,5.3,175,0.483,3,0,91.5
+district,Srikakulam,Muslim,estimate,0.3,10,0.139,0,0,0.7
+district,Srikakulam,Hindu,estimate,98.7,10,0.144,10,10,99.1
+district,Srikakulam,Christian,estimate,0.7,10,0.251,0,0,2.1
+district,Srikakulam,Scheduled Caste,counted,9.5,10,0.154,0,0,14.7
+district,Srikakulam,Scheduled Tribe,counted,6.3,10,0.5,0,0,28.5
+district,Vizianagaram,Muslim,estimate,0.7,9,0.221,0,0,2.0
+district,Vizianagaram,Hindu,estimate,98.1,9,0.152,9,9,98.8
+district,Vizianagaram,Christian,estimate,0.8,9,0.21,0,0,1.4
+district,Vizianagaram,Scheduled Caste,counted,10.6,9,0.054,0,0,12.6
+district,Vizianagaram,Scheduled Tribe,counted,9.7,9,0.631,0,0,41.9
+district,Visakhapatnam,Muslim,estimate,2.0,15,0.278,0,0,3.6
+district,Visakhapatnam,Hindu,estimate,95.7,15,0.233,15,15,98.7
+district,Visakhapatnam,Christian,estimate,1.8,15,0.184,0,0,2.8
+district,Visakhapatnam,Scheduled Caste,counted,7.6,15,0.149,0,0,13.1
+district,Visakhapatnam,Scheduled Tribe,counted,14.6,15,0.874,2,0,91.5
+district,East Godavari,Muslim,estimate,1.5,19,0.221,0,0,3.6
+district,East Godavari,Hindu,estimate,96.7,19,0.163,19,19,98.5
+district,East Godavari,Christian,estimate,1.5,19,0.13,0,0,2.5
+district,East Godavari,Scheduled Caste,counted,18.4,19,0.163,0,0,31.2
+district,East Godavari,Scheduled Tribe,counted,4.1,19,0.757,1,0,68.1
+district,West Godavari,Muslim,estimate,2.2,15,0.122,0,0,4.2
+district,West Godavari,Hindu,estimate,94.8,15,0.21,15,15,97.7
+district,West Godavari,Christian,estimate,2.8,15,0.315,0,0,9.7
+district,West Godavari,Scheduled Caste,counted,20.6,15,0.17,0,0,33.0
+district,West Godavari,Scheduled Tribe,counted,2.8,15,0.575,0,0,24.0
+district,Krishna,Muslim,estimate,6.8,16,0.192,0,0,10.8
+district,Krishna,Hindu,estimate,89.1,16,0.143,16,16,94.7
+district,Krishna,Christian,estimate,3.2,16,0.173,0,0,9.2
+district,Krishna,Scheduled Caste,counted,19.4,16,0.213,0,0,29.5
+district,Krishna,Scheduled Tribe,counted,2.9,16,0.252,0,0,7.7
+district,Guntur,Muslim,estimate,11.4,17,0.132,0,0,16.4
+district,Guntur,Hindu,estimate,86.3,17,0.124,17,17,94.6
+district,Guntur,Christian,estimate,1.9,17,0.13,0,0,3.0
+district,Guntur,Scheduled Caste,counted,19.5,17,0.126,0,0,35.0
+district,Guntur,Scheduled Tribe,counted,5.0,17,0.191,0,0,12.5
+district,Prakasam,Muslim,estimate,6.5,12,0.198,0,0,10.9
+district,Prakasam,Hindu,estimate,92.7,12,0.191,12,12,96.5
+district,Prakasam,Christian,estimate,0.6,12,0.199,0,0,1.1
+district,Prakasam,Scheduled Caste,counted,23.2,12,0.104,0,0,30.9
+district,Prakasam,Scheduled Tribe,counted,4.4,12,0.218,0,0,9.7
+district,Sri Potti Sriramulu Nellore,Muslim,estimate,9.7,10,0.18,0,0,16.1
+district,Sri Potti Sriramulu Nellore,Hindu,estimate,89.1,10,0.172,10,10,93.4
+district,Sri Potti Sriramulu Nellore,Christian,estimate,0.9,10,0.233,0,0,1.6
+district,Sri Potti Sriramulu Nellore,Scheduled Caste,counted,22.5,10,0.141,0,0,31.2
+district,Sri Potti Sriramulu Nellore,Scheduled Tribe,counted,9.7,10,0.192,0,0,16.2
+district,Y.S.R.,Muslim,estimate,15.8,10,0.16,0,0,26.8
+district,Y.S.R.,Hindu,estimate,82.9,10,0.151,10,10,92.5
+district,Y.S.R.,Christian,estimate,0.8,10,0.246,0,0,2.0
+district,Y.S.R.,Scheduled Caste,counted,16.1,10,0.122,0,0,22.4
+district,Y.S.R.,Scheduled Tribe,counted,2.7,10,0.178,0,0,6.3
+district,Kurnool,Muslim,estimate,16.5,14,0.206,0,0,26.6
+district,Kurnool,Hindu,estimate,82.1,14,0.208,14,14,92.6
+district,Kurnool,Christian,estimate,0.8,14,0.264,0,0,1.9
+district,Kurnool,Scheduled Caste,counted,18.2,14,0.069,0,0,24.6
+district,Kurnool,Scheduled Tribe,counted,2.0,14,0.271,0,0,5.2
+district,Anantapur,Muslim,estimate,10.9,14,0.217,0,0,22.9
+district,Anantapur,Hindu,estimate,88.2,14,0.211,14,14,96.3
+district,Anantapur,Christian,estimate,0.5,14,0.174,0,0,1.1
+district,Anantapur,Scheduled Caste,counted,14.3,14,0.117,0,0,22.2
+district,Anantapur,Scheduled Tribe,counted,3.8,14,0.211,0,0,7.4
+district,Chittoor,Muslim,estimate,9.5,14,0.215,0,0,18.0
+district,Chittoor,Hindu,estimate,89.6,14,0.201,14,14,95.9
+district,Chittoor,Christian,estimate,0.6,14,0.226,0,0,1.1
+district,Chittoor,Scheduled Caste,counted,18.9,14,0.198,0,0,32.1
+district,Chittoor,Scheduled Tribe,counted,3.8,14,0.216,0,0,8.6

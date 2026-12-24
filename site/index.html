@@ -55,6 +55,9 @@ a{color:var(--accent)}
 <option value="st">Scheduled Tribe share (%)</option>
 <option value="urban">Urban share (%)</option>
 <option value="people">People in the seat (2011 Census)</option>
+<option value="devabs">Signal: distance from the state's mean seat size (%)</option>
+<option value="indent">Signal: shape indentation (100 minus hull fill, %)</option>
+<option value="nsig">Signal: number of signals on the seat</option>
 </select></label>
 </div>
 </header>
@@ -74,7 +77,7 @@ a{color:var(--accent)}
 </footer>
 <script>
 const $=id=>document.getElementById(id);
-const IND={muslim:'Muslim share',hindu:'Hindu share',christian:'Christian share',sc:'Scheduled Caste share',st:'Scheduled Tribe share',urban:'Urban share',people:'People'};
+const IND={muslim:'Muslim share',hindu:'Hindu share',christian:'Christian share',sc:'Scheduled Caste share',st:'Scheduled Tribe share',urban:'Urban share',people:'People',devabs:'Distance from mean size',indent:'Shape indentation',nsig:'Signals'};
 let D=null,sel=null,selpc=null;
 const fmt=n=>n.toLocaleString('en-IN');
 function color(t){const a=[238,243,248],b=[29,78,137];return 'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*t)).join(',')+')'}
@@ -82,8 +85,8 @@ function getv(s,k){return s[k]}
 function draw(){
   const k=$('ind').value, svg=$('map'); svg.innerHTML='';
   svg.setAttribute('viewBox',D.viewBox.join(' ')); scaleStroke();
-  const vals=D.seats.map(s=>getv(s,k)).filter(v=>v!==null), lo=k==='people'?Math.min(...vals):0, hi=k==='people'?Math.max(...vals):Math.max(10,Math.ceil(Math.max(...vals)/10)*10);
-  $('lo').textContent=k==='people'?fmt(lo):lo+'%'; $('hi').textContent=k==='people'?fmt(hi):hi+'%';
+  const vals=D.seats.map(s=>getv(s,k)).filter(v=>v!==null), lo=k==='people'?Math.min(...vals):0, hi=k==='people'?Math.max(...vals):k==='nsig'?Math.max(2,...vals):Math.max(10,Math.ceil(Math.max(...vals)/10)*10);
+  const pk=!['people','nsig'].includes(k); $('lo').textContent=k==='people'?fmt(lo):lo+(pk?'%':''); $('hi').textContent=k==='people'?fmt(hi):hi+(pk?'%':'');
   D.seats.forEach(s=>{
     const p=document.createElementNS('http://www.w3.org/2000/svg','path');
     p.setAttribute('d',s.d); p.setAttribute('fill',getv(s,k)===null?'#c9c9c9':color((getv(s,k)-lo)/((hi-lo)||1)));
@@ -91,7 +94,7 @@ function draw(){
     p.dataset.n=s.n;
     if(s.covers) p.setAttribute('fill','#c9c9c9');
     p.addEventListener('click',()=>pick(s.n)); p.addEventListener('keydown',e=>{if(e.key==='Enter')pick(s.n)});
-    const t=document.createElementNS('http://www.w3.org/2000/svg','title'); t.textContent=s.name+' ('+s.n+'): '+(s.covers?'not shown (see note)':(s[k]===null?'no data':k==='people'?fmt(s[k]):'about '+s[k]+'%')); p.appendChild(t);
+    const t=document.createElementNS('http://www.w3.org/2000/svg','title'); t.textContent=s.name+' ('+s.n+'): '+(s.covers?'not shown (see note)':(s[k]===null||s[k]===undefined?'no data':k==='people'?fmt(s[k]):k==='nsig'?s[k]+' signal(s)':'about '+s[k]+'%')); p.appendChild(t);
     svg.appendChild(p);
   });
   $('mapnote').textContent=D.seats.some(s=>s.covers)?'Grey shapes cannot be shown as single seats: the outline file has no separate outlines for the city seats inside them.':'';
@@ -111,7 +114,7 @@ function pickPC(k){
   let h='<h2>'+c.name+'<span class="chip">Lok Sabha seat '+c.pc+'</span>'+(c.res?'<span class="chip">reserved '+c.res+'</span>':'')+'</h2>';
   h+='<p class="note">The 2008 order puts '+c.seats.length+' assembly seats in this Lok Sabha seat; they are outlined on the map. Its figures are the sums of those seats\' estimates (2011 Census people on the 2008 outlines).</p>';
   const avg=D.pcs.reduce((a,x)=>a+x.people,0)/D.pcs.length;
-  h+='<p class="note">2011 Census people placed: about '+fmt(c.people)+' (state average per Lok Sabha seat: '+fmt(Math.round(avg))+')</p>';
+  h+='<p class="note">2011 Census people placed: about '+fmt(c.people)+' (state average per Lok Sabha seat: '+fmt(Math.round(avg))+')'+(c.dev!==undefined?'; '+(c.dev>0?'+':'')+c.dev.toFixed(1)+'% against that average':'')+'</p>';
   if(c.flags) h+='<p class="warn"><b>Limit:</b> '+c.flags+'.</p>';
   if(c.relcov!==null&&c.relcov<100) h+='<p class="warn">Religion shares cover only '+c.relcov+'% of this seat\'s people (the rest are in seats without a religion table).</p>';
   h+='<table><tr><th>Group</th><th class="num">This seat</th><th class="num">Plausible range</th><th class="num">State</th></tr>';
@@ -119,6 +122,38 @@ function pickPC(k){
   h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rs)+row('Urban people','urban',rs)+'</table>';
   h+='<p class="note">Assembly seats: '+c.seats.map(n=>{const s=D.seats.find(x=>x.n===n);return s?'<button class="link" onclick="pick('+n+')">'+n+' '+s.name+'</button>':(D.wseats||[]).some(x=>x.n===n)?'<button class="link" onclick="pickW('+n+')">'+n+' '+D.wseats.find(x=>x.n===n).name+'</button>':n}).join(', ')+'</p>';
   h+='<p class="note">The range is the state\'s working range for assembly seats, used here unchanged: errors of the seats partly cancel in a sum, but this has not been tested. It is a placeholder, not a confidence interval.</p>';
+  $('panel').innerHTML=h;
+}
+
+const SIGTXT={SIZE:'Size: 30% or more away from the state\'s mean seat size (2011 people; the order used 2001 counts, so growth explains part of it).',SHAPE:'Shape: unusually indented outline (hull fill under 0.55 and among the least compact tenth in the state). Rivers, hills, coasts and district borders often explain this.',NEIGHBOUR:'Neighbours: under half or over twice the mean size of the seats it touches.',RESERVED_LOW:'Reservation: a reserved seat whose SC or ST share is below the state median across all seats.',SPANS_DISTRICTS:'Districts: 10% or more of its people sit in each of three or more districts.'};
+function indBlock(s){
+  const i=s.ind; if(!i) return '';
+  let h='<h3 style="font-size:15px;margin:12px 0 4px">Signals to look at</h3>';
+  if(i.sig.length) h+='<ul style="margin:4px 0 6px;padding-left:18px;font-size:14px">'+i.sig.map(x=>'<li>'+SIGTXT[x]+'</li>').join('')+'</ul>'; else h+='<p class="note">No signal fired for this seat.</p>';
+  h+='<table><tr><th>Indicator</th><th class="num">This seat</th></tr>';
+  h+='<tr><td>Size against the state mean</td><td class="num">'+(i.dev===null?'not used (size unreliable)':(i.dev>0?'+':'')+i.dev.toFixed(0)+'%')+'</td></tr>';
+  if(i.hull!==null) h+='<tr><td>Shape: hull fill (1 = no indentation)</td><td class="num">'+i.hull.toFixed(2)+(i.hullp!==null?' (less compact than '+(100-i.hullp)+'% of seats)':'')+'</td></tr>';
+  if(i.area!==null) h+='<tr><td>Area</td><td class="num">'+fmt(Math.round(i.area))+' km²</td></tr>';
+  if(i.touch) h+='<tr><td>Seats it touches / its size against their mean</td><td class="num">'+i.touch+(i.nbr!==null?' / '+i.nbr.toFixed(2)+' times':'')+'</td></tr>';
+  if(i.dist) h+='<tr><td>Main district (share of its people)</td><td class="num">'+i.dist+' ('+i.distp+'%)</td></tr>';
+  if(s.res==='SC'&&i.scr) h+='<tr><td>SC share rank among the state\'s seats</td><td class="num">'+i.scr+'</td></tr>';
+  if(s.res==='ST'&&i.str) h+='<tr><td>ST share rank among the state\'s seats</td><td class="num">'+i.str+'</td></tr>';
+  h+='</table><p class="note">Signals are reasons to look, not findings: a pattern is not proof of intent. <button class="link" onclick="showState()">State-level indicators</button></p>';
+  return h;
+}
+function showState(){
+  sel=null; selpc=null; $('pcpick').value=''; $('seatpick').value=''; mark();
+  const I=D.ind; if(!I){return}
+  const st=I.state, g=(k)=>st[k];
+  let h='<h2>'+D.name+'<span class="chip">state indicators</span></h2>';
+  h+='<p class="note">Spread of seat sizes (2011 people on the seats in force; '+g('seats_with_reliable_size')+' of '+g('seats')+' seats used):</p><table>';
+  if(g('mean_people')) h+='<tr><td>Mean seat</td><td class="num">'+fmt(+g('mean_people'))+'</td></tr><tr><td>Smallest / largest</td><td class="num">'+fmt(+g('smallest_people'))+' / '+fmt(+g('largest_people'))+'</td></tr><tr><td>Largest over smallest</td><td class="num">'+g('largest_over_smallest')+' times</td></tr><tr><td>Variation (coefficient) / Gini</td><td class="num">'+g('coefficient_of_variation_pct')+'% / '+g('gini')+'</td></tr><tr><td>Seats more than 10% / 20% / 30% from the mean</td><td class="num">'+g('seats_outside_10pct_of_mean')+' / '+g('seats_outside_20pct_of_mean')+' / '+g('seats_outside_30pct_of_mean')+'</td></tr>';
+  h+='</table><p class="note">The 2008 order used 2001 counts, so some spread is just growth since. A very wide spread is still worth a look.</p>';
+  ['sc','st'].forEach(x=>{ if(g('reserved_'+x+'_seats')) h+='<p class="note"><b>Reserved '+x.toUpperCase()+' seats:</b> '+g('reserved_'+x+'_seats')+'. Of these, '+g('reserved_'+x+'_in_top_'+g('reserved_'+x+'_seats')+'_by_share')+' are among the '+g('reserved_'+x+'_seats')+' seats with the highest '+x.toUpperCase()+' share; the middle reserved seat ranks '+g('reserved_'+x+'_median_rank')+' of '+g('seats')+'. The law asks for the larger shares, not strictly the top ones, and the order used 2001 counts.</p>';});
+  const gs=I.groups.filter(r=>r.scope==='state');
+  if(gs.length){ h+='<h3 style="font-size:15px;margin:12px 0 4px">Where groups live across seats</h3><table><tr><th>Group</th><th class="num">Share</th><th class="num">Dissimilarity</th><th class="num">Seats over 50% (if spread evenly)</th></tr>'+gs.map(r=>'<tr><td>'+r.group+(r.basis==='estimate'?' <span class="note">(estimate)</span>':'')+'</td><td class="num">'+r.group_share_pct+'%</td><td class="num">'+(r.dissimilarity||'-')+'</td><td class="num">'+r.seats_over_half+' ('+r.seats_over_half_if_even+')</td></tr>').join('')+'</table><p class="note">Dissimilarity: 0 = spread like everyone else, 1 = never sharing a seat. More seats over 50% than an even spread would give suggests packing; fewer suggests the group is split across seats. Real settlement is never even, SC and ST seats are reserved by law, and religion is an estimate that is the same for every village in a sub-district, so it understates concentration.</p>'; }
+  const dd=(I.districts||[]).filter(r=>Math.abs(+r.difference)>=0.7).sort((a,b)=>Math.abs(b.difference)-Math.abs(a.difference)).slice(0,6);
+  if(dd.length) h+='<h3 style="font-size:15px;margin:12px 0 4px">Districts with more or fewer seats than their people suggest</h3><table><tr><th>District</th><th class="num">Seats (main district)</th><th class="num">By population</th></tr>'+dd.map(r=>'<tr><td>'+r.district+'</td><td class="num">'+r.seats_by_main_district+'</td><td class="num">'+(+r.seats_by_population).toFixed(1)+'</td></tr>').join('')+'</table><p class="note">Seats are counted in the district that holds most of their people; seats that cross district lines make this approximate.</p>';
   $('panel').innerHTML=h;
 }
 function pickW(n){
@@ -147,6 +182,7 @@ function pick(n){
   if(s.grid) h+='<p class="warn"><b>Grid cross-check:</b> the 1 km population grid puts about '+fmt(s.grid)+' people inside this seat\'s outline, against '+fmt(s.people)+' in our estimate (a gap of more than two times). Most likely the outline or the town shape is off here. Treat the numbers as unreliable.</p>';
   h+='<p class="note">2011 Census people placed in this seat: about '+fmt(s.people)+' (state average per seat: '+fmt(Math.round(avg))+')</p>';
   if(s.people>1.5*avg||s.people<0.5*avg)h+='<p class="warn"><b>Caution:</b> this seat is far from the state average size. Seats in or next to big cities can be shifted, because a town that touches several seats is split between them by a 1 km population grid, which is only approximate for small seats. Treat these numbers with care.</p>';
+  h+=indBlock(s);
   h+='<table><tr><th>Group</th><th class="num">This seat</th><th class="num">Plausible range</th><th class="num">State</th></tr>';
   const row=(lab,k,r)=>{if(s[k]===null)return '';const v=s[k],lo=Math.max(0,v-r),hi=Math.min(100,v+r);return '<tr><td>'+lab+'</td><td class="num">'+v.toFixed(1)+'%</td><td class="num">'+Math.round(lo)+' to '+Math.round(hi)+'%</td><td class="num">'+D.ref[k]+'%</td></tr>'};
   h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rs)+row('Urban people','urban',rs);
@@ -166,7 +202,7 @@ async function load(code){
   const relOpts=['muslim','hindu','christian'];
   [...$('ind').options].forEach(o=>{o.hidden=o.disabled=(!D.has_rel&&relOpts.includes(o.value))});
   if(!D.has_rel&&relOpts.includes($('ind').value))$('ind').value='sc';
-  $('panel').innerHTML='<p class="note">'+D.name+': '+D.seats.length+' of '+D.seats_expected+' seats shown.'+(D.note?' '+D.note:'')+' Click a seat on the map'+((D.pcs&&D.pcs.length)?', or choose a Lok Sabha seat':'')+'.'+((D.wseats&&D.wseats.length)?' '+D.wseats.length+' more city seats are built from ward tables: choose them in the list.':'')+'</p>';
+  $('panel').innerHTML='<p class="note"><button class="link" onclick="showState()">State-level indicators for '+D.name+'</button></p><p class="note">'+D.name+': '+D.seats.length+' of '+D.seats_expected+' seats shown.'+(D.note?' '+D.note:'')+' Click a seat on the map'+((D.pcs&&D.pcs.length)?', or choose a Lok Sabha seat':'')+'.'+((D.wseats&&D.wseats.length)?' '+D.wseats.length+' more city seats are built from ward tables: choose them in the list.':'')+'</p>';
   const sp=$('seatpick'); sp.innerHTML='<option value="">Choose a seat…</option>'+D.seats.map(s=>'<option value="'+s.n+'">'+s.n+' '+s.name+'</option>').join('')+((D.wseats&&D.wseats.length)?'<optgroup label="City seats built from Census wards (no map shape)">'+D.wseats.map(s=>'<option value="w'+s.n+'">'+s.n+' '+s.name+'</option>').join('')+'</optgroup>':'');
   sp.onchange=()=>{if(!sp.value)return; if(sp.value[0]==='w')pickW(+sp.value.slice(1)); else pick(+sp.value)};
   draw();

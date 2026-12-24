@@ -105,6 +105,7 @@ TDT={(a,c):(a,b,c) for (a,b,c) in twn if b=='99999' or b=='00000' or True}
 TDT={}
 for (a,b,c) in twn:
     if b=='99999': TDT.setdefault((a,c),(a,b,c))
+DDA=collections.defaultdict(lambda:collections.defaultdict(float))
 SDA=collections.defaultdict(lambda:collections.defaultdict(float))   # (district,sub-district) -> seat -> rural people (written when SD_OUT is set)
 used=collections.Counter(); lost=collections.Counter(); snapped=collections.Counter(); nomix=collections.Counter(); seen=set()
 # Towns of one district that share a base name ("DMC (U) (Part)"; "Vijayawada (M Corp.)" with "Vijayawada (M Corp. + OG) (Part)") and together hold 100,000 people or more are pooled:
@@ -211,6 +212,7 @@ def process(kind,k,pop,sc,stt,sh,ls,g,gid):
     for s,x in parts:
         w=x/tot; a=acc[s]
         if kind=='rural': SDA[(k[0],k[1])][s]+=pop*w
+        DDA[k[0]][s]+=pop*w   # all people (rural and urban) by district and seat, written when DIST_OUT is set
         a['pop']+=pop*w; a['sc']+=sc*w; a['st']+=stt*w; a[kind]+=pop*w
         for i in range(4): a['rel'][i]+=pop*w*sh[i]
         for i,x in enumerate(ls): LA[s][i]+=pop*w*x
@@ -251,6 +253,10 @@ w.writerow(['seat','name','covers_seats','people_est','urban_pct','sc_pct','st_p
 for s in keys:
     a=acc[s]; P=a['pop'] or 1
     w.writerow([s,nm[s],('%d-%d'%(MERGED[str(s)][0],MERGED[str(s)][-1])) if str(s) in MERGED else '',round(a['pop']),round(100*a['urban']/P,1),round(100*a['sc']/P,1),round(100*a['st']/P,1)]+([round(100*x/(sum(a['rel']) or 1),1) for x in a['rel']] if HAS_REL else ['']*4))
+if os.environ.get('DIST_OUT'):
+    wd=csv.writer(open(os.environ['DIST_OUT'],'w',newline='')); wd.writerow(['district','seat','people'])
+    for d,m in sorted(DDA.items()):
+        for s,v in sorted(m.items()): wd.writerow([d,s,round(v)])
 if os.environ.get('SD_OUT'):
     ws=csv.writer(open(os.environ['SD_OUT'],'w',newline='')); ws.writerow(['district','subdistrict','seat','rural_people'])
     for (d,sd),m in sorted(SDA.items()):

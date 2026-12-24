@@ -1,0 +1,361 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,19.3,403,0.31,10,0,61.3
+state,,Hindu,estimate,79.7,403,0.307,388,403,96.8
+state,,Christian,estimate,0.2,403,0.254,0,0,0.7
+state,,Scheduled Caste,counted,20.7,403,0.162,0,0,46.5
+state,,Scheduled Tribe,counted,0.6,403,0.743,0,0,35.5
+district,Saharanpur,Muslim,estimate,41.9,7,0.129,2,0,51.1
+district,Saharanpur,Hindu,estimate,56.8,7,0.132,4,7,67.0
+district,Saharanpur,Christian,estimate,0.2,7,0.134,0,0,0.3
+district,Saharanpur,Scheduled Caste,counted,22.1,7,0.089,0,0,26.7
+district,Saharanpur,Scheduled Tribe,counted,0.0,7,0.908,0,0,0.1
+district,Muzaffarnagar,Muslim,estimate,41.3,9,0.073,0,0,47.7
+district,Muzaffarnagar,Hindu,estimate,57.5,9,0.079,9,9,66.2
+district,Muzaffarnagar,Christian,estimate,0.2,9,0.161,0,0,0.2
+district,Muzaffarnagar,Scheduled Caste,counted,13.6,9,0.164,0,0,20.3
+district,Muzaffarnagar,Scheduled Tribe,counted,0.0,9,,0,0,0.0
+district,Bijnor,Muslim,estimate,43.1,8,0.087,0,0,49.5
+district,Bijnor,Hindu,estimate,55.1,8,0.087,5,8,59.0
+district,Bijnor,Christian,estimate,0.2,8,0.156,0,0,0.2
+district,Bijnor,Scheduled Caste,counted,21.4,8,0.057,0,0,23.9
+district,Bijnor,Scheduled Tribe,counted,0.1,8,0.762,0,0,0.6
+district,Moradabad,Muslim,estimate,47.0,9,0.111,4,0,54.6
+district,Moradabad,Hindu,estimate,52.3,9,0.113,4,9,67.3
+district,Moradabad,Christian,estimate,0.3,9,0.079,0,0,0.4
+district,Moradabad,Scheduled Caste,counted,15.3,9,0.114,0,0,22.9
+district,Moradabad,Scheduled Tribe,counted,0.0,9,,0,0,0.0
+district,Rampur,Muslim,estimate,50.8,5,0.225,3,5,61.3
+district,Rampur,Hindu,estimate,45.9,5,0.203,2,0,62.6
+district,Rampur,Christian,estimate,0.4,5,0.2,0,0,0.7
+district,Rampur,Scheduled Caste,counted,13.0,5,0.228,0,0,24.5
+district,Rampur,Scheduled Tribe,counted,0.0,5,,0,0,0.0
+district,Jyotiba Phule Nagar,Muslim,estimate,40.8,4,0.132,1,0,53.6
+district,Jyotiba Phule Nagar,Hindu,estimate,58.5,4,0.131,3,4,68.0
+district,Jyotiba Phule Nagar,Christian,estimate,0.3,4,0.115,0,0,0.4
+district,Jyotiba Phule Nagar,Scheduled Caste,counted,17.4,4,0.063,0,0,20.2
+district,Jyotiba Phule Nagar,Scheduled Tribe,counted,0.0,4,,0,0,0.0
+district,Meerut,Muslim,estimate,34.4,7,0.056,0,0,37.7
+district,Meerut,Hindu,estimate,63.5,7,0.066,7,7,67.2
+district,Meerut,Christian,estimate,0.3,7,0.191,0,0,0.5
+district,Meerut,Scheduled Caste,counted,18.2,7,0.045,0,0,20.6
+district,Meerut,Scheduled Tribe,counted,0.1,7,0.585,0,0,0.2
+district,Baghpat,Muslim,estimate,28.3,3,0.006,0,0,28.5
+district,Baghpat,Hindu,estimate,70.1,3,0.005,3,3,70.3
+district,Baghpat,Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Baghpat,Scheduled Caste,counted,11.3,3,0.024,0,0,11.8
+district,Baghpat,Scheduled Tribe,counted,0.0,3,,0,0,0.0
+district,Ghaziabad,Muslim,estimate,25.4,8,0.064,0,0,33.1
+district,Ghaziabad,Hindu,estimate,72.9,8,0.052,8,8,76.2
+district,Ghaziabad,Christian,estimate,0.4,8,0.138,0,0,0.5
+district,Ghaziabad,Scheduled Caste,counted,16.8,8,0.124,0,0,26.9
+district,Ghaziabad,Scheduled Tribe,counted,0.1,8,0.355,0,0,0.2
+district,Gautam Buddha Nagar,Muslim,estimate,15.3,3,0.055,0,0,16.6
+district,Gautam Buddha Nagar,Hindu,estimate,82.5,3,0.072,3,3,85.5
+district,Gautam Buddha Nagar,Christian,estimate,0.4,3,0.202,0,0,0.6
+district,Gautam Buddha Nagar,Scheduled Caste,counted,13.9,3,0.189,0,0,22.2
+district,Gautam Buddha Nagar,Scheduled Tribe,counted,0.1,3,0.295,0,0,0.2
+district,Bulandshahr,Muslim,estimate,22.3,7,0.167,0,0,35.2
+district,Bulandshahr,Hindu,estimate,77.2,7,0.166,7,7,86.6
+district,Bulandshahr,Christian,estimate,0.1,7,0.16,0,0,0.2
+district,Bulandshahr,Scheduled Caste,counted,20.5,7,0.103,0,0,26.5
+district,Bulandshahr,Scheduled Tribe,counted,0.0,7,,0,0,0.0
+district,Aligarh,Muslim,estimate,19.8,7,0.205,0,0,37.6
+district,Aligarh,Hindu,estimate,79.1,7,0.202,7,7,87.4
+district,Aligarh,Christian,estimate,0.2,7,0.164,0,0,0.4
+district,Aligarh,Scheduled Caste,counted,20.6,7,0.065,0,0,28.3
+district,Aligarh,Scheduled Tribe,counted,0.0,7,,0,0,0.0
+district,Mahamaya Nagar,Muslim,estimate,10.2,3,0.129,0,0,14.0
+district,Mahamaya Nagar,Hindu,estimate,89.3,3,0.127,3,3,91.1
+district,Mahamaya Nagar,Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Mahamaya Nagar,Scheduled Caste,counted,24.6,3,0.057,0,0,28.0
+district,Mahamaya Nagar,Scheduled Tribe,counted,0.0,3,,0,0,0.0
+district,Mathura,Muslim,estimate,8.7,5,0.122,0,0,12.0
+district,Mathura,Hindu,estimate,90.6,5,0.115,5,5,95.0
+district,Mathura,Christian,estimate,0.1,5,0.172,0,0,0.2
+district,Mathura,Scheduled Caste,counted,19.8,5,0.047,0,0,23.0
+district,Mathura,Scheduled Tribe,counted,0.0,5,0.573,0,0,0.2
+district,Agra,Muslim,estimate,9.3,9,0.261,0,0,16.0
+district,Agra,Hindu,estimate,88.8,9,0.274,9,9,96.0
+district,Agra,Christian,estimate,0.2,9,0.259,0,0,0.4
+district,Agra,Scheduled Caste,counted,22.4,9,0.057,0,0,25.4
+district,Agra,Scheduled Tribe,counted,0.2,9,0.375,0,0,0.4
+district,Firozabad,Muslim,estimate,12.7,5,0.22,0,0,28.7
+district,Firozabad,Hindu,estimate,85.6,5,0.222,5,5,94.6
+district,Firozabad,Christian,estimate,0.1,5,0.081,0,0,0.2
+district,Firozabad,Scheduled Caste,counted,18.9,5,0.088,0,0,24.2
+district,Firozabad,Scheduled Tribe,counted,0.1,5,0.33,0,0,0.4
+district,Mainpuri,Muslim,estimate,5.4,4,0.105,0,0,7.6
+district,Mainpuri,Hindu,estimate,93.5,4,0.088,4,4,94.6
+district,Mainpuri,Christian,estimate,0.1,4,0.0,0,0,0.1
+district,Mainpuri,Scheduled Caste,counted,19.6,4,0.03,0,0,21.2
+district,Mainpuri,Scheduled Tribe,counted,0.0,4,0.79,0,0,0.1
+district,Budaun,Muslim,estimate,21.5,7,0.125,0,0,27.8
+district,Budaun,Hindu,estimate,77.9,7,0.12,7,7,86.9
+district,Budaun,Christian,estimate,0.2,7,0.155,0,0,0.2
+district,Budaun,Scheduled Caste,counted,17.0,7,0.076,0,0,21.1
+district,Budaun,Scheduled Tribe,counted,0.0,7,,0,0,0.0
+district,Bareilly,Muslim,estimate,34.6,9,0.147,0,0,46.9
+district,Bareilly,Hindu,estimate,63.5,9,0.15,9,9,77.1
+district,Bareilly,Christian,estimate,0.3,9,0.185,0,0,0.6
+district,Bareilly,Scheduled Caste,counted,12.5,9,0.11,0,0,16.3
+district,Bareilly,Scheduled Tribe,counted,0.1,9,0.53,0,0,0.3
+district,Pilibhit,Muslim,estimate,24.3,4,0.079,0,0,27.1
+district,Pilibhit,Hindu,estimate,71.5,4,0.101,4,4,79.6
+district,Pilibhit,Christian,estimate,0.2,4,0.102,0,0,0.2
+district,Pilibhit,Scheduled Caste,counted,16.1,4,0.039,0,0,16.9
+district,Pilibhit,Scheduled Tribe,counted,0.1,4,0.767,0,0,0.3
+district,Shahjahanpur,Muslim,estimate,17.7,6,0.158,0,0,32.5
+district,Shahjahanpur,Hindu,estimate,79.8,6,0.171,6,6,86.6
+district,Shahjahanpur,Christian,estimate,0.1,6,0.22,0,0,0.3
+district,Shahjahanpur,Scheduled Caste,counted,17.8,6,0.119,0,0,25.1
+district,Shahjahanpur,Scheduled Tribe,counted,0.0,6,,0,0,0.0
+district,Kheri,Muslim,estimate,20.1,8,0.062,0,0,25.4
+district,Kheri,Hindu,estimate,76.5,8,0.058,8,8,79.1
+district,Kheri,Christian,estimate,0.2,8,0.063,0,0,0.3
+district,Kheri,Scheduled Caste,counted,26.4,8,0.095,0,0,32.7
+district,Kheri,Scheduled Tribe,counted,1.3,8,0.685,0,0,8.4
+district,Sitapur,Muslim,estimate,19.9,9,0.175,0,0,29.6
+district,Sitapur,Hindu,estimate,79.3,9,0.17,9,9,88.9
+district,Sitapur,Christian,estimate,0.1,9,0.167,0,0,0.2
+district,Sitapur,Scheduled Caste,counted,32.2,9,0.125,0,0,43.0
+district,Sitapur,Scheduled Tribe,counted,0.0,9,0.668,0,0,0.1
+district,Hardoi,Muslim,estimate,13.6,8,0.101,0,0,17.8
+district,Hardoi,Hindu,estimate,85.7,8,0.098,8,8,91.7
+district,Hardoi,Christian,estimate,0.1,8,0.145,0,0,0.2
+district,Hardoi,Scheduled Caste,counted,31.1,8,0.201,0,0,46.5
+district,Hardoi,Scheduled Tribe,counted,0.0,8,,0,0,0.0
+district,Unnao,Muslim,estimate,11.7,6,0.183,0,0,17.2
+district,Unnao,Hindu,estimate,87.8,6,0.181,6,6,93.5
+district,Unnao,Christian,estimate,0.1,6,0.133,0,0,0.2
+district,Unnao,Scheduled Caste,counted,30.3,6,0.12,0,0,38.9
+district,Unnao,Scheduled Tribe,counted,0.1,6,0.302,0,0,0.2
+district,Lucknow,Muslim,estimate,21.5,9,0.15,0,0,26.4
+district,Lucknow,Hindu,estimate,77.1,9,0.157,9,9,89.6
+district,Lucknow,Christian,estimate,0.4,9,0.177,0,0,0.6
+district,Lucknow,Scheduled Caste,counted,20.7,9,0.31,0,0,41.8
+district,Lucknow,Scheduled Tribe,counted,0.2,9,0.193,0,0,0.2
+district,Rae Bareli,Muslim,estimate,12.2,7,0.258,0,0,24.2
+district,Rae Bareli,Hindu,estimate,87.4,7,0.253,7,7,93.7
+district,Rae Bareli,Christian,estimate,0.1,7,0.0,0,0,0.1
+district,Rae Bareli,Scheduled Caste,counted,30.2,7,0.063,0,0,37.7
+district,Rae Bareli,Scheduled Tribe,counted,0.0,7,0.551,0,0,0.1
+district,Farrukhabad,Muslim,estimate,14.7,4,0.131,0,0,21.2
+district,Farrukhabad,Hindu,estimate,84.6,4,0.136,4,4,90.5
+district,Farrukhabad,Christian,estimate,0.2,4,0.252,0,0,0.3
+district,Farrukhabad,Scheduled Caste,counted,16.6,4,0.063,0,0,19.1
+district,Farrukhabad,Scheduled Tribe,counted,0.0,4,,0,0,0.0
+district,Kannauj,Muslim,estimate,16.5,3,0.122,0,0,20.1
+district,Kannauj,Hindu,estimate,83.1,3,0.12,3,3,88.4
+district,Kannauj,Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Kannauj,Scheduled Caste,counted,18.8,3,0.052,0,0,21.0
+district,Kannauj,Scheduled Tribe,counted,0.0,3,,0,0,0.0
+district,Etawah,Muslim,estimate,7.3,3,0.23,0,0,11.8
+district,Etawah,Hindu,estimate,92.1,3,0.23,3,3,95.2
+district,Etawah,Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Etawah,Scheduled Caste,counted,24.6,3,0.108,0,0,30.0
+district,Etawah,Scheduled Tribe,counted,0.0,3,,0,0,0.0
+district,Auraiya,Muslim,estimate,7.4,3,0.053,0,0,8.7
+district,Auraiya,Hindu,estimate,92.3,3,0.051,3,3,93.0
+district,Auraiya,Christian,estimate,0.1,3,0.368,0,0,0.1
+district,Auraiya,Scheduled Caste,counted,28.3,3,0.055,0,0,30.1
+district,Auraiya,Scheduled Tribe,counted,0.0,3,,0,0,0.0
+district,Kanpur Dehat,Muslim,estimate,9.8,4,0.105,0,0,13.4
+district,Kanpur Dehat,Hindu,estimate,89.8,4,0.1,4,4,91.4
+district,Kanpur Dehat,Christian,estimate,0.1,4,0.0,0,0,0.1
+district,Kanpur Dehat,Scheduled Caste,counted,25.6,4,0.018,0,0,26.7
+district,Kanpur Dehat,Scheduled Tribe,counted,0.1,4,0.49,0,0,0.1
+district,Kanpur Nagar,Muslim,estimate,15.7,10,0.197,0,0,21.4
+district,Kanpur Nagar,Hindu,estimate,82.8,10,0.206,10,10,93.1
+district,Kanpur Nagar,Christian,estimate,0.3,10,0.213,0,0,0.5
+district,Kanpur Nagar,Scheduled Caste,counted,17.8,10,0.193,0,0,27.5
+district,Kanpur Nagar,Scheduled Tribe,counted,0.1,10,0.353,0,0,0.1
+district,Jalaun,Muslim,estimate,10.1,3,0.091,0,0,12.9
+district,Jalaun,Hindu,estimate,89.3,3,0.089,3,3,90.9
+district,Jalaun,Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Jalaun,Scheduled Caste,counted,27.8,3,0.028,0,0,29.0
+district,Jalaun,Scheduled Tribe,counted,0.0,3,0.702,0,0,0.1
+district,Jhansi,Muslim,estimate,7.4,4,0.202,0,0,13.8
+district,Jhansi,Hindu,estimate,91.3,4,0.206,4,4,94.4
+district,Jhansi,Christian,estimate,0.4,4,0.229,0,0,0.7
+district,Jhansi,Scheduled Caste,counted,28.2,4,0.122,0,0,35.0
+district,Jhansi,Scheduled Tribe,counted,0.2,4,0.252,0,0,0.3
+district,Lalitpur,Muslim,estimate,2.7,2,0.169,0,0,3.6
+district,Lalitpur,Hindu,estimate,95.2,2,0.165,2,2,96.8
+district,Lalitpur,Christian,estimate,0.1,2,0.0,0,0,0.1
+district,Lalitpur,Scheduled Caste,counted,19.7,2,0.063,0,0,21.8
+district,Lalitpur,Scheduled Tribe,counted,5.8,2,0.082,0,0,6.7
+district,Hamirpur,Muslim,estimate,8.1,2,0.033,0,0,8.6
+district,Hamirpur,Hindu,estimate,91.6,2,0.036,2,2,92.2
+district,Hamirpur,Christian,estimate,0.1,2,0.0,0,0,0.1
+district,Hamirpur,Scheduled Caste,counted,22.0,2,0.025,0,0,22.9
+district,Hamirpur,Scheduled Tribe,counted,0.0,2,0.524,0,0,0.1
+district,Mahoba,Muslim,estimate,6.7,2,0.103,0,0,8.1
+district,Mahoba,Hindu,estimate,92.9,2,0.098,2,2,94.1
+district,Mahoba,Christian,estimate,0.1,2,0.0,0,0,0.1
+district,Mahoba,Scheduled Caste,counted,25.1,2,0.056,0,0,27.0
+district,Mahoba,Scheduled Tribe,counted,0.1,2,0.557,0,0,0.2
+district,Banda,Muslim,estimate,8.6,4,0.041,0,0,9.6
+district,Banda,Hindu,estimate,91.1,4,0.045,4,4,91.9
+district,Banda,Christian,estimate,0.1,4,0.0,0,0,0.1
+district,Banda,Scheduled Caste,counted,21.6,4,0.064,0,0,24.5
+district,Banda,Scheduled Tribe,counted,0.0,4,,0,0,0.0
+district,Chitrakoot,Muslim,estimate,3.5,2,0.015,0,0,3.6
+district,Chitrakoot,Hindu,estimate,96.3,2,0.014,2,2,96.4
+district,Chitrakoot,Christian,estimate,0.1,2,0.0,0,0,0.1
+district,Chitrakoot,Scheduled Caste,counted,27.0,2,0.084,0,0,30.4
+district,Chitrakoot,Scheduled Tribe,counted,0.0,2,0.513,0,0,0.1
+district,Fatehpur,Muslim,estimate,13.3,6,0.105,0,0,17.4
+district,Fatehpur,Hindu,estimate,86.5,6,0.105,6,6,89.8
+district,Fatehpur,Christian,estimate,0.1,6,0.0,0,0,0.1
+district,Fatehpur,Scheduled Caste,counted,24.9,6,0.078,0,0,28.9
+district,Fatehpur,Scheduled Tribe,counted,0.0,6,,0,0,0.0
+district,Pratapgarh,Muslim,estimate,14.1,7,0.093,0,0,18.9
+district,Pratapgarh,Hindu,estimate,85.2,7,0.1,7,7,89.2
+district,Pratapgarh,Christian,estimate,0.1,7,0.109,0,0,0.2
+district,Pratapgarh,Scheduled Caste,counted,22.1,7,0.11,0,0,28.4
+district,Pratapgarh,Scheduled Tribe,counted,0.0,7,0.738,0,0,0.1
+district,Kaushambi,Muslim,estimate,15.5,3,0.108,0,0,18.0
+district,Kaushambi,Hindu,estimate,83.7,3,0.113,3,3,89.2
+district,Kaushambi,Christian,estimate,0.2,3,0.118,0,0,0.2
+district,Kaushambi,Scheduled Caste,counted,32.0,3,0.058,0,0,36.5
+district,Kaushambi,Scheduled Tribe,counted,0.0,3,0.552,0,0,0.1
+district,Allahabad,Muslim,estimate,12.7,12,0.161,0,0,23.7
+district,Allahabad,Hindu,estimate,86.5,12,0.16,12,12,92.9
+district,Allahabad,Christian,estimate,0.2,12,0.274,0,0,0.6
+district,Allahabad,Scheduled Caste,counted,22.1,12,0.101,0,0,29.4
+district,Allahabad,Scheduled Tribe,counted,0.1,12,0.436,0,0,0.3
+district,Bara Banki,Muslim,estimate,22.7,6,0.094,0,0,29.5
+district,Bara Banki,Hindu,estimate,76.7,6,0.094,6,6,84.7
+district,Bara Banki,Christian,estimate,0.2,6,0.142,0,0,0.2
+district,Bara Banki,Scheduled Caste,counted,26.6,6,0.123,0,0,34.8
+district,Bara Banki,Scheduled Tribe,counted,0.0,6,0.815,0,0,0.1
+district,Faizabad,Muslim,estimate,14.8,5,0.182,0,0,23.7
+district,Faizabad,Hindu,estimate,84.7,5,0.183,5,5,91.6
+district,Faizabad,Christian,estimate,0.1,5,0.171,0,0,0.2
+district,Faizabad,Scheduled Caste,counted,22.4,5,0.073,0,0,26.3
+district,Faizabad,Scheduled Tribe,counted,0.0,5,0.809,0,0,0.1
+district,Ambedkar Nagar,Muslim,estimate,16.7,5,0.188,0,0,27.3
+district,Ambedkar Nagar,Hindu,estimate,82.8,5,0.185,5,5,87.2
+district,Ambedkar Nagar,Christian,estimate,0.1,5,0.0,0,0,0.1
+district,Ambedkar Nagar,Scheduled Caste,counted,24.6,5,0.049,0,0,27.2
+district,Ambedkar Nagar,Scheduled Tribe,counted,0.0,5,0.764,0,0,0.1
+district,Sultanpur,Muslim,estimate,17.1,8,0.224,0,0,25.5
+district,Sultanpur,Hindu,estimate,82.2,8,0.216,8,8,91.8
+district,Sultanpur,Christian,estimate,0.1,8,0.091,0,0,0.2
+district,Sultanpur,Scheduled Caste,counted,22.4,8,0.116,0,0,27.0
+district,Sultanpur,Scheduled Tribe,counted,0.0,8,,0,0,0.0
+district,Bahraich,Muslim,estimate,33.3,7,0.085,0,0,39.2
+district,Bahraich,Hindu,estimate,65.9,7,0.086,7,7,74.3
+district,Bahraich,Christian,estimate,0.2,7,0.0,0,0,0.2
+district,Bahraich,Scheduled Caste,counted,14.6,7,0.06,0,0,17.6
+district,Bahraich,Scheduled Tribe,counted,0.3,7,0.863,0,0,2.2
+district,Shrawasti,Muslim,estimate,31.0,2,0.124,0,0,36.8
+district,Shrawasti,Hindu,estimate,68.5,2,0.123,2,2,73.4
+district,Shrawasti,Christian,estimate,0.1,2,0.0,0,0,0.1
+district,Shrawasti,Scheduled Caste,counted,17.1,2,0.096,0,0,19.6
+district,Shrawasti,Scheduled Tribe,counted,0.5,2,0.546,0,0,1.1
+district,Balrampur,Muslim,estimate,37.2,4,0.086,0,0,43.4
+district,Balrampur,Hindu,estimate,62.4,4,0.086,4,4,67.3
+district,Balrampur,Christian,estimate,0.1,4,0.167,0,0,0.2
+district,Balrampur,Scheduled Caste,counted,12.9,4,0.033,0,0,14.0
+district,Balrampur,Scheduled Tribe,counted,1.1,4,0.774,0,0,4.8
+district,Gonda,Muslim,estimate,20.0,7,0.118,0,0,28.5
+district,Gonda,Hindu,estimate,79.6,7,0.118,7,7,88.9
+district,Gonda,Christian,estimate,0.1,7,0.103,0,0,0.2
+district,Gonda,Scheduled Caste,counted,15.5,7,0.053,0,0,18.2
+district,Gonda,Scheduled Tribe,counted,0.0,7,0.72,0,0,0.1
+district,Siddharthnagar,Muslim,estimate,29.2,5,0.084,0,0,36.5
+district,Siddharthnagar,Hindu,estimate,70.0,5,0.09,5,5,77.5
+district,Siddharthnagar,Christian,estimate,0.1,5,0.0,0,0,0.1
+district,Siddharthnagar,Scheduled Caste,counted,15.9,5,0.028,0,0,17.3
+district,Siddharthnagar,Scheduled Tribe,counted,0.5,5,0.112,0,0,0.6
+district,Basti,Muslim,estimate,14.9,5,0.121,0,0,20.9
+district,Basti,Hindu,estimate,84.4,5,0.122,5,5,87.8
+district,Basti,Christian,estimate,0.1,5,0.12,0,0,0.2
+district,Basti,Scheduled Caste,counted,20.9,5,0.05,0,0,24.5
+district,Basti,Scheduled Tribe,counted,0.2,5,0.24,0,0,0.2
+district,Sant Kabir Nagar,Muslim,estimate,23.2,3,0.182,0,0,29.3
+district,Sant Kabir Nagar,Hindu,estimate,76.1,3,0.182,3,3,87.8
+district,Sant Kabir Nagar,Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Sant Kabir Nagar,Scheduled Caste,counted,21.6,3,0.109,0,0,26.9
+district,Sant Kabir Nagar,Scheduled Tribe,counted,0.1,3,0.3,0,0,0.2
+district,Mahrajganj,Muslim,estimate,16.9,5,0.051,0,0,20.5
+district,Mahrajganj,Hindu,estimate,82.0,5,0.047,5,5,83.1
+district,Mahrajganj,Christian,estimate,0.1,5,0.127,0,0,0.2
+district,Mahrajganj,Scheduled Caste,counted,18.4,5,0.036,0,0,20.0
+district,Mahrajganj,Scheduled Tribe,counted,0.6,5,0.191,0,0,1.2
+district,Gorakhpur,Muslim,estimate,9.3,9,0.172,0,0,19.0
+district,Gorakhpur,Hindu,estimate,90.0,9,0.172,9,9,94.3
+district,Gorakhpur,Christian,estimate,0.2,9,0.302,0,0,0.6
+district,Gorakhpur,Scheduled Caste,counted,21.1,9,0.157,0,0,28.0
+district,Gorakhpur,Scheduled Tribe,counted,0.4,9,0.134,0,0,0.7
+district,Kushinagar,Muslim,estimate,17.4,7,0.109,0,0,20.2
+district,Kushinagar,Hindu,estimate,82.1,7,0.107,7,7,88.5
+district,Kushinagar,Christian,estimate,0.1,7,0.159,0,0,0.2
+district,Kushinagar,Scheduled Caste,counted,15.3,7,0.06,0,0,17.9
+district,Kushinagar,Scheduled Tribe,counted,2.3,7,0.09,0,0,3.0
+district,Deoria,Muslim,estimate,11.6,7,0.129,0,0,14.7
+district,Deoria,Hindu,estimate,88.0,7,0.121,7,7,92.3
+district,Deoria,Christian,estimate,0.1,7,0.108,0,0,0.2
+district,Deoria,Scheduled Caste,counted,15.1,7,0.053,0,0,17.3
+district,Deoria,Scheduled Tribe,counted,3.5,7,0.112,0,0,5.1
+district,Azamgarh,Muslim,estimate,15.7,10,0.17,0,0,22.9
+district,Azamgarh,Hindu,estimate,83.9,10,0.17,10,10,92.3
+district,Azamgarh,Christian,estimate,0.1,10,0.0,0,0,0.1
+district,Azamgarh,Scheduled Caste,counted,25.5,10,0.08,0,0,34.9
+district,Azamgarh,Scheduled Tribe,counted,0.2,10,0.223,0,0,0.4
+district,Mau,Muslim,estimate,19.2,4,0.181,0,0,29.3
+district,Mau,Hindu,estimate,80.4,4,0.177,4,4,88.8
+district,Mau,Christian,estimate,0.1,4,0.0,0,0,0.1
+district,Mau,Scheduled Caste,counted,21.2,4,0.106,0,0,27.9
+district,Mau,Scheduled Tribe,counted,1.1,4,0.201,0,0,2.0
+district,Ballia,Muslim,estimate,6.6,7,0.118,0,0,8.7
+district,Ballia,Hindu,estimate,92.7,7,0.121,7,7,96.1
+district,Ballia,Christian,estimate,0.1,7,0.219,0,0,0.3
+district,Ballia,Scheduled Caste,counted,15.3,7,0.148,0,0,21.4
+district,Ballia,Scheduled Tribe,counted,3.4,7,0.08,0,0,4.4
+district,Jaunpur,Muslim,estimate,10.8,9,0.191,0,0,17.8
+district,Jaunpur,Hindu,estimate,88.5,9,0.184,9,9,92.9
+district,Jaunpur,Christian,estimate,0.1,9,0.134,0,0,0.2
+district,Jaunpur,Scheduled Caste,counted,22.0,9,0.061,0,0,28.5
+district,Jaunpur,Scheduled Tribe,counted,0.1,9,0.255,0,0,0.3
+district,Ghazipur,Muslim,estimate,10.1,7,0.179,0,0,17.4
+district,Ghazipur,Hindu,estimate,89.3,7,0.172,7,7,93.7
+district,Ghazipur,Christian,estimate,0.1,7,0.0,0,0,0.1
+district,Ghazipur,Scheduled Caste,counted,20.1,7,0.091,0,0,24.5
+district,Ghazipur,Scheduled Tribe,counted,0.8,7,0.065,0,0,1.0
+district,Chandauli,Muslim,estimate,11.3,4,0.162,0,0,17.0
+district,Chandauli,Hindu,estimate,88.2,4,0.159,4,4,92.0
+district,Chandauli,Christian,estimate,0.1,4,0.158,0,0,0.2
+district,Chandauli,Scheduled Caste,counted,22.6,4,0.092,0,0,28.0
+district,Chandauli,Scheduled Tribe,counted,2.1,4,0.14,0,0,3.2
+district,Varanasi,Muslim,estimate,14.8,8,0.293,0,0,26.5
+district,Varanasi,Hindu,estimate,84.6,8,0.291,8,8,93.5
+district,Varanasi,Christian,estimate,0.2,8,0.174,0,0,0.3
+district,Varanasi,Scheduled Caste,counted,13.3,8,0.18,0,0,20.4
+district,Varanasi,Scheduled Tribe,counted,0.8,8,0.093,0,0,1.0
+district,Sant Ravidas Nagar (Bhadohi),Muslim,estimate,12.8,3,0.143,0,0,15.3
+district,Sant Ravidas Nagar (Bhadohi),Hindu,estimate,86.8,3,0.142,3,3,91.8
+district,Sant Ravidas Nagar (Bhadohi),Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Sant Ravidas Nagar (Bhadohi),Scheduled Caste,counted,22.4,3,0.025,0,0,23.4
+district,Sant Ravidas Nagar (Bhadohi),Scheduled Tribe,counted,0.1,3,0.166,0,0,0.2
+district,Mirzapur,Muslim,estimate,7.8,5,0.119,0,0,9.9
+district,Mirzapur,Hindu,estimate,91.9,5,0.119,5,5,94.0
+district,Mirzapur,Christian,estimate,0.1,5,0.0,0,0,0.1
+district,Mirzapur,Scheduled Caste,counted,26.6,5,0.159,0,0,35.1
+district,Mirzapur,Scheduled Tribe,counted,0.9,5,0.21,0,0,1.6
+district,Sonbhadra,Muslim,estimate,5.6,4,0.067,0,0,7.1
+district,Sonbhadra,Hindu,estimate,93.3,4,0.063,4,4,94.2
+district,Sonbhadra,Christian,estimate,0.2,4,0.269,0,0,0.4
+district,Sonbhadra,Scheduled Caste,counted,22.5,4,0.202,0,0,34.6
+district,Sonbhadra,Scheduled Tribe,counted,21.2,4,0.275,0,0,35.5
+district,Etah,Muslim,estimate,8.3,4,0.058,0,0,9.4
+district,Etah,Hindu,estimate,90.7,4,0.051,4,4,92.4
+district,Etah,Christian,estimate,0.1,4,0.168,0,0,0.2
+district,Etah,Scheduled Caste,counted,16.1,4,0.082,0,0,20.8
+district,Etah,Scheduled Tribe,counted,0.0,4,,0,0,0.0
+district,Kanshiram Nagar,Muslim,estimate,14.8,3,0.063,0,0,16.0
+district,Kanshiram Nagar,Hindu,estimate,84.4,3,0.062,3,3,87.2
+district,Kanshiram Nagar,Christian,estimate,0.1,3,0.169,0,0,0.2
+district,Kanshiram Nagar,Scheduled Caste,counted,17.7,3,0.026,0,0,18.9
+district,Kanshiram Nagar,Scheduled Tribe,counted,0.0,3,,0,0,0.0

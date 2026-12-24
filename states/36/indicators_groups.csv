@@ -1,0 +1,56 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,12.7,119,0.36,0,0,43.5
+state,,Hindu,estimate,85.1,119,0.356,119,119,96.9
+state,,Christian,estimate,1.3,119,0.288,0,0,3.5
+state,,Scheduled Caste,counted,15.4,119,0.166,0,0,30.7
+state,,Scheduled Tribe,counted,9.3,119,0.455,1,0,54.3
+district,532,Muslim,estimate,10.1,10,0.13,0,0,14.3
+district,532,Hindu,estimate,87.5,10,0.097,10,10,91.1
+district,532,Christian,estimate,0.6,10,0.159,0,0,0.9
+district,532,Scheduled Caste,counted,17.8,10,0.137,0,0,30.7
+district,532,Scheduled Tribe,counted,18.0,10,0.384,0,0,45.0
+district,533,Muslim,estimate,15.4,9,0.204,0,0,34.4
+district,533,Hindu,estimate,83.2,9,0.2,9,9,90.7
+district,533,Christian,estimate,0.8,9,0.163,0,0,1.2
+district,533,Scheduled Caste,counted,14.5,9,0.078,0,0,18.3
+district,533,Scheduled Tribe,counted,7.5,9,0.177,0,0,11.7
+district,534,Muslim,estimate,6.5,13,0.268,0,0,14.5
+district,534,Hindu,estimate,92.5,13,0.242,13,13,96.9
+district,534,Christian,estimate,0.7,13,0.156,0,0,1.1
+district,534,Scheduled Caste,counted,18.8,13,0.105,0,0,22.2
+district,534,Scheduled Tribe,counted,2.9,13,0.297,0,0,7.9
+district,535,Muslim,estimate,11.3,10,0.238,0,0,22.9
+district,535,Hindu,estimate,86.9,10,0.23,10,10,93.6
+district,535,Christian,estimate,1.2,10,0.14,0,0,2.0
+district,535,Scheduled Caste,counted,17.6,10,0.077,0,0,22.2
+district,535,Scheduled Tribe,counted,5.5,10,0.316,0,0,14.0
+district,536,Muslim,estimate,42.9,15,0.019,0,0,43.5
+district,536,Hindu,estimate,52.5,15,0.018,15,15,59.1
+district,536,Christian,estimate,2.2,15,0.009,0,0,2.5
+district,536,Scheduled Caste,counted,6.1,15,0.025,0,0,8.7
+district,536,Scheduled Tribe,counted,1.2,15,0.02,0,0,1.6
+district,537,Muslim,estimate,16.2,14,0.152,0,0,22.5
+district,537,Hindu,estimate,79.6,14,0.149,14,14,90.8
+district,537,Christian,estimate,2.6,14,0.151,0,0,3.5
+district,537,Scheduled Caste,counted,11.6,14,0.19,0,0,24.5
+district,537,Scheduled Tribe,counted,3.7,14,0.304,0,0,14.4
+district,538,Muslim,estimate,8.3,14,0.122,0,0,17.9
+district,538,Hindu,estimate,90.6,14,0.12,14,14,94.9
+district,538,Christian,estimate,0.5,14,0.193,0,0,1.0
+district,538,Scheduled Caste,counted,17.5,14,0.089,0,0,23.5
+district,538,Scheduled Tribe,counted,9.0,14,0.29,0,0,20.3
+district,539,Muslim,estimate,5.4,12,0.172,0,0,8.5
+district,539,Hindu,estimate,93.1,12,0.148,12,12,96.1
+district,539,Christian,estimate,1.0,12,0.132,0,0,1.7
+district,539,Scheduled Caste,counted,18.3,12,0.052,0,0,22.5
+district,539,Scheduled Tribe,counted,11.3,12,0.331,0,0,30.6
+district,540,Muslim,estimate,5.6,12,0.26,0,0,12.8
+district,540,Hindu,estimate,93.2,12,0.245,12,12,96.7
+district,540,Christian,estimate,0.9,12,0.191,0,0,1.6
+district,540,Scheduled Caste,counted,17.5,12,0.125,0,0,24.2
+district,540,Scheduled Tribe,counted,15.1,12,0.453,0,0,39.6
+district,541,Muslim,estimate,5.7,10,0.156,0,0,9.8
+district,541,Hindu,estimate,92.8,10,0.135,10,10,96.4
+district,541,Christian,estimate,1.2,10,0.112,0,0,2.0
+district,541,Scheduled Caste,counted,16.5,10,0.149,0,0,27.6
+district,541,Scheduled Tribe,counted,27.3,10,0.371,1,0,54.3

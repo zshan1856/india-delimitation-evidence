@@ -1,0 +1,26 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,8.6,60,0.488,1,0,50.3
+state,,Hindu,estimate,83.4,60,0.301,59,60,97.5
+state,,Christian,estimate,4.4,60,0.378,0,0,17.9
+state,,Scheduled Caste,counted,17.8,60,0.234,0,0,38.8
+state,,Scheduled Tribe,counted,31.8,60,0.532,18,0,94.2
+district,West Tripura,Muslim,estimate,8.8,29,0.507,1,0,50.3
+district,West Tripura,Hindu,estimate,87.7,29,0.354,28,29,97.5
+district,West Tripura,Christian,estimate,3.1,29,0.433,0,0,15.3
+district,West Tripura,Scheduled Caste,counted,19.6,29,0.199,0,0,38.8
+district,West Tripura,Scheduled Tribe,counted,25.0,29,0.556,6,0,94.2
+district,South Tripura,Muslim,estimate,5.7,14,0.311,0,0,16.5
+district,South Tripura,Hindu,estimate,83.8,14,0.161,14,14,91.9
+district,South Tripura,Christian,estimate,4.5,14,0.345,0,0,15.9
+district,South Tripura,Scheduled Caste,counted,16.0,14,0.274,0,0,28.1
+district,South Tripura,Scheduled Tribe,counted,39.6,14,0.495,6,0,81.6
+district,Dhalai,Muslim,estimate,2.2,6,0.351,0,0,4.6
+district,Dhalai,Hindu,estimate,81.4,6,0.259,6,6,91.7
+district,Dhalai,Christian,estimate,6.1,6,0.217,0,0,8.9
+district,Dhalai,Scheduled Caste,counted,16.5,6,0.321,0,0,33.7
+district,Dhalai,Scheduled Tribe,counted,55.1,6,0.416,4,6,81.7
+district,North Tripura,Muslim,estimate,15.2,11,0.423,0,0,35.0
+district,North Tripura,Hindu,estimate,73.2,11,0.181,11,11,86.1
+district,North Tripura,Christian,estimate,6.4,11,0.362,0,0,17.9
+district,North Tripura,Scheduled Caste,counted,16.5,11,0.188,0,0,29.1
+district,North Tripura,Scheduled Tribe,counted,26.0,11,0.53,2,0,73.3

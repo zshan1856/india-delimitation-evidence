@@ -1,0 +1,156 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,12.9,224,0.198,0,0,35.0
+state,,Hindu,estimate,84.0,224,0.208,224,224,97.1
+state,,Christian,estimate,1.9,224,0.513,0,0,10.4
+state,,Scheduled Caste,counted,17.1,224,0.194,0,0,47.2
+state,,Scheduled Tribe,counted,7.0,224,0.397,0,0,39.0
+district,Belgaum,Muslim,estimate,11.1,18,0.118,0,0,21.2
+district,Belgaum,Hindu,estimate,84.5,18,0.104,18,18,89.5
+district,Belgaum,Christian,estimate,0.4,18,0.363,0,0,1.5
+district,Belgaum,Scheduled Caste,counted,12.1,18,0.189,0,0,18.0
+district,Belgaum,Scheduled Tribe,counted,6.2,18,0.4,0,0,23.9
+district,Bagalkot,Muslim,estimate,11.6,7,0.064,0,0,14.0
+district,Bagalkot,Hindu,estimate,86.5,7,0.089,7,7,88.8
+district,Bagalkot,Christian,estimate,0.2,7,0.259,0,0,0.5
+district,Bagalkot,Scheduled Caste,counted,16.9,7,0.039,0,0,19.1
+district,Bagalkot,Scheduled Tribe,counted,5.1,7,0.286,0,0,9.3
+district,Bijapur,Muslim,estimate,17.0,8,0.153,0,0,32.8
+district,Bijapur,Hindu,estimate,82.1,8,0.153,8,8,86.5
+district,Bijapur,Christian,estimate,0.1,8,0.099,0,0,0.2
+district,Bijapur,Scheduled Caste,counted,20.3,8,0.072,0,0,24.7
+district,Bijapur,Scheduled Tribe,counted,1.8,8,0.171,0,0,3.1
+district,Bidar,Muslim,estimate,19.7,6,0.193,0,0,31.3
+district,Bidar,Hindu,estimate,75.7,6,0.199,6,6,86.6
+district,Bidar,Christian,estimate,2.1,6,0.322,0,0,4.4
+district,Bidar,Scheduled Caste,counted,23.5,6,0.094,0,0,31.9
+district,Bidar,Scheduled Tribe,counted,13.8,6,0.144,0,0,17.6
+district,Raichur,Muslim,estimate,14.1,7,0.148,0,0,27.6
+district,Raichur,Hindu,estimate,84.7,7,0.149,7,7,89.0
+district,Raichur,Christian,estimate,0.5,7,0.292,0,0,1.1
+district,Raichur,Scheduled Caste,counted,20.8,7,0.049,0,0,23.2
+district,Raichur,Scheduled Tribe,counted,19.0,7,0.196,0,0,34.2
+district,Koppal,Muslim,estimate,11.7,5,0.15,0,0,17.9
+district,Koppal,Hindu,estimate,87.6,5,0.157,5,5,91.6
+district,Koppal,Christian,estimate,0.3,5,0.257,0,0,0.5
+district,Koppal,Scheduled Caste,counted,18.6,5,0.038,0,0,19.8
+district,Koppal,Scheduled Tribe,counted,11.9,5,0.111,0,0,16.0
+district,Gadag,Muslim,estimate,13.5,4,0.089,0,0,18.1
+district,Gadag,Hindu,estimate,85.2,4,0.09,4,4,87.4
+district,Gadag,Christian,estimate,0.3,4,0.128,0,0,0.5
+district,Gadag,Scheduled Caste,counted,16.3,4,0.096,0,0,20.5
+district,Gadag,Scheduled Tribe,counted,5.8,4,0.089,0,0,7.3
+district,Dharwad,Muslim,estimate,20.9,7,0.173,0,0,27.2
+district,Dharwad,Hindu,estimate,75.3,7,0.186,7,7,83.8
+district,Dharwad,Christian,estimate,1.6,7,0.308,0,0,2.6
+district,Dharwad,Scheduled Caste,counted,9.6,7,0.044,0,0,11.8
+district,Dharwad,Scheduled Tribe,counted,4.7,7,0.113,0,0,6.6
+district,Uttara Kannada,Muslim,estimate,13.1,6,0.056,0,0,16.0
+district,Uttara Kannada,Hindu,estimate,82.5,6,0.075,6,6,85.8
+district,Uttara Kannada,Christian,estimate,3.1,6,0.131,0,0,4.6
+district,Uttara Kannada,Scheduled Caste,counted,8.1,6,0.12,0,0,12.7
+district,Uttara Kannada,Scheduled Tribe,counted,2.4,6,0.382,0,0,5.2
+district,Haveri,Muslim,estimate,18.7,6,0.072,0,0,23.1
+district,Haveri,Hindu,estimate,80.2,6,0.078,6,6,83.7
+district,Haveri,Christian,estimate,0.2,6,0.164,0,0,0.2
+district,Haveri,Scheduled Caste,counted,13.8,6,0.037,0,0,15.3
+district,Haveri,Scheduled Tribe,counted,8.8,6,0.097,0,0,11.2
+district,Bellary,Muslim,estimate,13.1,9,0.207,0,0,23.9
+district,Bellary,Hindu,estimate,85.8,9,0.213,9,9,94.0
+district,Bellary,Christian,estimate,0.6,9,0.255,0,0,1.2
+district,Bellary,Scheduled Caste,counted,21.1,9,0.08,0,0,27.6
+district,Bellary,Scheduled Tribe,counted,18.4,9,0.167,0,0,32.4
+district,Chitradurga,Muslim,estimate,7.8,6,0.211,0,0,14.8
+district,Chitradurga,Hindu,estimate,91.6,6,0.213,6,6,95.5
+district,Chitradurga,Christian,estimate,0.2,6,0.23,0,0,0.4
+district,Chitradurga,Scheduled Caste,counted,23.4,6,0.052,0,0,27.2
+district,Chitradurga,Scheduled Tribe,counted,18.3,6,0.306,0,0,39.0
+district,Davanagere,Muslim,estimate,13.6,8,0.243,0,0,24.2
+district,Davanagere,Hindu,estimate,85.3,8,0.243,8,8,93.8
+district,Davanagere,Christian,estimate,0.3,8,0.311,0,0,0.6
+district,Davanagere,Scheduled Caste,counted,20.2,8,0.16,0,0,26.6
+district,Davanagere,Scheduled Tribe,counted,12.0,8,0.222,0,0,22.7
+district,Shimoga,Muslim,estimate,13.4,7,0.202,0,0,23.2
+district,Shimoga,Hindu,estimate,84.4,7,0.201,7,7,92.1
+district,Shimoga,Christian,estimate,1.5,7,0.221,0,0,3.0
+district,Shimoga,Scheduled Caste,counted,17.6,7,0.178,0,0,24.8
+district,Shimoga,Scheduled Tribe,counted,3.7,7,0.208,0,0,6.3
+district,Udupi,Muslim,estimate,8.3,5,0.086,0,0,10.3
+district,Udupi,Hindu,estimate,85.6,5,0.08,5,5,89.0
+district,Udupi,Christian,estimate,5.6,5,0.111,0,0,6.8
+district,Udupi,Scheduled Caste,counted,6.4,5,0.084,0,0,9.2
+district,Udupi,Scheduled Tribe,counted,4.5,5,0.114,0,0,5.7
+district,Chikmagalur,Muslim,estimate,8.9,5,0.101,0,0,12.5
+district,Chikmagalur,Hindu,estimate,88.3,5,0.115,5,5,91.4
+district,Chikmagalur,Christian,estimate,2.3,5,0.295,0,0,5.6
+district,Chikmagalur,Scheduled Caste,counted,22.3,5,0.089,0,0,28.8
+district,Chikmagalur,Scheduled Tribe,counted,3.9,5,0.263,0,0,8.5
+district,Tumkur,Muslim,estimate,9.2,11,0.213,0,0,25.0
+district,Tumkur,Hindu,estimate,90.1,11,0.213,11,11,94.0
+district,Tumkur,Christian,estimate,0.3,11,0.3,0,0,1.1
+district,Tumkur,Scheduled Caste,counted,18.9,11,0.128,0,0,27.5
+district,Tumkur,Scheduled Tribe,counted,7.8,11,0.246,0,0,17.2
+district,Bangalore,Muslim,estimate,13.0,28,0.05,0,0,13.8
+district,Bangalore,Hindu,estimate,80.3,28,0.051,28,28,87.8
+district,Bangalore,Christian,estimate,5.2,28,0.035,0,0,5.5
+district,Bangalore,Scheduled Caste,counted,12.5,28,0.066,0,0,19.6
+district,Bangalore,Scheduled Tribe,counted,2.0,28,0.058,0,0,2.5
+district,Mandya,Muslim,estimate,4.3,7,0.158,0,0,6.9
+district,Mandya,Hindu,estimate,94.8,7,0.156,7,7,97.1
+district,Mandya,Christian,estimate,0.5,7,0.221,0,0,0.9
+district,Mandya,Scheduled Caste,counted,14.6,7,0.076,0,0,20.8
+district,Mandya,Scheduled Tribe,counted,1.3,7,0.194,0,0,2.3
+district,Hassan,Muslim,estimate,6.8,7,0.178,0,0,14.2
+district,Hassan,Hindu,estimate,91.8,7,0.164,7,7,95.6
+district,Hassan,Christian,estimate,0.9,7,0.243,0,0,1.9
+district,Hassan,Scheduled Caste,counted,19.4,7,0.17,0,0,29.0
+district,Hassan,Scheduled Tribe,counted,1.8,7,0.178,0,0,3.0
+district,Dakshina Kannada,Muslim,estimate,24.0,8,0.09,0,0,27.8
+district,Dakshina Kannada,Hindu,estimate,67.2,8,0.096,8,8,79.2
+district,Dakshina Kannada,Christian,estimate,8.2,8,0.118,0,0,10.4
+district,Dakshina Kannada,Scheduled Caste,counted,7.1,8,0.24,0,0,13.4
+district,Dakshina Kannada,Scheduled Tribe,counted,3.9,8,0.314,0,0,9.4
+district,Kodagu,Muslim,estimate,15.6,2,0.015,0,0,16.0
+district,Kodagu,Hindu,estimate,81.1,2,0.013,2,2,81.5
+district,Kodagu,Christian,estimate,3.0,2,0.008,0,0,3.1
+district,Kodagu,Scheduled Caste,counted,13.2,2,0.113,0,0,16.0
+district,Kodagu,Scheduled Tribe,counted,10.6,2,0.282,0,0,15.6
+district,Mysore,Muslim,estimate,9.7,11,0.319,0,0,19.5
+district,Mysore,Hindu,estimate,87.7,11,0.298,11,11,96.4
+district,Mysore,Christian,estimate,1.3,11,0.269,0,0,2.5
+district,Mysore,Scheduled Caste,counted,17.9,11,0.17,0,0,27.7
+district,Mysore,Scheduled Tribe,counted,11.1,11,0.22,0,0,23.5
+district,Chamarajanagar,Muslim,estimate,4.6,4,0.149,0,0,6.0
+district,Chamarajanagar,Hindu,estimate,92.3,4,0.155,4,4,96.6
+district,Chamarajanagar,Christian,estimate,2.1,4,0.386,0,0,5.4
+district,Chamarajanagar,Scheduled Caste,counted,25.4,4,0.118,0,0,32.2
+district,Chamarajanagar,Scheduled Tribe,counted,11.8,4,0.051,0,0,13.1
+district,Gulbarga,Muslim,estimate,20.0,9,0.195,0,0,35.0
+district,Gulbarga,Hindu,estimate,78.4,9,0.201,9,9,84.8
+district,Gulbarga,Christian,estimate,0.3,9,0.228,0,0,0.6
+district,Gulbarga,Scheduled Caste,counted,25.3,9,0.17,0,0,38.8
+district,Gulbarga,Scheduled Tribe,counted,2.6,9,0.176,0,0,5.7
+district,Yadgir,Muslim,estimate,13.2,4,0.1,0,0,15.9
+district,Yadgir,Hindu,estimate,85.0,4,0.093,4,4,88.1
+district,Yadgir,Christian,estimate,0.7,4,0.391,0,0,1.9
+district,Yadgir,Scheduled Caste,counted,23.2,4,0.054,0,0,25.9
+district,Yadgir,Scheduled Tribe,counted,12.5,4,0.228,0,0,21.2
+district,Kolar,Muslim,estimate,13.0,6,0.151,0,0,19.9
+district,Kolar,Hindu,estimate,85.0,6,0.169,6,6,90.9
+district,Kolar,Christian,estimate,1.7,6,0.23,0,0,3.3
+district,Kolar,Scheduled Caste,counted,30.3,6,0.143,0,0,47.2
+district,Kolar,Scheduled Tribe,counted,5.1,6,0.276,0,0,9.2
+district,Chikkaballapura,Muslim,estimate,11.8,5,0.07,0,0,15.3
+district,Chikkaballapura,Hindu,estimate,87.6,5,0.07,5,5,89.6
+district,Chikkaballapura,Christian,estimate,0.4,5,0.12,0,0,0.5
+district,Chikkaballapura,Scheduled Caste,counted,24.8,5,0.034,0,0,26.6
+district,Chikkaballapura,Scheduled Tribe,counted,12.4,5,0.132,0,0,16.7
+district,Bangalore Rural,Muslim,estimate,9.3,4,0.121,0,0,12.8
+district,Bangalore Rural,Hindu,estimate,89.7,4,0.117,4,4,93.0
+district,Bangalore Rural,Christian,estimate,0.6,4,0.116,0,0,0.9
+district,Bangalore Rural,Scheduled Caste,counted,21.5,4,0.057,0,0,24.9
+district,Bangalore Rural,Scheduled Tribe,counted,5.2,4,0.194,0,0,9.2
+district,Ramanagara,Muslim,estimate,10.7,4,0.084,0,0,14.0
+district,Ramanagara,Hindu,estimate,88.4,4,0.082,4,4,90.2
+district,Ramanagara,Christian,estimate,0.6,4,0.181,0,0,0.9
+district,Ramanagara,Scheduled Caste,counted,18.6,4,0.02,0,0,19.4
+district,Ramanagara,Scheduled Tribe,counted,2.1,4,0.21,0,0,3.7

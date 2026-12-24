@@ -1,0 +1,11 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,12.9,70,0.012,0,0,13.8
+state,,Hindu,estimate,81.7,70,0.014,70,70,85.6
+state,,Christian,estimate,0.9,70,0.017,0,0,0.9
+state,,Scheduled Caste,counted,16.8,70,0.007,0,0,19.6
+state,,Scheduled Tribe,counted,0.0,70,,0,0,0.0
+district,North West,Muslim,estimate,12.9,70,0.012,0,0,13.8
+district,North West,Hindu,estimate,81.7,70,0.014,70,70,85.6
+district,North West,Christian,estimate,0.9,70,0.017,0,0,0.9
+district,North West,Scheduled Caste,counted,16.8,70,0.007,0,0,19.6
+district,North West,Scheduled Tribe,counted,0.0,70,,0,0,0.0

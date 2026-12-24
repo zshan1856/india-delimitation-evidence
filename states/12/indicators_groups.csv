@@ -1,0 +1,76 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,2.0,60,0.298,0,0,4.9
+state,,Hindu,estimate,29.0,60,0.381,8,0,76.3
+state,,Christian,estimate,30.3,60,0.471,13,0,96.5
+state,,Scheduled Caste,counted,0.0,60,,0,0,0.0
+state,,Scheduled Tribe,counted,68.8,60,0.485,52,60,99.5
+district,Tawang,Muslim,estimate,1.6,3,0.143,0,0,1.9
+district,Tawang,Hindu,estimate,23.7,3,0.264,0,0,31.6
+district,Tawang,Christian,estimate,1.6,3,0.209,0,0,2.1
+district,Tawang,Scheduled Caste,counted,0.0,3,,0,0,0.0
+district,Tawang,Scheduled Tribe,counted,69.7,3,0.299,3,3,91.6
+district,West Kameng,Muslim,estimate,2.3,4,0.053,0,0,2.7
+district,West Kameng,Hindu,estimate,36.8,4,0.174,1,0,53.1
+district,West Kameng,Christian,estimate,10.6,4,0.386,0,0,22.3
+district,West Kameng,Scheduled Caste,counted,0.0,4,,0,0,0.0
+district,West Kameng,Scheduled Tribe,counted,55.9,4,0.206,3,4,69.2
+district,East Kameng,Muslim,estimate,0.8,5,0.278,0,0,1.5
+district,East Kameng,Hindu,estimate,16.0,5,0.175,0,0,25.1
+district,East Kameng,Christian,estimate,46.8,5,0.099,2,0,59.8
+district,East Kameng,Scheduled Caste,counted,0.0,5,,0,0,0.0
+district,East Kameng,Scheduled Tribe,counted,91.5,5,0.446,5,5,99.4
+district,Papum Pare,Muslim,estimate,3.5,3,0.198,0,0,4.5
+district,Papum Pare,Hindu,estimate,32.2,3,0.206,0,0,39.0
+district,Papum Pare,Christian,estimate,47.9,3,0.309,2,0,87.6
+district,Papum Pare,Scheduled Caste,counted,0.0,3,,0,0,0.0
+district,Papum Pare,Scheduled Tribe,counted,66.6,3,0.21,3,3,95.3
+district,Upper Subansiri,Muslim,estimate,0.6,4,0.279,0,0,1.2
+district,Upper Subansiri,Hindu,estimate,16.6,4,0.147,0,0,26.7
+district,Upper Subansiri,Christian,estimate,11.0,4,0.087,0,0,14.0
+district,Upper Subansiri,Scheduled Caste,counted,0.0,4,,0,0,0.0
+district,Upper Subansiri,Scheduled Tribe,counted,93.8,4,0.408,4,4,98.9
+district,West Siang,Muslim,estimate,2.0,7,0.329,0,0,4.2
+district,West Siang,Hindu,estimate,14.2,7,0.259,0,0,25.1
+district,West Siang,Christian,estimate,26.8,7,0.245,0,0,46.6
+district,West Siang,Scheduled Caste,counted,0.0,7,,0,0,0.0
+district,West Siang,Scheduled Tribe,counted,82.7,7,0.276,7,7,95.8
+district,East Siang,Muslim,estimate,2.4,5,0.232,0,0,3.9
+district,East Siang,Hindu,estimate,28.8,5,0.183,0,0,38.1
+district,East Siang,Christian,estimate,17.9,5,0.209,0,0,47.1
+district,East Siang,Scheduled Caste,counted,0.0,5,,0,0,0.0
+district,East Siang,Scheduled Tribe,counted,70.6,5,0.289,5,5,89.6
+district,Upper Siang,Muslim,estimate,1.2,2,0.162,0,0,1.5
+district,Upper Siang,Hindu,estimate,14.9,2,0.329,0,0,21.8
+district,Upper Siang,Christian,estimate,15.9,2,0.201,0,0,22.8
+district,Upper Siang,Scheduled Caste,counted,0.0,2,,0,0,0.0
+district,Upper Siang,Scheduled Tribe,counted,80.7,2,0.323,2,2,93.6
+district,Changlang,Muslim,estimate,1.4,5,0.152,0,0,2.4
+district,Changlang,Hindu,estimate,32.1,5,0.038,0,0,35.8
+district,Changlang,Christian,estimate,24.4,5,0.22,0,0,44.6
+district,Changlang,Scheduled Caste,counted,0.0,5,,0,0,0.0
+district,Changlang,Scheduled Tribe,counted,36.5,5,0.343,3,0,96.6
+district,Tirap,Muslim,estimate,1.0,7,0.167,0,0,1.8
+district,Tirap,Hindu,estimate,18.5,7,0.344,0,0,47.9
+district,Tirap,Christian,estimate,74.2,7,0.387,6,7,96.5
+district,Tirap,Scheduled Caste,counted,0.0,7,,0,0,0.0
+district,Tirap,Scheduled Tribe,counted,87.7,7,0.412,7,7,99.0
+district,Lower Subansiri,Muslim,estimate,1.7,3,0.279,0,0,2.6
+district,Lower Subansiri,Hindu,estimate,11.1,3,0.22,0,0,15.2
+district,Lower Subansiri,Christian,estimate,39.3,3,0.354,1,0,55.1
+district,Lower Subansiri,Scheduled Caste,counted,0.0,3,,0,0,0.0
+district,Lower Subansiri,Scheduled Tribe,counted,88.1,3,0.306,3,3,96.1
+district,Kurung Kumey,Muslim,estimate,0.5,4,0.15,0,0,0.7
+district,Kurung Kumey,Hindu,estimate,5.2,4,0.175,0,0,7.5
+district,Kurung Kumey,Christian,estimate,55.8,4,0.379,2,4,81.0
+district,Kurung Kumey,Scheduled Caste,counted,0.0,4,,0,0,0.0
+district,Kurung Kumey,Scheduled Tribe,counted,98.6,4,0.179,4,4,99.5
+district,Lower Dibang Valley,Muslim,estimate,4.1,2,0.102,0,0,4.9
+district,Lower Dibang Valley,Hindu,estimate,53.0,2,0.037,2,2,54.9
+district,Lower Dibang Valley,Christian,estimate,17.2,2,0.051,0,0,18.6
+district,Lower Dibang Valley,Scheduled Caste,counted,0.0,2,,0,0,0.0
+district,Lower Dibang Valley,Scheduled Tribe,counted,47.3,2,0.079,1,0,51.1
+district,Lohit,Muslim,estimate,2.6,4,0.162,0,0,4.0
+district,Lohit,Hindu,estimate,67.9,4,0.137,4,4,76.3
+district,Lohit,Christian,estimate,7.4,4,0.084,0,0,9.0
+district,Lohit,Scheduled Caste,counted,0.0,4,,0,0,0.0
+district,Lohit,Scheduled Tribe,counted,32.4,4,0.047,0,0,36.9

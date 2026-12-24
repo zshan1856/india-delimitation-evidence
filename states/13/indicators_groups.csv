@@ -1,0 +1,61 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,2.5,60,0.442,0,0,9.8
+state,,Hindu,estimate,8.7,60,0.523,0,0,34.0
+state,,Christian,estimate,87.9,60,0.499,60,60,99.3
+state,,Scheduled Caste,counted,0.0,60,,0,0,0.0
+state,,Scheduled Tribe,counted,86.5,60,0.531,59,60,99.4
+district,Mon,Muslim,estimate,1.4,9,0.247,0,0,2.3
+district,Mon,Hindu,estimate,3.2,9,0.349,0,0,6.9
+district,Mon,Christian,estimate,94.6,9,0.255,9,9,98.9
+district,Mon,Scheduled Caste,counted,0.0,9,,0,0,0.0
+district,Mon,Scheduled Tribe,counted,95.5,9,0.424,9,9,99.4
+district,Mokokchung,Muslim,estimate,1.1,10,0.196,0,0,2.0
+district,Mokokchung,Hindu,estimate,5.0,10,0.202,0,0,8.5
+district,Mokokchung,Christian,estimate,93.5,10,0.181,10,10,96.5
+district,Mokokchung,Scheduled Caste,counted,0.0,10,,0,0,0.0
+district,Mokokchung,Scheduled Tribe,counted,91.6,10,0.253,10,10,97.9
+district,Zunheboto,Muslim,estimate,0.6,7,0.203,0,0,0.9
+district,Zunheboto,Hindu,estimate,1.9,7,0.329,0,0,4.0
+district,Zunheboto,Christian,estimate,97.3,7,0.261,7,7,99.2
+district,Zunheboto,Scheduled Caste,counted,0.0,7,,0,0,0.0
+district,Zunheboto,Scheduled Tribe,counted,97.0,7,0.284,7,7,99.2
+district,Wokha,Muslim,estimate,1.5,4,0.265,0,0,2.6
+district,Wokha,Hindu,estimate,3.9,4,0.31,0,0,7.3
+district,Wokha,Christian,estimate,94.3,4,0.292,4,4,98.8
+district,Wokha,Scheduled Caste,counted,0.0,4,,0,0,0.0
+district,Wokha,Scheduled Tribe,counted,93.0,4,0.329,4,4,98.0
+district,Dimapur,Muslim,estimate,8.2,5,0.061,0,0,9.8
+district,Dimapur,Hindu,estimate,29.6,5,0.102,0,0,34.0
+district,Dimapur,Christian,estimate,61.0,5,0.093,5,5,74.4
+district,Dimapur,Scheduled Caste,counted,0.0,5,,0,0,0.0
+district,Dimapur,Scheduled Tribe,counted,58.3,5,0.266,4,5,77.1
+district,Phek,Muslim,estimate,0.6,5,0.128,0,0,0.8
+district,Phek,Hindu,estimate,2.1,5,0.183,0,0,3.1
+district,Phek,Christian,estimate,96.9,5,0.159,5,5,98.5
+district,Phek,Scheduled Caste,counted,0.0,5,,0,0,0.0
+district,Phek,Scheduled Tribe,counted,96.3,5,0.176,5,5,98.6
+district,Tuensang,Muslim,estimate,0.6,7,0.217,0,0,1.2
+district,Tuensang,Hindu,estimate,1.6,7,0.435,0,0,5.3
+district,Tuensang,Christian,estimate,97.5,7,0.347,7,7,99.3
+district,Tuensang,Scheduled Caste,counted,0.0,7,,0,0,0.0
+district,Tuensang,Scheduled Tribe,counted,97.2,7,0.292,7,7,99.2
+district,Longleng,Muslim,estimate,1.4,2,0.136,0,0,1.9
+district,Longleng,Hindu,estimate,2.2,2,0.223,0,0,3.4
+district,Longleng,Christian,estimate,96.2,2,0.187,2,2,97.3
+district,Longleng,Scheduled Caste,counted,0.0,2,,0,0,0.0
+district,Longleng,Scheduled Tribe,counted,95.0,2,0.212,2,2,96.6
+district,Kiphire,Muslim,estimate,0.7,2,0.171,0,0,1.0
+district,Kiphire,Hindu,estimate,1.4,2,0.185,0,0,1.9
+district,Kiphire,Christian,estimate,97.1,2,0.071,2,2,97.5
+district,Kiphire,Scheduled Caste,counted,0.0,2,,0,0,0.0
+district,Kiphire,Scheduled Tribe,counted,96.3,2,0.014,2,2,96.4
+district,Kohima,Muslim,estimate,2.0,7,0.166,0,0,2.6
+district,Kohima,Hindu,estimate,9.7,7,0.241,0,0,14.5
+district,Kohima,Christian,estimate,87.1,7,0.2,7,7,94.7
+district,Kohima,Scheduled Caste,counted,0.0,7,,0,0,0.0
+district,Kohima,Scheduled Tribe,counted,83.0,7,0.342,7,7,98.0
+district,Peren,Muslim,estimate,1.8,2,0.162,0,0,2.7
+district,Peren,Hindu,estimate,4.1,2,0.282,0,0,7.3
+district,Peren,Christian,estimate,90.6,2,0.083,2,2,91.7
+district,Peren,Scheduled Caste,counted,0.0,2,,0,0,0.0
+district,Peren,Scheduled Tribe,counted,89.2,2,0.305,2,2,93.7

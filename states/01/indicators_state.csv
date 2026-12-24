@@ -1,0 +1,12 @@
+key,value,note
+seats,90,
+seats_with_reliable_size,89,"left out: city seats the outline file does not separate, seats split by electors, seats more than 2 times from the 1 km grid"
+mean_people,137632,
+smallest_people,26651,
+largest_people,262383,
+largest_over_smallest,9.85,
+coefficient_of_variation_pct,29.3,
+gini,0.161,
+seats_outside_10pct_of_mean,63,2011 people on a map drawn from 2001 counts: growth since then explains part of any spread
+seats_outside_20pct_of_mean,41,2011 people on a map drawn from 2001 counts: growth since then explains part of any spread
+seats_outside_30pct_of_mean,23,2011 people on a map drawn from 2001 counts: growth since then explains part of any spread

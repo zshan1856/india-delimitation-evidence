@@ -1,0 +1,18 @@
+key,value,note
+seats,60,
+seats_with_reliable_size,50,"left out: city seats the outline file does not separate, seats split by electors, seats more than 2 times from the 1 km grid"
+mean_people,42600,
+smallest_people,1909,
+largest_people,131386,
+largest_over_smallest,68.82,
+coefficient_of_variation_pct,70.8,
+gini,0.383,
+seats_outside_10pct_of_mean,41,2011 people on a map drawn from 2001 counts: growth since then explains part of any spread
+seats_outside_20pct_of_mean,37,2011 people on a map drawn from 2001 counts: growth since then explains part of any spread
+seats_outside_30pct_of_mean,35,2011 people on a map drawn from 2001 counts: growth since then explains part of any spread
+reserved_sc_seats,1,
+reserved_sc_in_top_1_by_share,0,"rank of the seat's share among all seats of the state; the rule asks for the larger shares, not strictly the top"
+reserved_sc_median_rank,3,out of 60 seats; 1 = highest share
+reserved_st_seats,19,
+reserved_st_in_top_19_by_share,18,"rank of the seat's share among all seats of the state; the rule asks for the larger shares, not strictly the top"
+reserved_st_median_rank,10,out of 60 seats; 1 = highest share

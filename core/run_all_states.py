@@ -14,16 +14,18 @@ def run(code, name, outdir, base='seat_estimates_census2011_on_datameet_map'):
     if code in NO_GRID: e.pop('TOWN_GRID_DIR', None)
     if cfg[code].get('pool_all_towns'): e['TOWN_POOL'] = 'all'; e['TOWN_GRID_N'] = '200'   # Delhi: all towns as one pool, split by the grid
     if cfg[code].get('outline_file'): e['DM_AC'] = os.path.join(R, cfg[code]['outline_file'])
-    tmp = f'/tmp/run_all_{code}.csv'
+    tmp = f'/tmp/run_all_{code}.csv'; e['DIST_OUT'] = f'/tmp/run_all_{code}_districts.csv'
     r = subprocess.run(['python3', '-I', 'core/estimate_seats.py', code, name, tmp], env=e, capture_output=True, text=True)
     print(code, cfg[code]['name'], r.stdout.strip().splitlines()[-1][:150] if r.stdout.strip() else r.stderr[-300:], flush=True)
     return tmp, tmp.replace('.csv', '_languages.csv')
 for code in want:
     if code == '28':
         a, b = run('28', 'ANDHRA PRADESH', None)
-        subprocess.run(['python3', '-I', 'core/split_andhra_telangana.py', a, b], env=env, check=True); continue
+        subprocess.run(['python3', '-I', 'core/split_andhra_telangana.py', a, b], env=env, check=True)
+        for c in ('28', '36'): shutil.copy('/tmp/run_all_28_districts.csv', f'states/{c}/seat_districts_census2011.csv')   # undivided district codes; seats pick their own rows
+        continue
     name = cfg[code].get('datameet_name') or DM[code]
     a, b = run(code, name, None)
-    shutil.copy(a, f'states/{code}/seat_estimates_census2011_on_datameet_map.csv'); shutil.copy(b, f'states/{code}/seat_languages_census2011_on_datameet_map.csv')
+    shutil.copy(f'/tmp/run_all_{code}_districts.csv', f'states/{code}/seat_districts_census2011.csv'); shutil.copy(a, f'states/{code}/seat_estimates_census2011_on_datameet_map.csv'); shutil.copy(b, f'states/{code}/seat_languages_census2011_on_datameet_map.csv')
     if cfg[code].get('apportion_pairs'): subprocess.run(['python3', '-I', 'core/apply_pair_apportionment.py', code], check=True)
     if code == '33': subprocess.run(['python3', '-I', 'core/apply_exact_city_counts.py', 'states/33/seat_estimates_census2011_on_datameet_map.csv', 'states/33/chennai_city_seats_from_wards_2011.csv'], check=True)

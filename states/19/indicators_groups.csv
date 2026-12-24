@@ -1,0 +1,101 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,27.0,294,0.398,45,0,86.8
+state,,Hindu,estimate,70.5,294,0.35,246,294,94.6
+state,,Christian,estimate,0.7,294,0.557,0,0,12.9
+state,,Scheduled Caste,counted,23.5,294,0.299,10,0,70.7
+state,,Scheduled Tribe,counted,5.8,294,0.55,0,0,45.9
+district,Darjiling,Muslim,estimate,5.8,6,0.327,0,0,16.2
+district,Darjiling,Hindu,estimate,74.7,6,0.158,6,6,83.4
+district,Darjiling,Christian,estimate,7.4,6,0.204,0,0,12.9
+district,Darjiling,Scheduled Caste,counted,17.4,6,0.406,0,0,36.3
+district,Darjiling,Scheduled Tribe,counted,20.8,6,0.275,0,0,30.4
+district,Jalpaiguri,Muslim,estimate,11.6,12,0.189,0,0,22.7
+district,Jalpaiguri,Hindu,estimate,81.2,12,0.152,12,12,88.7
+district,Jalpaiguri,Christian,estimate,4.9,12,0.351,0,0,12.4
+district,Jalpaiguri,Scheduled Caste,counted,37.7,12,0.312,3,0,70.7
+district,Jalpaiguri,Scheduled Tribe,counted,19.4,12,0.454,0,0,45.9
+district,Koch Bihar,Muslim,estimate,25.3,9,0.163,0,0,36.5
+district,Koch Bihar,Hindu,estimate,74.2,9,0.158,9,9,84.0
+district,Koch Bihar,Christian,estimate,0.2,9,0.201,0,0,0.5
+district,Koch Bihar,Scheduled Caste,counted,50.2,9,0.166,3,9,65.5
+district,Koch Bihar,Scheduled Tribe,counted,0.7,9,0.289,0,0,1.5
+district,Uttar Dinajpur,Muslim,estimate,49.8,9,0.29,5,0,75.9
+district,Uttar Dinajpur,Hindu,estimate,49.4,9,0.293,3,0,77.1
+district,Uttar Dinajpur,Christian,estimate,0.6,9,0.309,0,0,1.7
+district,Uttar Dinajpur,Scheduled Caste,counted,26.9,9,0.208,0,0,44.5
+district,Uttar Dinajpur,Scheduled Tribe,counted,5.4,9,0.158,0,0,7.7
+district,Dakshin Dinajpur,Muslim,estimate,24.6,6,0.296,0,0,37.4
+district,Dakshin Dinajpur,Hindu,estimate,73.6,6,0.275,6,6,93.4
+district,Dakshin Dinajpur,Christian,estimate,1.5,6,0.074,0,0,1.9
+district,Dakshin Dinajpur,Scheduled Caste,counted,28.7,6,0.172,0,0,46.5
+district,Dakshin Dinajpur,Scheduled Tribe,counted,16.6,6,0.133,0,0,25.9
+district,Maldah,Muslim,estimate,51.3,12,0.348,7,12,72.0
+district,Maldah,Hindu,estimate,47.9,12,0.339,5,0,89.2
+district,Maldah,Christian,estimate,0.3,12,0.522,0,0,1.5
+district,Maldah,Scheduled Caste,counted,20.8,12,0.302,0,0,49.4
+district,Maldah,Scheduled Tribe,counted,7.8,12,0.427,0,0,24.2
+district,Murshidabad,Muslim,estimate,66.1,22,0.219,21,22,86.8
+district,Murshidabad,Hindu,estimate,33.4,22,0.219,1,0,55.7
+district,Murshidabad,Christian,estimate,0.3,22,0.453,0,0,1.8
+district,Murshidabad,Scheduled Caste,counted,12.7,22,0.245,0,0,26.7
+district,Murshidabad,Scheduled Tribe,counted,1.3,22,0.463,0,0,6.5
+district,Birbhum,Muslim,estimate,37.1,11,0.244,2,0,62.2
+district,Birbhum,Hindu,estimate,62.3,11,0.24,8,11,74.8
+district,Birbhum,Christian,estimate,0.3,11,0.322,0,0,1.0
+district,Birbhum,Scheduled Caste,counted,29.5,11,0.069,0,0,34.2
+district,Birbhum,Scheduled Tribe,counted,6.9,11,0.261,0,0,14.4
+district,Barddhaman,Muslim,estimate,20.8,25,0.19,0,0,35.7
+district,Barddhaman,Hindu,estimate,77.8,25,0.166,25,25,88.8
+district,Barddhaman,Christian,estimate,0.3,25,0.173,0,0,0.5
+district,Barddhaman,Scheduled Caste,counted,27.4,25,0.152,0,0,38.9
+district,Barddhaman,Scheduled Tribe,counted,6.4,25,0.278,0,0,15.5
+district,Nadia,Muslim,estimate,26.8,17,0.416,3,0,57.8
+district,Nadia,Hindu,estimate,72.1,17,0.402,13,17,90.4
+district,Nadia,Christian,estimate,0.7,17,0.309,0,0,2.5
+district,Nadia,Scheduled Caste,counted,30.0,17,0.229,1,0,55.8
+district,Nadia,Scheduled Tribe,counted,2.7,17,0.22,0,0,7.0
+district,North Twenty Four Parganas,Muslim,estimate,25.9,32,0.388,5,0,67.2
+district,North Twenty Four Parganas,Hindu,estimate,73.4,32,0.377,27,32,87.8
+district,North Twenty Four Parganas,Christian,estimate,0.3,32,0.133,0,0,0.4
+district,North Twenty Four Parganas,Scheduled Caste,counted,21.7,32,0.307,2,0,55.2
+district,North Twenty Four Parganas,Scheduled Tribe,counted,2.6,32,0.415,0,0,24.4
+district,Hugli,Muslim,estimate,15.8,18,0.125,0,0,24.6
+district,Hugli,Hindu,estimate,82.8,18,0.13,18,18,87.6
+district,Hugli,Christian,estimate,0.1,18,0.223,0,0,0.2
+district,Hugli,Scheduled Caste,counted,24.4,18,0.237,0,0,39.2
+district,Hugli,Scheduled Tribe,counted,4.2,18,0.475,0,0,15.5
+district,Bankura,Muslim,estimate,8.2,12,0.308,0,0,16.3
+district,Bankura,Hindu,estimate,84.3,12,0.183,12,12,93.8
+district,Bankura,Christian,estimate,0.1,12,0.331,0,0,0.5
+district,Bankura,Scheduled Caste,counted,32.6,12,0.112,0,0,44.2
+district,Bankura,Scheduled Tribe,counted,10.1,12,0.42,0,0,32.8
+district,Puruliya,Muslim,estimate,7.7,9,0.208,0,0,14.7
+district,Puruliya,Hindu,estimate,81.0,9,0.103,9,9,85.5
+district,Puruliya,Christian,estimate,0.3,9,0.223,0,0,0.6
+district,Puruliya,Scheduled Caste,counted,19.4,9,0.247,0,0,34.2
+district,Puruliya,Scheduled Tribe,counted,18.5,9,0.245,0,0,35.8
+district,Haora,Muslim,estimate,26.2,16,0.052,0,0,34.2
+district,Haora,Hindu,estimate,73.0,16,0.056,16,16,86.0
+district,Haora,Christian,estimate,0.2,16,0.205,0,0,0.3
+district,Haora,Scheduled Caste,counted,15.0,16,0.314,0,0,32.9
+district,Haora,Scheduled Tribe,counted,0.3,16,0.344,0,0,0.7
+district,Kolkata,Muslim,estimate,20.7,17,0.016,0,0,23.4
+district,Kolkata,Hindu,estimate,76.4,17,0.016,17,17,81.7
+district,Kolkata,Christian,estimate,1.0,17,0.07,0,0,2.1
+district,Kolkata,Scheduled Caste,counted,6.3,17,0.108,0,0,14.1
+district,Kolkata,Scheduled Tribe,counted,0.3,17,0.225,0,0,1.5
+district,South Twenty Four Parganas,Muslim,estimate,35.4,26,0.217,2,0,64.7
+district,South Twenty Four Parganas,Hindu,estimate,63.3,26,0.208,24,26,87.9
+district,South Twenty Four Parganas,Christian,estimate,0.8,26,0.378,0,0,4.7
+district,South Twenty Four Parganas,Scheduled Caste,counted,29.8,26,0.208,1,0,61.9
+district,South Twenty Four Parganas,Scheduled Tribe,counted,1.2,26,0.556,0,0,9.9
+district,Paschim Medinipur,Muslim,estimate,10.5,19,0.259,0,0,27.1
+district,Paschim Medinipur,Hindu,estimate,85.5,19,0.223,19,19,94.6
+district,Paschim Medinipur,Christian,estimate,0.4,19,0.432,0,0,2.0
+district,Paschim Medinipur,Scheduled Caste,counted,19.1,19,0.165,0,0,33.9
+district,Paschim Medinipur,Scheduled Tribe,counted,14.8,19,0.373,0,0,35.5
+district,Purba Medinipur,Muslim,estimate,14.6,16,0.206,0,0,26.2
+district,Purba Medinipur,Hindu,estimate,85.2,16,0.205,16,16,92.5
+district,Purba Medinipur,Christian,estimate,0.0,16,0.692,0,0,0.1
+district,Purba Medinipur,Scheduled Caste,counted,14.6,16,0.173,0,0,33.1
+district,Purba Medinipur,Scheduled Tribe,counted,0.6,16,0.504,0,0,4.0

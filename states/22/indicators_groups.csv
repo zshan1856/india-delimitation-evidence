@@ -1,0 +1,86 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,2.0,90,0.321,0,0,7.3
+state,,Hindu,estimate,93.2,90,0.347,90,90,99.1
+state,,Christian,estimate,1.9,90,0.564,0,0,24.5
+state,,Scheduled Caste,counted,12.8,90,0.285,0,0,31.7
+state,,Scheduled Tribe,counted,30.5,90,0.514,26,0,83.4
+district,Koriya,Muslim,estimate,3.9,3,0.13,0,0,5.9
+district,Koriya,Hindu,estimate,91.8,3,0.054,3,3,92.7
+district,Koriya,Christian,estimate,1.4,3,0.063,0,0,1.7
+district,Koriya,Scheduled Caste,counted,8.2,3,0.06,0,0,10.1
+district,Koriya,Scheduled Tribe,counted,46.2,3,0.124,1,0,54.3
+district,Surguja,Muslim,estimate,3.5,8,0.16,0,0,7.3
+district,Surguja,Hindu,estimate,90.1,8,0.172,8,8,94.9
+district,Surguja,Christian,estimate,4.1,8,0.312,0,0,12.4
+district,Surguja,Scheduled Caste,counted,4.9,8,0.073,0,0,6.0
+district,Surguja,Scheduled Tribe,counted,55.2,8,0.225,5,8,74.0
+district,Jashpur,Muslim,estimate,1.8,3,0.144,0,0,2.5
+district,Jashpur,Hindu,estimate,74.0,3,0.084,3,3,78.7
+district,Jashpur,Christian,estimate,22.1,3,0.059,0,0,24.5
+district,Jashpur,Scheduled Caste,counted,5.7,3,0.147,0,0,8.0
+district,Jashpur,Scheduled Tribe,counted,62.5,3,0.108,3,3,67.5
+district,Raigarh,Muslim,estimate,1.2,5,0.227,0,0,2.2
+district,Raigarh,Hindu,estimate,95.2,5,0.336,5,5,99.1
+district,Raigarh,Christian,estimate,3.2,5,0.508,0,0,11.3
+district,Raigarh,Scheduled Caste,counted,15.7,5,0.223,0,0,28.2
+district,Raigarh,Scheduled Tribe,counted,32.1,5,0.402,2,0,66.4
+district,Korba,Muslim,estimate,2.5,4,0.192,0,0,5.1
+district,Korba,Hindu,estimate,94.0,4,0.083,4,4,95.1
+district,Korba,Christian,estimate,1.8,4,0.073,0,0,2.7
+district,Korba,Scheduled Caste,counted,10.4,4,0.162,0,0,13.1
+district,Korba,Scheduled Tribe,counted,40.9,4,0.314,1,0,66.6
+district,Janjgir - Champa,Muslim,estimate,0.9,6,0.173,0,0,1.5
+district,Janjgir - Champa,Hindu,estimate,98.6,6,0.139,6,6,99.1
+district,Janjgir - Champa,Christian,estimate,0.2,6,0.154,0,0,0.3
+district,Janjgir - Champa,Scheduled Caste,counted,24.6,6,0.102,0,0,31.7
+district,Janjgir - Champa,Scheduled Tribe,counted,11.5,6,0.271,0,0,18.4
+district,Bilaspur,Muslim,estimate,2.2,9,0.229,0,0,6.2
+district,Bilaspur,Hindu,estimate,95.4,9,0.152,9,9,97.8
+district,Bilaspur,Christian,estimate,0.8,9,0.231,0,0,2.2
+district,Bilaspur,Scheduled Caste,counted,20.7,9,0.191,0,0,30.0
+district,Bilaspur,Scheduled Tribe,counted,18.7,9,0.43,1,0,58.8
+district,Kabeerdham,Muslim,estimate,1.5,2,0.087,0,0,1.7
+district,Kabeerdham,Hindu,estimate,94.4,2,0.076,2,2,95.2
+district,Kabeerdham,Christian,estimate,0.1,2,0.0,0,0,0.1
+district,Kabeerdham,Scheduled Caste,counted,14.9,2,0.096,0,0,17.4
+district,Kabeerdham,Scheduled Tribe,counted,20.1,2,0.095,0,0,23.1
+district,Rajnandgaon,Muslim,estimate,1.5,6,0.279,0,0,3.9
+district,Rajnandgaon,Hindu,estimate,91.1,6,0.252,6,6,96.2
+district,Rajnandgaon,Christian,estimate,0.3,6,0.328,0,0,0.8
+district,Rajnandgaon,Scheduled Caste,counted,10.2,6,0.112,0,0,13.1
+district,Rajnandgaon,Scheduled Tribe,counted,26.0,6,0.447,1,0,70.0
+district,Durg,Muslim,estimate,2.5,12,0.322,0,0,5.7
+district,Durg,Hindu,estimate,93.6,12,0.305,12,12,98.5
+district,Durg,Christian,estimate,0.7,12,0.342,0,0,1.8
+district,Durg,Scheduled Caste,counted,13.7,12,0.152,0,0,25.5
+district,Durg,Scheduled Tribe,counted,12.0,12,0.459,1,0,53.8
+district,Raipur,Muslim,estimate,2.5,13,0.387,0,0,6.1
+district,Raipur,Hindu,estimate,95.5,13,0.359,13,13,98.7
+district,Raipur,Christian,estimate,0.6,13,0.34,0,0,1.2
+district,Raipur,Scheduled Caste,counted,17.7,13,0.164,0,0,27.1
+district,Raipur,Scheduled Tribe,counted,11.7,13,0.385,0,0,46.3
+district,Mahasamund,Muslim,estimate,1.2,4,0.192,0,0,2.1
+district,Mahasamund,Hindu,estimate,97.6,4,0.152,4,4,98.5
+district,Mahasamund,Christian,estimate,0.5,4,0.131,0,0,0.8
+district,Mahasamund,Scheduled Caste,counted,13.5,4,0.11,0,0,16.2
+district,Mahasamund,Scheduled Tribe,counted,27.2,4,0.096,0,0,32.5
+district,Dhamtari,Muslim,estimate,1.3,3,0.25,0,0,2.2
+district,Dhamtari,Hindu,estimate,97.0,3,0.172,3,3,98.4
+district,Dhamtari,Christian,estimate,0.3,3,0.269,0,0,0.6
+district,Dhamtari,Scheduled Caste,counted,7.4,3,0.146,0,0,10.0
+district,Dhamtari,Scheduled Tribe,counted,26.4,3,0.455,1,0,53.1
+district,Uttar Bastar Kanker,Muslim,estimate,0.8,3,0.14,0,0,1.2
+district,Uttar Bastar Kanker,Hindu,estimate,83.8,3,0.155,3,3,89.4
+district,Uttar Bastar Kanker,Christian,estimate,0.5,3,0.294,0,0,1.0
+district,Uttar Bastar Kanker,Scheduled Caste,counted,4.2,3,0.143,0,0,5.6
+district,Uttar Bastar Kanker,Scheduled Tribe,counted,55.5,3,0.089,2,3,59.8
+district,Bastar,Muslim,estimate,0.9,6,0.371,0,0,2.8
+district,Bastar,Hindu,estimate,90.6,6,0.407,6,6,97.5
+district,Bastar,Christian,estimate,1.8,6,0.345,0,0,5.4
+district,Bastar,Scheduled Caste,counted,2.8,6,0.196,0,0,4.1
+district,Bastar,Scheduled Tribe,counted,66.8,6,0.191,5,6,79.8
+district,Dakshin Bastar Dantewada,Muslim,estimate,1.2,2,0.124,0,0,1.5
+district,Dakshin Bastar Dantewada,Hindu,estimate,96.3,2,0.028,2,2,96.5
+district,Dakshin Bastar Dantewada,Christian,estimate,0.9,2,0.11,0,0,1.1
+district,Dakshin Bastar Dantewada,Scheduled Caste,counted,2.4,2,0.261,0,0,3.6
+district,Dakshin Bastar Dantewada,Scheduled Tribe,counted,76.7,2,0.175,2,2,83.4

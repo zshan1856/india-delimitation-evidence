@@ -1,0 +1,41 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,4.4,60,0.683,0,0,47.1
+state,,Hindu,estimate,11.5,60,0.449,0,0,31.9
+state,,Christian,estimate,74.6,60,0.382,55,60,98.1
+state,,Scheduled Caste,counted,0.6,60,0.495,0,0,4.3
+state,,Scheduled Tribe,counted,86.1,60,0.533,58,60,99.6
+district,West Garo Hills,Muslim,estimate,16.7,14,0.513,0,0,47.1
+district,West Garo Hills,Hindu,estimate,19.0,14,0.16,0,0,27.8
+district,West Garo Hills,Christian,estimate,60.6,14,0.317,11,14,89.3
+district,West Garo Hills,Scheduled Caste,counted,1.4,14,0.366,0,0,4.3
+district,West Garo Hills,Scheduled Tribe,counted,74.0,14,0.44,12,14,97.0
+district,East Garo Hills,Muslim,estimate,1.4,7,0.268,0,0,2.7
+district,East Garo Hills,Hindu,estimate,5.6,7,0.326,0,0,9.8
+district,East Garo Hills,Christian,estimate,90.6,7,0.285,7,7,97.5
+district,East Garo Hills,Scheduled Caste,counted,0.2,7,0.483,0,0,0.7
+district,East Garo Hills,Scheduled Tribe,counted,95.3,7,0.231,7,7,97.9
+district,South Garo Hills,Muslim,estimate,0.7,3,0.031,0,0,0.8
+district,South Garo Hills,Hindu,estimate,6.0,3,0.188,0,0,9.1
+district,South Garo Hills,Christian,estimate,92.4,3,0.135,3,3,94.5
+district,South Garo Hills,Scheduled Caste,counted,0.3,3,0.325,0,0,0.5
+district,South Garo Hills,Scheduled Tribe,counted,92.8,3,0.243,3,3,97.8
+district,West Khasi Hills,Muslim,estimate,0.4,7,0.103,0,0,0.5
+district,West Khasi Hills,Hindu,estimate,1.7,7,0.717,0,0,12.0
+district,West Khasi Hills,Christian,estimate,95.3,7,0.341,7,7,98.1
+district,West Khasi Hills,Scheduled Caste,counted,0.0,7,0.883,0,0,0.3
+district,West Khasi Hills,Scheduled Tribe,counted,97.8,7,0.32,7,7,99.1
+district,Ribhoi,Muslim,estimate,0.7,5,0.133,0,0,1.2
+district,Ribhoi,Hindu,estimate,12.0,5,0.218,0,0,17.6
+district,Ribhoi,Christian,estimate,84.3,5,0.201,5,5,89.7
+district,Ribhoi,Scheduled Caste,counted,0.2,5,0.145,0,0,0.3
+district,Ribhoi,Scheduled Tribe,counted,88.9,5,0.145,5,5,93.3
+district,East Khasi Hills,Muslim,estimate,1.7,17,0.346,0,0,3.2
+district,East Khasi Hills,Hindu,estimate,17.7,17,0.423,0,0,31.9
+district,East Khasi Hills,Christian,estimate,65.8,17,0.237,15,17,86.2
+district,East Khasi Hills,Scheduled Caste,counted,0.7,17,0.39,0,0,3.9
+district,East Khasi Hills,Scheduled Tribe,counted,79.9,17,0.532,17,17,99.6
+district,Jaintia Hills,Muslim,estimate,0.4,7,0.103,0,0,0.5
+district,Jaintia Hills,Hindu,estimate,3.2,7,0.18,0,0,5.4
+district,Jaintia Hills,Christian,estimate,68.8,7,0.085,7,7,73.0
+district,Jaintia Hills,Scheduled Caste,counted,0.3,7,0.404,0,0,0.7
+district,Jaintia Hills,Scheduled Tribe,counted,95.2,7,0.161,7,7,97.9

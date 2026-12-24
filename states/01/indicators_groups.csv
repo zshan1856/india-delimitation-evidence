@@ -1,0 +1,106 @@
+scope,district,group,basis,group_share_pct,seats,dissimilarity,seats_over_half,seats_over_half_if_even,highest_seat_share_pct
+state,,Muslim,estimate,68.8,90,0.787,61,90,99.2
+state,,Hindu,estimate,28.8,90,0.785,29,0,93.4
+state,,Christian,estimate,0.3,90,0.336,0,0,1.3
+state,,Scheduled Caste,counted,7.5,90,0.692,0,0,40.3
+state,,Scheduled Tribe,counted,10.5,90,0.504,2,0,83.1
+district,Kupwara,Muslim,estimate,94.6,6,0.096,6,6,95.9
+district,Kupwara,Hindu,estimate,4.2,6,0.127,0,0,6.0
+district,Kupwara,Christian,estimate,0.2,6,0.066,0,0,0.4
+district,Kupwara,Scheduled Caste,counted,0.1,6,0.232,0,0,0.3
+district,Kupwara,Scheduled Tribe,counted,8.0,6,0.28,0,0,18.5
+district,Badgam,Muslim,estimate,97.6,6,0.143,6,6,98.6
+district,Badgam,Hindu,estimate,1.4,6,0.252,0,0,4.5
+district,Badgam,Christian,estimate,0.2,6,0.104,0,0,0.4
+district,Badgam,Scheduled Caste,counted,0.0,6,0.691,0,0,0.4
+district,Badgam,Scheduled Tribe,counted,3.0,6,0.515,0,0,6.5
+district,Punch,Muslim,estimate,90.6,3,0.153,3,3,93.7
+district,Punch,Hindu,estimate,6.7,3,0.127,0,0,8.5
+district,Punch,Christian,estimate,0.2,3,0.106,0,0,0.2
+district,Punch,Scheduled Caste,counted,0.1,3,0.368,0,0,0.2
+district,Punch,Scheduled Tribe,counted,37.4,3,0.077,0,0,41.6
+district,Rajouri,Muslim,estimate,62.2,5,0.445,3,5,86.3
+district,Rajouri,Hindu,estimate,35.1,5,0.422,2,0,66.1
+district,Rajouri,Christian,estimate,0.2,5,0.085,0,0,0.2
+district,Rajouri,Scheduled Caste,counted,7.6,5,0.461,0,0,24.6
+district,Rajouri,Scheduled Tribe,counted,36.4,5,0.202,1,0,56.1
+district,Kathua,Muslim,estimate,10.5,6,0.197,0,0,16.7
+district,Kathua,Hindu,estimate,87.5,6,0.105,6,6,92.0
+district,Kathua,Christian,estimate,0.3,6,0.403,0,0,0.8
+district,Kathua,Scheduled Caste,counted,23.0,6,0.135,0,0,32.5
+district,Kathua,Scheduled Tribe,counted,8.9,6,0.246,0,0,24.5
+district,Baramula,Muslim,estimate,95.1,7,0.219,7,7,98.5
+district,Baramula,Hindu,estimate,3.1,7,0.239,0,0,5.2
+district,Baramula,Christian,estimate,0.1,7,0.171,0,0,0.2
+district,Baramula,Scheduled Caste,counted,0.1,7,0.358,0,0,0.4
+district,Baramula,Scheduled Tribe,counted,3.7,7,0.478,0,0,15.0
+district,Bandipore,Muslim,estimate,97.3,3,0.359,3,3,98.9
+district,Bandipore,Hindu,estimate,2.2,3,0.387,0,0,14.2
+district,Bandipore,Christian,estimate,0.1,3,0.163,0,0,0.4
+district,Bandipore,Scheduled Caste,counted,0.1,3,0.115,0,0,0.3
+district,Bandipore,Scheduled Tribe,counted,19.8,3,0.378,1,0,83.1
+district,Srinagar,Muslim,estimate,95.2,7,0.012,7,7,95.3
+district,Srinagar,Hindu,estimate,3.5,7,0.01,0,0,3.6
+district,Srinagar,Christian,estimate,0.2,7,0.0,0,0,0.2
+district,Srinagar,Scheduled Caste,counted,0.1,7,0.0,0,0,0.1
+district,Srinagar,Scheduled Tribe,counted,0.7,7,0.225,0,0,1.6
+district,Ganderbal,Muslim,estimate,97.2,2,0.063,2,2,97.6
+district,Ganderbal,Hindu,estimate,2.1,2,0.083,0,0,2.4
+district,Ganderbal,Christian,estimate,0.2,2,0.0,0,0,0.2
+district,Ganderbal,Scheduled Caste,counted,0.1,2,0.423,0,0,0.1
+district,Ganderbal,Scheduled Tribe,counted,16.4,2,0.636,0,0,37.1
+district,Pulwama,Muslim,estimate,95.4,4,0.261,4,4,98.5
+district,Pulwama,Hindu,estimate,2.5,4,0.205,0,0,3.8
+district,Pulwama,Christian,estimate,0.2,4,0.18,0,0,0.4
+district,Pulwama,Scheduled Caste,counted,0.0,4,0.575,0,0,0.1
+district,Pulwama,Scheduled Tribe,counted,3.6,4,0.261,0,0,7.9
+district,Shupiyan,Muslim,estimate,98.5,2,0.233,2,2,99.2
+district,Shupiyan,Hindu,estimate,1.2,2,0.28,0,0,1.8
+district,Shupiyan,Christian,estimate,0.2,2,0.165,0,0,0.2
+district,Shupiyan,Scheduled Caste,counted,0.0,2,,0,0,0.0
+district,Shupiyan,Scheduled Tribe,counted,8.4,2,0.528,0,0,16.3
+district,Anantnag,Muslim,estimate,98.0,7,0.196,7,7,99.2
+district,Anantnag,Hindu,estimate,1.2,7,0.218,0,0,2.6
+district,Anantnag,Christian,estimate,0.1,7,0.083,0,0,0.2
+district,Anantnag,Scheduled Caste,counted,0.1,7,0.687,0,0,0.6
+district,Anantnag,Scheduled Tribe,counted,10.6,7,0.45,0,0,31.7
+district,Kulgam,Muslim,estimate,98.4,3,0.099,3,3,98.9
+district,Kulgam,Hindu,estimate,1.0,3,0.107,0,0,1.3
+district,Kulgam,Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Kulgam,Scheduled Caste,counted,0.0,3,,0,0,0.0
+district,Kulgam,Scheduled Tribe,counted,7.0,3,0.525,0,0,17.7
+district,Doda,Muslim,estimate,54.1,3,0.003,3,3,54.3
+district,Doda,Hindu,estimate,45.4,3,0.003,0,0,45.7
+district,Doda,Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Doda,Scheduled Caste,counted,12.8,3,0.142,0,0,15.2
+district,Doda,Scheduled Tribe,counted,9.9,3,0.185,0,0,12.4
+district,Ramban,Muslim,estimate,69.7,2,0.16,2,2,76.4
+district,Ramban,Hindu,estimate,29.5,2,0.16,0,0,36.2
+district,Ramban,Christian,estimate,0.1,2,0.168,0,0,0.2
+district,Ramban,Scheduled Caste,counted,4.8,2,0.388,0,0,8.4
+district,Ramban,Scheduled Tribe,counted,15.0,2,0.043,0,0,16.1
+district,Kishtwar,Muslim,estimate,58.3,3,0.231,2,3,69.5
+district,Kishtwar,Hindu,estimate,37.6,3,0.154,1,0,51.0
+district,Kishtwar,Christian,estimate,0.1,3,0.0,0,0,0.1
+district,Kishtwar,Scheduled Caste,counted,5.6,3,0.237,0,0,8.8
+district,Kishtwar,Scheduled Tribe,counted,22.0,3,0.206,0,0,29.6
+district,Udhampur,Muslim,estimate,12.2,4,0.093,0,0,15.5
+district,Udhampur,Hindu,estimate,86.6,4,0.092,4,4,89.4
+district,Udhampur,Christian,estimate,0.4,4,0.277,0,0,0.6
+district,Udhampur,Scheduled Caste,counted,25.3,4,0.131,0,0,36.3
+district,Udhampur,Scheduled Tribe,counted,10.0,4,0.207,0,0,17.2
+district,Reasi,Muslim,estimate,48.6,3,0.466,1,0,79.2
+district,Reasi,Hindu,estimate,49.9,3,0.459,2,0,75.4
+district,Reasi,Christian,estimate,0.4,3,0.095,0,0,0.5
+district,Reasi,Scheduled Caste,counted,12.4,3,0.389,0,0,23.1
+district,Reasi,Scheduled Tribe,counted,26.3,3,0.181,0,0,35.5
+district,Jammu,Muslim,estimate,7.2,11,0.196,0,0,12.8
+district,Jammu,Hindu,estimate,84.3,11,0.143,11,11,93.4
+district,Jammu,Christian,estimate,0.8,11,0.193,0,0,1.3
+district,Jammu,Scheduled Caste,counted,24.6,11,0.228,0,0,40.3
+district,Jammu,Scheduled Tribe,counted,4.7,11,0.321,0,0,15.0
+district,Samba,Muslim,estimate,7.3,3,0.021,0,0,7.7
+district,Samba,Hindu,estimate,86.7,3,0.003,3,3,86.8
+district,Samba,Christian,estimate,0.7,3,0.112,0,0,0.9
+district,Samba,Scheduled Caste,counted,28.2,3,0.035,0,0,29.6
+district,Samba,Scheduled Tribe,counted,5.6,3,0.318,0,0,9.9
