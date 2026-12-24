@@ -4,7 +4,7 @@
  "assembly_seats": 90,
  "datameet_name": "CHHATTISGARH",
  "status": "wave 2 draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
- "range_religion": 8,
+ "range_religion": 7,
  "range_sc_st": 12,
  "census_state_id": "22",
  "coverage_pct": 99.22,

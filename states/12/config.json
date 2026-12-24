@@ -5,14 +5,14 @@
  "datameet_name": "ARUNACHAL PRADESH",
  "status": "wave 3 draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
  "range_religion": 13,
- "range_sc_st": 4,
+ "range_sc_st": 3,
  "notes": "The 2008 order did not cover Arunachal Pradesh; the pre-2008 maps are still in force. Delimitation is pending (Parliament passed the Delimitation (Second) Bill on 3 Dec 2026; no new maps yet).",
  "seats_in_outline_file": 60,
  "range_religion_urban": 25,
  "range_placeholder_sc_st": 20,
- "range_sc": 2,
- "range_st": 4,
+ "range_sc": 1,
+ "range_st": 3,
  "range_sc_urban": 13,
- "range_st_urban": 4,
+ "range_st_urban": 3,
  "range_basis": "measured 24 Dec 2026, see docs/RANGES.md: SC larger of own and pooled (5 seats); ST larger of own and pooled (5 seats); religion larger of own and pooled (5 seats)"
 }

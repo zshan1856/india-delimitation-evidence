@@ -22,19 +22,22 @@ DREL={}
 for r in csv.DictReader(open('data/census2011/c01_religion_2011_subdistrict.csv')):
     if r['tru']=='Rural' and r['subdistrict']=='00000' and r['district']!='000' and int(r['total'] or 0):
         t=int(r['total']); DREL[(r['state'],r['district'])]={g:int(r[g] or 0)/t*100 for g in('hindu','muslim','christian')}
-codes=sys.argv[1:] or sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob('states/*/order_extents_2008_units.csv'))
+codes=sys.argv[1:] or sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob('states/*/order_extents_2008_*.csv'))
 summ=[]
 for code in codes:
-    est=glob.glob(f'states/{code}/seat_estimates_*.csv'); ext=f'states/{code}/order_extents_2008_units.csv'; sdf=f'states/{code}/seat_districts_census2011.csv'
+    CC='28' if code in('28','36') else code   # Andhra Pradesh and Telangana are one Census state
+    est=glob.glob(f'states/{code}/seat_estimates_*.csv'); ext=f'states/{code}/order_extents_2008_units.csv'
+    if not os.path.exists(ext): ext=f'states/{code}/order_extents_2008_mandals.csv'
+    sdf=f'states/{code}/seat_districts_census2011.csv'
     if not est or not os.path.exists(ext) or not os.path.exists(sdf): continue
     E={int(r['seat']):r for r in csv.DictReader(open(est[0]))}
-    U={int(r['seat']):[norm(u) for u in r['units_listed_in_order'].split(';') if norm(u)] for r in csv.DictReader(open(ext))}
+    U={int(r['seat']):[norm(u) for u in (r.get('units_listed_in_order') or r['mandals_listed_in_order']).split(';') if norm(u)] for r in csv.DictReader(open(ext))}
     # districts of each seat with >= 10% of its people
     D=collections.defaultdict(dict)
     for r in csv.DictReader(open(sdf)): D[int(r['seat'])][r['district']]=float(r['people'])
     SDN=collections.defaultdict(list)   # (district) -> [(subdistrict, normname)]
     for (s,d,sd),v in SD.items():
-        if s==code and sd!='00000': SDN[d].append((sd,norm(v['name'])))
+        if s==CC and sd!='00000': SDN[d].append((sd,norm(v['name'])))
     match={}   # seat -> list of (district,subdistrict) or None if any unit unmatched
     for seat,us in U.items():
         tot=sum(D[seat].values()) or 1; ds=[d for d,p in D[seat].items() if p/tot>=0.10]
@@ -54,19 +57,19 @@ for code in codes:
         if not v or seat not in E or any(uses[k]>1 for k in v): continue
         e=E[seat]
         if float(e['urban_pct'])>URBAN_MAX: continue
-        t=sum(SD[(code,)+k]['tot'] for k in v if (code,)+k in SD)
-        if t<=0 or any((code,)+k not in SD for k in v): continue
+        t=sum(SD[(CC,)+k]['tot'] for k in v if (CC,)+k in SD)
+        if t<=0 or any((CC,)+k not in SD for k in v): continue
         er=float(e['people_est'])*(1-float(e['urban_pct'])/100)
         if not (COMPLETE[0]<=t/er<=COMPLETE[1]): dropped+=1; continue
-        sc=sum(SD[(code,)+k]['sc'] for k in v)/t*100; st=sum(SD[(code,)+k]['st'] for k in v)/t*100
-        rl=[REL.get((code,)+k) for k in v]; row={'seat':seat,'name':e['name'],'units':len(v),'truth_rural_people':t,'est_people':e['people_est'],'est_urban_pct':e['urban_pct'],
+        sc=sum(SD[(CC,)+k]['sc'] for k in v)/t*100; st=sum(SD[(CC,)+k]['st'] for k in v)/t*100
+        rl=[REL.get((CC,)+k) for k in v]; row={'seat':seat,'name':e['name'],'units':len(v),'truth_rural_people':t,'est_people':e['people_est'],'est_urban_pct':e['urban_pct'],
             'truth_sc':round(sc,1),'est_sc':e['sc_pct'],'truth_st':round(st,1),'est_st':e['st_pct']}
         if all(rl):
             tt=sum(r['total'] for r in rl)
             tp=sum(D[seat].values()) or 1
             for g in('hindu','muslim','christian'):
                 row['truth_'+g]=round(sum(r[g] for r in rl)/tt*100,1); row['est_'+g]=e.get(g+'_pct','')
-                if all((code,d) in DREL for d in D[seat]): row['proxy_'+g]=round(sum(D[seat][d]*DREL[(code,d)][g] for d in D[seat])/tp,1)   # what a district-level rural mix would give (coarser than our estimate)
+                if all((CC,d) in DREL for d in D[seat]): row['proxy_'+g]=round(sum(D[seat][d]*DREL[(CC,d)][g] for d in D[seat])/tp,1)   # what a district-level rural mix would give (coarser than our estimate)
         out.append(row)
     if not out: print(code,'no testable seats'); continue
     cols=[]
