@@ -1,0 +1,46 @@
+# Limitations and blockers
+
+What we looked for, what we found, and what is still missing. Search round 1 was on 24 Dec 2026.
+
+Rule used for every source: credit is not permission to redistribute. A file with an open licence goes into the repository with credit. A file with no licence or a restrictive one may be used to compute our numbers and is cited, but the raw file is not stored (as with the bharatlas Delhi ward file). If nothing usable exists, the gap is listed here with the reason.
+
+## A. Gaps with no usable source found (round 1)
+
+| Gap | What was searched | What exists | Why it is not usable | Status |
+|---|---|---|---|---|
+| Ahmedabad ward polygons in the 2008 order's numbering (seats 45-56) | OpenCity, bharatlas, DataMeet, AMC site, archive projects | OpenCity/bharatlas 48-ward map (CC0-1.0); DataMeet `Ahmedabad/Wards.geojson` (CC BY-SA 2.5 India, 48 features); AMC zone and ward list (names and areas, no polygons) | Both layers are today's ward scheme. The order uses the corporation's 2008 numbering (wards up to 43 plus an outgrowth ward). The pratap1997/Indian-Political-Geo-Data project reached the same conclusion and lists these wards as what would unblock it. | Blocker. Seat counts exist (`states/24/city_seats_from_wards_2011.csv`); shapes, religion and language do not. |
+| Surat 2008 ward polygons (seats 160-167) | same | datta07/INDIAN-SHAPEFILES, 30 wards about 2019 (MIT); ML Infomap 2011 wards (Princeton, restricted, academic use only) | The order cites wards up to 66; the open layer has 30. The 2011 layer is restricted and may not be redistributed. | Blocker. |
+| Indore 2008 wards | same | None in DataMeet's municipal collection | Not published anywhere we could find. Seats 204-208 use Susewind 2014 shapes instead (approximate). | Partly covered by the patch. |
+| Delhi 1997 134-ward map | SEC Delhi, MCD GIS, Stanford/Harvard/NYU PollMap | SEC Delhi pages on the 1997 delimitation and 2007 order maps (PDF); 2022 ward PDFs; ML Infomap 2008 AC layer (restricted) | The 1997 ward shapes are not published as GIS. The 2007 order maps are scanned PDFs; tracing them by hand is possible but not done. | Blocker for Delhi ward-seats; Delhi estimates keep their wide range. |
+| Guwahati seats 33, 35, 36 (Assam repo) | OpenCity, GMC, ASDMA atlas | OpenCity "Guwahati Ward Boundaries 2022" and "Proposed Wards Map by GMDA" (KML, Public Domain); GMC notification of 24 Jan 2022 (60 wards); ASDMA atlas says the 31-ward GIS was supplied by GMC | The shell cannot reach data.opencity.in. The 31-ward GIS is not public. Which ward set the 2023 order cites still has to be checked against its text. | Pending: needs host access (section C). |
+| Raster for city seats (built-up or population grid) | GHSL, WorldPop, CIESIN/SEDAC | GHS-POP and GHS-BUILT-S (100 m); WorldPop India 100 m (2020); CIESIN 1 km 2011 census grid | The shell cannot reach jeodpp.jrc.ec.europa.eu, data.worldpop.org or sedac.ciesin.columbia.edu (proxy refuses). | Pending: needs host access (section C). |
+
+## B. Found but not suitable
+
+- **DataMeet Bangalore `BBMP.geojson`**: 243 wards (the 2022 scheme), CC BY 4.0 per the project page. The 2008 order uses the 198-ward scheme, so it does not fit. The 198-ward map (2015) is on OpenCity (licence not shown on the page we saw).
+- **DataMeet Chennai `Wards.geojson`**: 201 features, post-2011 scheme. OpenCity has a "Chennai GCC Ward Map - 2008" (credit: Arun Ganesh, CC BY-NC-SA 4.0), which would suit the 2008 order and our licence, but OpenCity is blocked from the shell.
+- **ML Infomap 2011 ward layers** (Ahmedabad, Bangalore, Chennai, Delhi, Hyderabad, Indore, Kolkata, Mumbai, Pune, Surat and others; Princeton, Baruch CUNY): restricted to academic access with a "must cite" term; cannot be stored or redistributed. Not used.
+- **bharatlas / OpenCity ward maps** carry mixed vintages, mostly today's wards.
+- **Census 2011 ward tables** (Population Finder "Town with Ward"): numbering is the Census's own, not the corporations' 2008 numbering (Ahmedabad 63 wards, Surat 107). Used where the order's numbers happen to match; otherwise no crosswalk exists.
+
+## C. What would unblock the pending items
+
+1. Allow these hosts for the workspace: `data.opencity.in` (Chennai 2008, BBMP 198, Guwahati KMLs), `sedac.ciesin.columbia.edu`, `jeodpp.jrc.ec.europa.eu`, `data.worldpop.org`.
+2. Or attach the files by hand. Check each licence before it goes into the repository.
+3. Ahmedabad, Surat and Indore 2008 ward maps: ask the corporations or the state election commissions (a formal request; none of these is online).
+4. Delhi 1997 wards: trace from the SEC Delhi 2007-order PDFs, or request the GIS from SEC Delhi.
+
+## D. Other known limits (unchanged)
+
+Order unit lists came from PDF text and summaries and are not compared with the Gazette. Jharkhand police-station boundaries, Manipur and Arunachal edges are rough. Working error ranges are placeholders; shift tests are not re-run for Andhra Pradesh, Telangana and Jammu and Kashmir. Lok Sabha constituencies for Jammu and Kashmir, Assam and six union territories are not built.
+
+## Sources (round 1)
+
+- pratap1997/Indian-Political-Geo-Data, pull request #1 (github.com/pratap1997/Indian-Political-Geo-Data/pull/1)
+- OpenCity: Guwahati Wards Information; BBMP Ward Information; GCC Ward Information (data.opencity.in)
+- bharatlas: Ahmedabad and Surat ward pages (bharatlas.com)
+- DataMeet Municipal Spatial Data (github.com/datameet/Municipal_Spatial_Data; project page projects.datameet.org/Municipal_Spatial_Data)
+- Princeton / AGSL GeoDiscovery and Baruch CUNY listings of ML Infomap ward layers
+- Guwahati Municipal Corporation notification, 24 Jan 2022 (gmc.assam.gov.in); ASDMA Complete Atlas (onlineasdma.assam.gov.in)
+- State Election Commission Delhi, delimitation pages (sec.delhi.gov.in)
+- CIESIN/SEDAC, Spatial Data from the 2011 India Census; WorldPop India 100 m; GHSL (JRC)
