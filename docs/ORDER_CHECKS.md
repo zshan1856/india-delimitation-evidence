@@ -219,3 +219,18 @@ The low Manipur score was partly a text-cutting fault: seat 60's table text runs
 | Manipur | 306 | 39.9% | 74.2% | 85.0% | 93.1% | 18 |
 
 Reading: seat numbers agree (listed villages land in the right seat or its neighbour, e.g. Arunachal 1-2, 10-11, 52-53), so this is not a numbering error. The low scores come from rough outline edges in these hill states (some villages fall in gaps between seats: 18 each) and from 2011 village points that sit near seat borders. In Arunachal two thirds, and in Manipur three quarters, of the misses are within 5 km of the right seat. Treat the seat borders in these two states as approximate at the 5-10 km scale. Nothing in this test calls for changing a seat's outline.
+
+## Hand-checked outline mismatches (24 Dec, exact order text)
+`core/inspect_unit.py` shows, for one Census unit, the seats the order lists it under and where the outline puts its rural people.
+
+Real outline errors, patched (see `data/outlines/SOURCE.md`): Pangi (HP: Churah to Bharmour, 18,868 people), Nawabpet (Rangareddi: Vicarabad to Chevella, 41,283), Pellakur (Nellore: Satyavedu to Sullurpeta, 34,455), Rowthulapudi (East Godavari: Tuni to Prathipadu, 55,235). Himachal seat 1 Churah fell from 122,567 to 103,700 people and Bharmour rose from 76,585 to 95,453.
+
+Not errors (the order itself splits the unit, or the unit system differs):
+- Shimla (HP): the order lists Shimla tehsil in seats 59, 62, 63, 64; the outline puts 61% in 64 and 37% in 62.
+- Ghansali and Kotdwara (Uttarakhand): the order gives most of Ghansali tehsil to seat 9 and only three circles to seat 12; Kotdwar tehsil is split between seats 36 and 41 (outline 56% / 44%).
+- Kamuthi and Mundargi: listed in two seats each, the outline's split follows.
+- Kuthalam (TN): carved out of the 2008 Mayiladuthurai taluk later; the order splits that taluk between seats 161 and 162.
+- Tirupathur (TN, Vellore): order splits Tiruppattur taluk between seats 49 and 50; outline 53% / 46%.
+- Balangir (Odisha): the order lists blocks (Balangir block to seat 68, Loisingha block to 66); the Census unit is the whole tahasil.
+- Rajahmundry Rural: city overlap, not a clear error.
+Still open: Tikrikilla block (Meghalaya, outline 61% in seat 40; the order's list for 44 and 45 uses village names), North Thingdawl (Mizoram).
