@@ -4,9 +4,16 @@
  "assembly_seats": 40,
  "datameet_name": "MIZORAM",
  "status": "wave 2 draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
- "range_religion": 5,
+ "range_religion": 8,
  "range_sc_st": 10,
  "census_state_id": "15",
  "coverage_pct": 100.0,
- "seats_in_outline_file": 40
+ "seats_in_outline_file": 40,
+ "range_religion_urban": 8,
+ "range_placeholder_sc_st": 10,
+ "range_sc": 10,
+ "range_st": 10,
+ "range_sc_urban": 13,
+ "range_st_urban": 10,
+ "range_basis": "measured 24 Dec 2026, see docs/RANGES.md: SC untested, placeholder kept (0 seats in this state); ST untested, placeholder kept (0 seats in this state); religion untested, placeholder kept (0 seats in this state)"
 }

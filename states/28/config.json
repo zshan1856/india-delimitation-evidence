@@ -7,5 +7,12 @@
  "range_religion": 10,
  "range_sc_st": 8,
  "notes": "Census 2011 and the 2008 order are for undivided Andhra Pradesh (code 28, 294 seats). Split into Andhra Pradesh (175) and Telangana (119) by each seat's district in the outline file. Seats keep their 2008 numbers. In 2014 seven mandals of Khammam district moved to Andhra Pradesh; the outlines here do not show that.",
- "seats_in_outline_file": 175
+ "seats_in_outline_file": 175,
+ "range_religion_urban": 10,
+ "range_placeholder_sc_st": 8,
+ "range_sc": 8,
+ "range_st": 8,
+ "range_sc_urban": 13,
+ "range_st_urban": 8,
+ "range_basis": "measured 24 Dec 2026, see docs/RANGES.md: SC untested, placeholder kept (0 seats in this state); ST untested, placeholder kept (0 seats in this state); religion untested, placeholder kept (0 seats in this state)"
 }

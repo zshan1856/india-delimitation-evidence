@@ -8,10 +8,14 @@ python3 core/check_inputs.py
 python3 core/run_all_states.py                                    # estimates for every state (also writes states/*/seat_districts_census2011.csv)
 python3 core/grid_crosscheck.py                                   # seat estimates against the 1 km grid
 python3 core/build_pc_estimates.py data/pc_2008/pc_estimates_2008.csv   # Lok Sabha seats from Table B of the 2008 order
+python3 core/electors_test.py                                     # people against registered electors (needs data/electors, committed)
+python3 core/truth_units.py                                       # share estimates against sums of whole Census units listed by the order
+python3 core/calibrate_ranges.py                                  # working error ranges into states/*/config.json, docs/RANGES_summary.csv
 python3 -W ignore core/build_indicators.py                        # gerrymandering signals per seat, group and state
 python3 core/build_site_data.py
 python3 core/add_pcs_to_site.py
 python3 core/add_indicators_to_site.py
+python3 core/add_electors_to_site.py
 python3 core/check_outputs.py
 if [ "${1:-}" = "--check" ]; then
   if [ -n "$(git status --porcelain states data site docs)" ]; then echo "REBUILD DIFFERS from the committed files:"; git status --short states data site docs | head -30; exit 1; fi

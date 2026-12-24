@@ -8,5 +8,12 @@
  "range_religion": 20,
  "range_sc_st": 30,
  "notes": "2022 Delimitation Order maps (90 seats). Census 2011 counts the old state including Ladakh, so the Leh and Kargil people are not in any seat. Hazratbal (about 611,000) and Ganderbal (+43% against its district total) show the one-polygon town spread: Srinagar city is spread evenly by area over the seats it overlaps.",
- "seats_in_outline_file": 90
+ "seats_in_outline_file": 90,
+ "range_religion_urban": 20,
+ "range_placeholder_sc_st": 30,
+ "range_sc": 30,
+ "range_st": 30,
+ "range_sc_urban": 30,
+ "range_st_urban": 30,
+ "range_basis": "measured 24 Dec 2026, see docs/RANGES.md: SC untested, placeholder kept (0 seats in this state); ST untested, placeholder kept (0 seats in this state); religion untested, placeholder kept (0 seats in this state)"
 }

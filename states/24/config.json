@@ -34,5 +34,12 @@
   ]
  },
  "range_religion": 8,
- "range_sc_st": 13
+ "range_sc_st": 14,
+ "range_religion_urban": 8,
+ "range_placeholder_sc_st": 13,
+ "range_sc": 2,
+ "range_st": 14,
+ "range_sc_urban": 13,
+ "range_st_urban": 14,
+ "range_basis": "measured 24 Dec 2026, see docs/RANGES.md: SC larger of own and pooled (10 seats); ST larger of own and pooled (10 seats); religion larger of own and pooled (10 seats)"
 }

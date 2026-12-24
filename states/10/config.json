@@ -5,6 +5,13 @@
  "status": "wave 1, audit stage (M2)",
  "census_state_id": "10",
  "notes": "Seat counts as in the DataMeet file; verify against the delimitation order before release (see DATA_GAPS.md).",
- "range_religion": 10,
- "range_sc_st": 5
+ "range_religion": 8,
+ "range_sc_st": 1,
+ "range_religion_urban": 10,
+ "range_placeholder_sc_st": 5,
+ "range_sc": 1,
+ "range_st": 1,
+ "range_sc_urban": 13,
+ "range_st_urban": 1,
+ "range_basis": "measured 24 Dec 2026, see docs/RANGES.md: SC own (57 seats); ST own (57 seats); religion own (57 seats)"
 }

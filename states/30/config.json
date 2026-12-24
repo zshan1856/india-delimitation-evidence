@@ -8,5 +8,12 @@
  "range_sc_st": 25,
  "census_state_id": "30",
  "coverage_pct": 97.86,
- "seats_in_outline_file": 40
+ "seats_in_outline_file": 40,
+ "range_religion_urban": 50,
+ "range_placeholder_sc_st": 25,
+ "range_sc": 25,
+ "range_st": 25,
+ "range_sc_urban": 25,
+ "range_st_urban": 25,
+ "range_basis": "measured 24 Dec 2026, see docs/RANGES.md: SC untested, placeholder kept (0 seats in this state); ST untested, placeholder kept (0 seats in this state); religion untested, placeholder kept (0 seats in this state)"
 }

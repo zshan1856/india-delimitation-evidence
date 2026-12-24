@@ -1,0 +1,6 @@
+seat,name,units,truth_rural_people,est_people,est_urban_pct,truth_sc,est_sc,truth_st,est_st,truth_hindu,est_hindu,proxy_hindu,truth_muslim,est_muslim,proxy_muslim,truth_christian,est_christian,proxy_christian
+6,Pratappur (ST),2,292846,326133,5.7,5.0,4.9,62.6,60.7,91.8,91.3,91.1,1.9,2.5,2.6,0.8,1.2,3.9
+14,Pathalgaon (ST),2,329396,295954,7.3,6.5,8.0,69.4,64.7,79.0,78.7,74.3,0.6,1.3,1.3,18.6,19.2,22.4
+26,Lormi,1,259703,266769,5.7,27.8,26.6,16.1,16.6,96.3,96.0,97.3,0.6,0.9,0.8,0.1,0.2,0.3
+61,Gunderdehi,2,382653,307991,4.4,9.3,11.2,30.2,18.6,96.5,97.2,97.1,0.3,0.5,0.5,0.1,0.1,0.1
+79,Antagarh (ST),2,232197,254535,6.7,2.2,2.5,50.0,49.1,85.0,85.2,83.3,0.1,0.5,0.3,1.0,1.0,0.5

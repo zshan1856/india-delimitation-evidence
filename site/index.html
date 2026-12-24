@@ -106,11 +106,12 @@ function mark(){
   const P=selpc===null?null:(D.pcs||[]).find(x=>x.pc===selpc);
   document.querySelectorAll('#map path').forEach(p=>{const n=+p.dataset.n;p.classList.toggle('sel',n===sel);p.classList.toggle('dim',!!P&&!P.seats.includes(n));p.classList.toggle('inpc',!!P&&P.seats.includes(n))});
 }
+function rngOf(u){const R=D.ranges||{},urb=u>=30,f=(a,b,c)=>(urb?R[b]:R[a])??c;return {rr:f('rel','relu',D.range_religion),rsc:f('sc','scu',D.range_sc_st),rst:f('st','stu',D.range_sc_st),urb:urb}}
 function pcOf(n){return (D.pcs||[]).find(x=>x.seats.includes(n))}
 function pcLine(n){const c=pcOf(n);return c?'<p class="note">Lok Sabha seat: <button class="link" onclick="pickPC('+c.pc+')">'+c.name+(c.res?' ('+c.res+')':'')+'</button></p>':''}
 function pickPC(k){
   selpc=k; sel=null; $('pcpick').value=k; $('seatpick').value=''; mark();
-  const c=D.pcs.find(x=>x.pc===k), rr=D.range_religion, rs=D.range_sc_st;
+  const c=D.pcs.find(x=>x.pc===k), RG=rngOf(c.urban!==null&&c.urban!==undefined?c.urban:0), rr=RG.rr, rs=RG.rsc, rst=RG.rst;
   let h='<h2>'+c.name+'<span class="chip">Lok Sabha seat '+c.pc+'</span>'+(c.res?'<span class="chip">reserved '+c.res+'</span>':'')+'</h2>';
   h+='<p class="note">The 2008 order puts '+c.seats.length+' assembly seats in this Lok Sabha seat; they are outlined on the map. Its figures are the sums of those seats\' estimates (2011 Census people on the 2008 outlines).</p>';
   const avg=D.pcs.reduce((a,x)=>a+x.people,0)/D.pcs.length;
@@ -119,9 +120,9 @@ function pickPC(k){
   if(c.relcov!==null&&c.relcov<100) h+='<p class="warn">Religion shares cover only '+c.relcov+'% of this seat\'s people (the rest are in seats without a religion table).</p>';
   h+='<table><tr><th>Group</th><th class="num">This seat</th><th class="num">Plausible range</th><th class="num">State</th></tr>';
   const row=(lab,k,r)=>{if(c[k]===null||(!D.has_rel&&['hindu','muslim','christian','other'].includes(k)))return '';const v=c[k],lo=Math.max(0,v-r),hi=Math.min(100,v+r);return '<tr><td>'+lab+'</td><td class="num">'+v.toFixed(1)+'%</td><td class="num">'+Math.round(lo)+' to '+Math.round(hi)+'%</td><td class="num">'+D.ref[k]+'%</td></tr>'};
-  h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rs)+row('Urban people','urban',rs)+'</table>';
+  h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rst)+row('Urban people','urban',Math.max(rs,rst))+'</table>';
   h+='<p class="note">Assembly seats: '+c.seats.map(n=>{const s=D.seats.find(x=>x.n===n);return s?'<button class="link" onclick="pick('+n+')">'+n+' '+s.name+'</button>':(D.wseats||[]).some(x=>x.n===n)?'<button class="link" onclick="pickW('+n+')">'+n+' '+D.wseats.find(x=>x.n===n).name+'</button>':n}).join(', ')+'</p>';
-  h+='<p class="note">The range is the state\'s working range for assembly seats, used here unchanged: errors of the seats partly cancel in a sum, but this has not been tested. It is a placeholder, not a confidence interval.</p>';
+  h+='<p class="note">The range is the working range for this kind of seat ('+(RG.urb?'urban':'rural')+', from the state\'s measured errors), used here unchanged for the sum of the seats. Errors of the seats may partly cancel, but that has not been tested. How the ranges were measured: docs/RANGES.md in the repository.</p>';
   $('panel').innerHTML=h;
 }
 
@@ -171,7 +172,7 @@ function pickW(n){
 }
 function pick(n){
   sel=n; selpc=null; $('pcpick').value=''; mark(); $('seatpick').value=n;
-  const s=D.seats.find(x=>x.n===n), rr=D.range_religion, rs=D.range_sc_st;
+  const s=D.seats.find(x=>x.n===n), RG=rngOf(s.urban), rr=RG.rr, rs=RG.rsc, rst=RG.rst;
   let h='<h2>'+s.name+'<span class="chip">seat '+s.n+'</span>'+(s.res?'<span class="chip">reserved '+s.res+'</span>':'')+'</h2>';
   h+=pcLine(n);
   if(s.covers){
@@ -183,9 +184,10 @@ function pick(n){
   h+='<p class="note">2011 Census people placed in this seat: about '+fmt(s.people)+' (state average per seat: '+fmt(Math.round(avg))+')</p>';
   if(s.people>1.5*avg||s.people<0.5*avg)h+='<p class="warn"><b>Caution:</b> this seat is far from the state average size. Seats in or next to big cities can be shifted, because a town that touches several seats is split between them by a 1 km population grid, which is only approximate for small seats. Treat these numbers with care.</p>';
   h+=indBlock(s);
+  if(s.el){const dv=s.el[2],a=Math.abs(dv),lim=s.urban>=30?0.5:0.25,cls=a>lim?'warn':'note';h+='<p class="'+cls+'"><b>Electors check:</b> '+fmt(s.el[0])+' registered electors in '+s.el[1]+' on these boundaries, '+(dv>=0?'+':'')+(dv*100).toFixed(0)+'% against the usual electors-per-person of this state\'s '+(s.urban>=30?'urban':'rural')+' seats. '+(a>lim?'Far from usual: our people count for this seat may be too '+(dv>0?'low':'high')+' (or the seat is unusual: migration, many young people).':'Within the usual spread; this does not prove the count is right.')+'</p>'}
   h+='<table><tr><th>Group</th><th class="num">This seat</th><th class="num">Plausible range</th><th class="num">State</th></tr>';
   const row=(lab,k,r)=>{if(s[k]===null)return '';const v=s[k],lo=Math.max(0,v-r),hi=Math.min(100,v+r);return '<tr><td>'+lab+'</td><td class="num">'+v.toFixed(1)+'%</td><td class="num">'+Math.round(lo)+' to '+Math.round(hi)+'%</td><td class="num">'+D.ref[k]+'%</td></tr>'};
-  h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rs)+row('Urban people','urban',rs);
+  h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rst)+row('Urban people','urban',Math.max(rs,rst));
   h+='</table>';
   if(s.langs.length) h+='<p><b>Mother tongues (largest):</b> '+s.langs.map(l=>l[0].replace(/^\d+ /,'')+' '+l[1].toFixed(0)+'%').join(', ')+'</p>';
   if(D.has_ext){
@@ -193,7 +195,8 @@ function pick(n){
     else {const c=s.ext>=90?'ok':(s.ext>=70?'note':'warn'); h+='<p class="'+(c==='ok'?'note':c)+'"><b>Check against the delimitation order:</b> '+s.ext.toFixed(0)+'% of the rural people we could match by name ('+fmt(s.extp)+') live in units (taluks, blocks, tehsils) that the 2008 order lists for this seat. '+(s.ext>=90?'The outline and the order agree well.':(s.ext>=70?'Some units that the order lists for this seat fall mostly in a neighbouring outline. The order text was read by a web tool and may have errors.':'The outline and the order disagree for much of this seat, or the order text was misread. Treat the numbers with care.'))+'</p>';}
   }
   if(!D.has_rel) h+='<p class="note">Religion and mother tongue are not yet included for this state: they need the state tables from the Census, still to be added.</p>';
-  h+='<p class="note">The range is the estimate plus or minus the working error for the state (in percentage points), cut off at 0 and 100. It is a working placeholder from the tests in the repository, not confidence intervals. A difference smaller than the range says nothing. State figures are the same estimates added across the state.</p>';
+  const bs=(D.ranges&&D.ranges.basis)||'', un=/untested/.test(bs);
+  h+='<p class="note">The range is the estimate plus or minus the error that 90% of tested seats stayed within (percentage points), for '+(RG.urb?'urban seats (30% or more urban)':'rural seats')+', cut off at 0 and 100. '+(RG.urb?'Urban Scheduled Caste shares are far less certain than rural ones (a city-wide rate is used inside cities: Chennai test, p90 12 points), and religion inside a city cannot be tested because no ward-level religion exists. ':'')+(un?'<b>Parts of this state\'s range are untested</b> and keep an older, wider working value. ':'')+'It is a measured typical error, not a confidence interval, and it holds for seats well inside their units: seats that cut through a sub-district or town can be worse'+(D.stress&&D.stress.sc!==null?'. If the outlines are 5 km off, the shares move by up to '+[D.stress.rel!=null?D.stress.rel+' points (religion)':null,D.stress.sc+' (SC)',D.stress.st+' (ST)'].filter(Boolean).join(', ')+' in 9 seats out of 10 (stress test, not an error)':'')+'. A difference smaller than the range says nothing. Method and numbers: docs/RANGES.md.</p>';
   $('panel').innerHTML=h;
 }
 async function load(code){

@@ -1,0 +1,4 @@
+seat,name,units,truth_rural_people,est_people,est_urban_pct,truth_sc,est_sc,truth_st,est_st,truth_hindu,est_hindu,proxy_hindu,truth_muslim,est_muslim,proxy_muslim,truth_christian,est_christian,proxy_christian
+25,Mawsynram (ST),1,54109,62491,0.0,0.6,0.5,92.8,93.7,10.5,8.6,5.8,0.4,0.4,0.5,73.1,74.4,72.3
+27,Pynursla (ST),1,57870,57544,0.0,0.0,0.0,98.7,98.9,1.0,1.1,5.9,0.2,0.3,0.5,48.4,47.8,71.6
+37,Kharkutta (ST),1,51477,51648,0.0,0.0,0.0,97.9,97.9,1.6,1.6,4.5,0.3,0.4,0.6,97.7,97.5,92.2

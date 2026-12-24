@@ -1,0 +1,3 @@
+seat,name,units,truth_rural_people,est_people,est_urban_pct,truth_sc,est_sc,truth_st,est_st,truth_hindu,est_hindu,proxy_hindu,truth_muslim,est_muslim,proxy_muslim,truth_christian,est_christian,proxy_christian
+42,Dharchula,2,105173,114698,6.1,20.5,20.6,13.8,14.3,99.1,98.8,99.1,0.6,0.8,0.6,0.1,0.2,0.2
+45,Gangolihat (SC),2,124015,116425,0.0,31.8,31.8,0.3,0.4,99.0,99.0,99.1,0.7,0.7,0.6,0.2,0.2,0.2

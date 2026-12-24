@@ -7,5 +7,12 @@
  "range_religion": 10,
  "range_sc_st": 20,
  "notes": "The 2008 order did not cover Nagaland; the pre-2008 maps are still in force. Delimitation is pending.",
- "seats_in_outline_file": 60
+ "seats_in_outline_file": 60,
+ "range_religion_urban": 10,
+ "range_placeholder_sc_st": 20,
+ "range_sc": 20,
+ "range_st": 20,
+ "range_sc_urban": 20,
+ "range_st_urban": 20,
+ "range_basis": "measured 24 Dec 2026, see docs/RANGES.md: SC untested, placeholder kept (0 seats in this state); ST untested, placeholder kept (0 seats in this state); religion untested, placeholder kept (0 seats in this state)"
 }

@@ -4,9 +4,16 @@
  "assembly_seats": 294,
  "datameet_name": "WEST BENGAL",
  "status": "wave 2 draft: people, urban, SC, ST, religion, mother tongue (unreviewed)",
- "range_religion": 30,
- "range_sc_st": 15,
+ "range_religion": 26,
+ "range_sc_st": 2,
  "census_state_id": "19",
  "coverage_pct": 99.93,
- "seats_in_outline_file": 294
+ "seats_in_outline_file": 294,
+ "range_religion_urban": 30,
+ "range_placeholder_sc_st": 15,
+ "range_sc": 2,
+ "range_st": 2,
+ "range_sc_urban": 13,
+ "range_st_urban": 2,
+ "range_basis": "measured 24 Dec 2026, see docs/RANGES.md: SC own (23 seats); ST own (23 seats); religion own (23 seats)"
 }

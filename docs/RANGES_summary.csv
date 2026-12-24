@@ -1,0 +1,31 @@
+code,name,tested_seats,range_sc,range_st,range_sc_urban,range_st_urban,range_religion,range_religion_urban,placeholder_sc_st,basis_sc,basis_st,basis_religion,own_method_religion_p90
+01,Jammu and Kashmir,0,30,30,30,30,20,20,30,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",
+02,Himachal Pradesh,13,2,4,13,4,8,10,10,larger of own and pooled (13 seats),larger of own and pooled (13 seats),larger of own and pooled (13 seats),0.5
+03,Punjab,0,16,16,16,16,40,40,16,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",
+05,Uttarakhand,2,10,10,13,10,15,15,10,"untested, placeholder kept (2 seats in this state)","untested, placeholder kept (2 seats in this state)","untested, placeholder kept (2 seats in this state)",0.3
+06,Haryana,1,10,10,13,10,20,20,10,"untested, placeholder kept (1 seats in this state)","untested, placeholder kept (1 seats in this state)","untested, placeholder kept (1 seats in this state)",3.1
+07,Delhi,0,25,25,25,25,70,70,25,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",
+08,Rajasthan,16,2,5,13,5,3,20,5,own (16 seats),own (16 seats),own (16 seats),2.8
+09,Uttar Pradesh,36,2,1,13,1,7,15,6,own (36 seats),own (36 seats),own (36 seats),1.5
+10,Bihar,57,1,1,13,1,8,10,5,own (57 seats),own (57 seats),own (57 seats),1.2
+11,Sikkim,1,40,40,40,40,15,15,40,"untested, placeholder kept (1 seats in this state)","untested, placeholder kept (1 seats in this state)","untested, placeholder kept (1 seats in this state)",0.1
+12,Arunachal Pradesh,5,2,4,13,4,13,25,20,larger of own and pooled (5 seats),larger of own and pooled (5 seats),larger of own and pooled (5 seats),3.1
+13,Nagaland,0,20,20,20,20,10,10,20,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",
+14,Manipur,3,60,60,60,60,45,45,60,"untested, placeholder kept (3 seats in this state)","untested, placeholder kept (3 seats in this state)","untested, placeholder kept (3 seats in this state)",4.2
+15,Mizoram,0,10,10,13,10,8,8,10,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",
+16,Tripura,0,45,45,45,45,25,25,45,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",
+17,Meghalaya,3,35,35,35,35,25,25,35,"untested, placeholder kept (3 seats in this state)","untested, placeholder kept (3 seats in this state)","untested, placeholder kept (3 seats in this state)",1.9
+19,West Bengal,23,2,2,13,2,26,30,15,own (23 seats),own (23 seats),own (23 seats),1.8
+20,Jharkhand,11,2,6,13,6,15,25,15,larger of own and pooled (11 seats),larger of own and pooled (11 seats),larger of own and pooled (11 seats),3.7
+21,Odisha,12,2,8,13,8,8,15,10,larger of own and pooled (12 seats),larger of own and pooled (12 seats),larger of own and pooled (12 seats),0.9
+22,Chhattisgarh,5,2,12,13,12,8,10,10,larger of own and pooled (5 seats),larger of own and pooled (5 seats),larger of own and pooled (5 seats),0.7
+23,Madhya Pradesh,9,4,8,13,8,8,10,10,larger of own and pooled (9 seats),larger of own and pooled (9 seats),larger of own and pooled (9 seats),1.4
+24,Gujarat,10,2,14,13,14,8,8,13,larger of own and pooled (10 seats),larger of own and pooled (10 seats),larger of own and pooled (10 seats),2.3
+27,Maharashtra,21,1,3,13,3,4,9,8,own (21 seats),own (21 seats),own (21 seats),2.2
+28,Andhra Pradesh,0,8,8,13,8,10,10,8,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",
+29,Karnataka,6,2,4,13,4,8,9,5,larger of own and pooled (6 seats),larger of own and pooled (6 seats),larger of own and pooled (6 seats),2.0
+30,Goa,0,25,25,25,25,50,50,25,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",
+32,Kerala,2,5,5,13,5,15,15,5,"untested, placeholder kept (2 seats in this state)","untested, placeholder kept (2 seats in this state)","untested, placeholder kept (2 seats in this state)",0.2
+33,Tamil Nadu,1,10,10,13,10,10,10,10,"untested, placeholder kept (1 seats in this state)","untested, placeholder kept (1 seats in this state)","untested, placeholder kept (1 seats in this state)",0.7
+34,Puducherry,0,25,25,25,25,90,90,25,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",
+36,Telangana,0,8,8,13,8,10,10,8,"untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)","untested, placeholder kept (0 seats in this state)",

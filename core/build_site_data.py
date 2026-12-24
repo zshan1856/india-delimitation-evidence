@@ -79,7 +79,14 @@ for code,nm in sorted(NAMES.items(),key=lambda x:json.load(open(f'{RE}/states/{x
     vb=[round(minx*k[0],3),round(-maxy,3),round((maxx-minx)*k[0],3),round(maxy-miny,3)]
     tot=sum(s['people'] for s in seats)
     ref={g:round(sum(s['people']*s[g] for s in seats)/tot,1) for g in(('urban','sc','st','hindu','muslim','christian','other') if has_rel else ('urban','sc','st'))}
-    json.dump(dict(code=code,name=cfg['name'],seats_expected=cfg['assembly_seats'],range_religion=cfg['range_religion'],has_rel=has_rel,range_sc_st=cfg['range_sc_st'],viewBox=vb,ref=ref,has_ext=bool(ext),wseats=wseats,seats=seats,note=cfg.get('notes','')),open(f'{RE}/site/data/{code}.json','w'),separators=(',',':'))
+    stress={}   # 90th percentile of the change in a seat's share when all outlines are moved 5 km (core/test_outline_shift.py): a stress test, not an error
+    _sf=f'{RE}/states/{code}/TEST_outline_shift_5km.csv'
+    if os.path.exists(_sf):
+        _r=list(csv.DictReader(open(_sf)))
+        _p=lambda v:(lambda x:round(x[min(len(x)-1,int(.9*len(x)))],1))(sorted(v)) if v else None
+        stress=dict(sc=_p([float(r['max_abs_change_sc']) for r in _r]),st=_p([float(r['max_abs_change_st']) for r in _r]),rel=_p([max(float(r['max_abs_change_hindu']),float(r['max_abs_change_muslim'])) for r in _r]) if has_rel else None)
+    json.dump(dict(code=code,name=cfg['name'],seats_expected=cfg['assembly_seats'],range_religion=cfg['range_religion'],has_rel=has_rel,range_sc_st=cfg['range_sc_st'],
+        ranges=dict(rel=cfg.get('range_religion'),relu=cfg.get('range_religion_urban'),sc=cfg.get('range_sc',cfg['range_sc_st']),scu=cfg.get('range_sc_urban',cfg['range_sc_st']),st=cfg.get('range_st',cfg['range_sc_st']),stu=cfg.get('range_st_urban',cfg['range_sc_st']),basis=cfg.get('range_basis','')),stress=stress,viewBox=vb,ref=ref,has_ext=bool(ext),wseats=wseats,seats=seats,note=cfg.get('notes','')),open(f'{RE}/site/data/{code}.json','w'),separators=(',',':'))
     index.append(dict(code=code,name=cfg['name'],seats=len(seats),has_rel=has_rel))
     print(code,cfg['name'],len(seats),'seats',os.path.getsize(f'{RE}/site/data/{code}.json')//1024,'KB')
 json.dump(index,open(f'{RE}/site/data/index.json','w'))
