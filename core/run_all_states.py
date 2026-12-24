@@ -12,6 +12,7 @@ NO_GRID = {'14', '15'}   # Manipur (Imphal) and Mizoram (Aizawl): seats are tiny
 def run(code, name, outdir, base='seat_estimates_census2011_on_datameet_map'):
     e = dict(env)
     if code in NO_GRID: e.pop('TOWN_GRID_DIR', None)
+    if cfg[code].get('pool_all_towns'): e['TOWN_POOL'] = 'all'; e['TOWN_GRID_N'] = '200'   # Delhi: all towns as one pool, split by the grid
     if cfg[code].get('outline_file'): e['DM_AC'] = os.path.join(R, cfg[code]['outline_file'])
     tmp = f'/tmp/run_all_{code}.csv'
     r = subprocess.run(['python3', '-I', 'core/estimate_seats.py', code, name, tmp], env=e, capture_output=True, text=True)

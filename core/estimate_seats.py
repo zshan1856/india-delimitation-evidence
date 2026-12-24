@@ -107,6 +107,21 @@ for (a,b,c) in twn:
     if b=='99999': TDT.setdefault((a,c),(a,b,c))
 SDA=collections.defaultdict(lambda:collections.defaultdict(float))   # (district,sub-district) -> seat -> rural people (written when SD_OUT is set)
 used=collections.Counter(); lost=collections.Counter(); snapped=collections.Counter(); nomix=collections.Counter(); seen=set()
+# Towns of one district that share a base name ("DMC (U) (Part)"; "Vijayawada (M Corp.)" with "Vijayawada (M Corp. + OG) (Part)") and together hold 100,000 people or more are pooled:
+# the Census rows and the 2011 shapes of such towns do not always match one to one (Vijayawada's 1.02 million row sits on a tiny shape inside Gannavaram), so the people are summed,
+# the shapes are joined, and the pool is split by the grid like any other town. TOWN_POOL=0 switches this off.
+import re
+POOL={}; GRP=collections.defaultdict(lambda:dict(gs=[],sh=[0.0]*4,ls=None,w=0.0))
+if os.environ.get('TOWN_POOL','1') in ('1','all'):
+    _bg=collections.defaultdict(list)
+    for _k,_rs in _tw.items():
+        _use=[x for x in _rs if '+ OG' in x[0]] or _rs; _bg[(_k[0],re.sub(r'\s*\(.*$','',_use[0][0]).strip().lower())].append(_k)
+    for _gk,_ks in _bg.items():
+        if len(_ks)>=2 and sum(twn[x][0] for x in _ks)>=100000:
+            for x in _ks: POOL[x]=_gk
+if os.environ.get('TOWN_POOL')=='all':   # one pool for every town of the state (Delhi: its town shapes overlap and do not match the Census rows, docs/GRID_CROSSCHECK.md)
+    POOL={x:('all',) for x in twn}
+GIDOF=lambda x: POOL.get(x,x)
 TOWNK=[]; TOWNG=[]; TTREE=None   # the state's town shapes, so that a town grown to find its people (TOWN_GRID_BUFFER_M) never takes cells that belong to another town
 if TOWN_GRID and TOWN_BUF>0:
     with open(SH) as f:
@@ -119,6 +134,73 @@ if TOWN_GRID and TOWN_BUF>0:
                 _g=make_valid(transform(T,shape(d['geometry'])))
                 if not _g.is_empty: TOWNK.append(k); TOWNG.append(_g)
     TTREE=STRtree(TOWNG) if TOWNG else None
+def process(kind,k,pop,sc,stt,sh,ls,g,gid):
+    if g.is_empty or g.area<=0: lost[kind]+=pop; return
+    ar=g.area; tot=0.0; parts=[]
+    for j in tree.query(g,predicate='intersects'):
+        x=g.intersection(seats[j]).area
+        if x>0: parts.append((keys[j],x)); tot+=x
+    if kind=='urban' and TOWN_GRID and len(parts)>1:
+        # split the town among seats by the 1 km census population grid (nearest cell at 40 x 40 sample points inside the town); even split if the grid has no people there
+        # Grow the town shape (up to TOWN_BUF metres, in 1 km steps) until the grid inside it holds at least 90% of the town's Census people:
+        # a 2011 town shape that is smaller than the built-up area would otherwise leave out seats at the edge of the city.
+        N=int(os.environ.get('TOWN_GRID_N','40')); steps=[0.0]+[1000.0*i for i in range(1,int(TOWN_BUF//1000)+1)]
+        for _b in steps:
+            gb=g.buffer(_b) if _b>0 else g
+            if _b>0 and TTREE is not None:
+                _ot=[TOWNG[i] for i in TTREE.query(gb,predicate='intersects') if GIDOF(TOWNK[i])!=gid]
+                if _ot: gb=unary_union([g,gb.difference(unary_union(_ot))])
+            x0,y0,x1,y1=gb.bounds
+            gx,gy=np.meshgrid(x0+(np.arange(N)+.5)*(x1-x0)/N,y0+(np.arange(N)+.5)*(y1-y0)/N); gx=gx.ravel(); gy=gy.ravel()
+            ins=shapely.contains_xy(gb,gx,gy)
+            if ins.sum()<20: continue
+            _gx=gx[ins]; _gy=gy[ins]; lon,lat=TG_INV(_gx,_gy); ci=((lon-TG_T.c)/TG_T.a).astype(int); ri=((lat-TG_T.f)/TG_T.e).astype(int)
+            ok=(ci>=0)&(ci<TG_A.shape[1])&(ri>=0)&(ri<TG_A.shape[0]); wt=np.zeros(len(_gx)); wt[ok]=TG_A[ri[ok],ci[ok]]
+            _cell=(abs(TG_T.a)*111320*np.cos(np.radians(lat.mean())))*(abs(TG_T.e)*110570)
+            if wt.mean()*gb.area/_cell>=0.9*pop: break
+        if ins.sum()>=20:
+            gx=_gx; gy=_gy
+            owner=np.full(len(gx),-1)
+            for j in tree.query(gb,predicate='intersects'):
+                m=shapely.contains_xy(seats[j],gx,gy); owner[m&(owner<0)]=j
+            tw=collections.defaultdict(float)
+            for o,ww in zip(owner,wt):
+                if o>=0: tw[keys[o]]+=ww
+            T_=sum(tw.values())
+            if T_>0:
+                B_=float(os.environ.get('TOWN_GRID_BLEND','1'))   # share of the split taken from the grid; the rest stays the area split
+                bl=collections.defaultdict(float)   # not 'mix': that name holds the Census religion table
+                for sk,v in tw.items(): bl[sk]+=B_*v/T_
+                for sk,v in parts: bl[sk]+=(1-B_)*v/tot
+                parts=list(bl.items()); tot=sum(bl.values())
+    elif kind=='urban' and TOWN_K and len(parts)>1:
+        # optional test: people thin out from the town's centre (Gaussian, scale TOWN_K x the town's equal-area radius)
+        # instead of being spread evenly over its polygon. Falls back to the even split if the grid misses a seat.
+        x0,y0,x1,y1=g.bounds; N=40
+        gx,gy=np.meshgrid(x0+(np.arange(N)+.5)*(x1-x0)/N,y0+(np.arange(N)+.5)*(y1-y0)/N); gx=gx.ravel(); gy=gy.ravel()
+        ins=shapely.contains_xy(g,gx,gy)
+        if ins.sum()>=20:
+            gx=gx[ins]; gy=gy[ins]; c=g.centroid; R=(ar/np.pi)**.5*TOWN_K
+            wt=np.exp(-((gx-c.x)**2+(gy-c.y)**2)/(2*R*R)); owner=np.full(len(gx),-1)
+            for j in tree.query(g,predicate='intersects'):
+                m=shapely.contains_xy(seats[j],gx,gy); owner[m&(owner<0)]=j
+            tw=collections.defaultdict(float)
+            for o,ww in zip(owner,wt):
+                if o>=0: tw[keys[o]]+=ww
+            T_=sum(tw.values())
+            if T_>0: parts=[(sk,v) for sk,v in tw.items()]; tot=T_
+    if tot<=0:
+        # polygon touches no seat (coastal or island fragments the outline file does not cover): give it to the nearest seat within 15 km
+        _n=tree.query_nearest(g,max_distance=15000,all_matches=False)
+        if len(_n): parts=[(keys[int(_n[0])],1.0)]; tot=1.0; snapped[kind]+=pop
+    if tot<=0: lost[kind]+=pop; return
+    for s,x in parts:
+        w=x/tot; a=acc[s]
+        if kind=='rural': SDA[(k[0],k[1])][s]+=pop*w
+        a['pop']+=pop*w; a['sc']+=sc*w; a['st']+=stt*w; a[kind]+=pop*w
+        for i in range(4): a['rel'][i]+=pop*w*sh[i]
+        for i,x in enumerate(ls): LA[s][i]+=pop*w*x
+    used[kind]+=pop
 with open(SH) as f:
     for l in f:
         if '"pc11_s_id": "%s"'%st not in l[:80]: continue
@@ -138,72 +220,15 @@ with open(SH) as f:
         if not HAS_REL: sh=[0.0]*4
         elif sh is None: sh=share(('000','00000','Total')) or [0.25]*4; nomix[kind]+=1
         g=make_valid(transform(T,shape(d['geometry'])))
-        if g.is_empty or g.area<=0: lost[kind]+=pop; continue
-        ar=g.area; tot=0.0; parts=[]
-        for j in tree.query(g,predicate='intersects'):
-            x=g.intersection(seats[j]).area
-            if x>0: parts.append((keys[j],x)); tot+=x
-        if kind=='urban' and TOWN_GRID and len(parts)>1:
-            # split the town among seats by the 1 km census population grid (nearest cell at 40 x 40 sample points inside the town); even split if the grid has no people there
-            # Grow the town shape (up to TOWN_BUF metres, in 1 km steps) until the grid inside it holds at least 90% of the town's Census people:
-            # a 2011 town shape that is smaller than the built-up area would otherwise leave out seats at the edge of the city.
-            N=int(os.environ.get('TOWN_GRID_N','40')); steps=[0.0]+[1000.0*i for i in range(1,int(TOWN_BUF//1000)+1)]
-            for _b in steps:
-                gb=g.buffer(_b) if _b>0 else g
-                if _b>0 and TTREE is not None:
-                    _ot=[TOWNG[i] for i in TTREE.query(gb,predicate='intersects') if TOWNK[i]!=k]
-                    if _ot: gb=unary_union([g,gb.difference(unary_union(_ot))])
-                x0,y0,x1,y1=gb.bounds
-                gx,gy=np.meshgrid(x0+(np.arange(N)+.5)*(x1-x0)/N,y0+(np.arange(N)+.5)*(y1-y0)/N); gx=gx.ravel(); gy=gy.ravel()
-                ins=shapely.contains_xy(gb,gx,gy)
-                if ins.sum()<20: continue
-                _gx=gx[ins]; _gy=gy[ins]; lon,lat=TG_INV(_gx,_gy); ci=((lon-TG_T.c)/TG_T.a).astype(int); ri=((lat-TG_T.f)/TG_T.e).astype(int)
-                ok=(ci>=0)&(ci<TG_A.shape[1])&(ri>=0)&(ri<TG_A.shape[0]); wt=np.zeros(len(_gx)); wt[ok]=TG_A[ri[ok],ci[ok]]
-                _cell=(abs(TG_T.a)*111320*np.cos(np.radians(lat.mean())))*(abs(TG_T.e)*110570)
-                if wt.mean()*gb.area/_cell>=0.9*pop: break
-            if ins.sum()>=20:
-                gx=_gx; gy=_gy
-                owner=np.full(len(gx),-1)
-                for j in tree.query(gb,predicate='intersects'):
-                    m=shapely.contains_xy(seats[j],gx,gy); owner[m&(owner<0)]=j
-                tw=collections.defaultdict(float)
-                for o,ww in zip(owner,wt):
-                    if o>=0: tw[keys[o]]+=ww
-                T_=sum(tw.values())
-                if T_>0:
-                    B_=float(os.environ.get('TOWN_GRID_BLEND','1'))   # share of the split taken from the grid; the rest stays the area split
-                    bl=collections.defaultdict(float)   # not 'mix': that name holds the Census religion table
-                    for sk,v in tw.items(): bl[sk]+=B_*v/T_
-                    for sk,v in parts: bl[sk]+=(1-B_)*v/tot
-                    parts=list(bl.items()); tot=sum(bl.values())
-        elif kind=='urban' and TOWN_K and len(parts)>1:
-            # optional test: people thin out from the town's centre (Gaussian, scale TOWN_K x the town's equal-area radius)
-            # instead of being spread evenly over its polygon. Falls back to the even split if the grid misses a seat.
-            x0,y0,x1,y1=g.bounds; N=40
-            gx,gy=np.meshgrid(x0+(np.arange(N)+.5)*(x1-x0)/N,y0+(np.arange(N)+.5)*(y1-y0)/N); gx=gx.ravel(); gy=gy.ravel()
-            ins=shapely.contains_xy(g,gx,gy)
-            if ins.sum()>=20:
-                gx=gx[ins]; gy=gy[ins]; c=g.centroid; R=(ar/np.pi)**.5*TOWN_K
-                wt=np.exp(-((gx-c.x)**2+(gy-c.y)**2)/(2*R*R)); owner=np.full(len(gx),-1)
-                for j in tree.query(g,predicate='intersects'):
-                    m=shapely.contains_xy(seats[j],gx,gy); owner[m&(owner<0)]=j
-                tw=collections.defaultdict(float)
-                for o,ww in zip(owner,wt):
-                    if o>=0: tw[keys[o]]+=ww
-                T_=sum(tw.values())
-                if T_>0: parts=[(sk,v) for sk,v in tw.items()]; tot=T_
-        if tot<=0:
-            # polygon touches no seat (coastal or island fragments the outline file does not cover): give it to the nearest seat within 15 km
-            _n=tree.query_nearest(g,max_distance=15000,all_matches=False)
-            if len(_n): parts=[(keys[int(_n[0])],1.0)]; tot=1.0; snapped[kind]+=pop
-        if tot<=0: lost[kind]+=pop; continue
-        for s,x in parts:
-            w=x/tot; a=acc[s]
-            if kind=='rural': SDA[(k[0],k[1])][s]+=pop*w
-            a['pop']+=pop*w; a['sc']+=sc*w; a['st']+=stt*w; a[kind]+=pop*w
-            for i in range(4): a['rel'][i]+=pop*w*sh[i]
-            for i,x in enumerate(ls): LA[s][i]+=pop*w*x
-        used[kind]+=pop
+        if kind=='urban' and k in POOL:   # same-name towns in one district are pooled and handled once, after the loop (see TOWN_POOL)
+            PG=GRP[POOL[k]]; PG['gs'].append(g); wm=twn[k][0]; PG['w']+=wm
+            for i in range(4): PG['sh'][i]+=wm*sh[i]
+            PG['ls']=[a+wm*c for a,c in zip(PG['ls'] or [0.0]*len(LANGS),ls)]
+            continue
+        process(kind,k,pop,sc,stt,sh,ls,g,GIDOF(k))
+for gk,PG in GRP.items():   # not 'G': that name holds the religion group names
+    ks=[k for k in POOL if POOL[k]==gk]; wsum=PG['w'] or 1.0
+    process('urban',ks[0],sum(twn[k][0] for k in ks),sum(twn[k][1] for k in ks),sum(twn[k][2] for k in ks),[x/wsum for x in PG['sh']],[x/wsum for x in PG['ls']],unary_union(PG['gs']) if PG['gs'] else shapely.Polygon(),gk)
 cenpop={'rural':sum(v[0] for v in vil.values()),'urban':sum(v[0] for v in twn.values())}
 w=csv.writer(open(out,'w',newline=''))
 _cf=RE+'/states/%s/config.json'%st

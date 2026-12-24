@@ -1,46 +1,46 @@
 state,state_code,pc,name,language_1,pct_1,language_2,pct_2,language_3,pct_3,language_4,pct_4,language_5,pct_5,language_6,pct_6,languages_cover_pct
 Telangana,28,1,ADILABAD,Telugu,48.5,Marathi,18.1,Urdu,10.7,Gondi,10.0,Lamani/Lambadi,5.9,Hindi,1.4,100
 Telangana,28,2,PEDDAPALLE,Telugu,91.5,Urdu,4.7,Lamani/Lambadi,1.1,Marathi,0.7,Hindi,0.7,Gondi,0.5,100
-Telangana,28,3,KARIMNAGAR,Telugu,92.1,Urdu,5.3,Lamani/Lambadi,1.4,Hindi,0.5,Tamil,0.1,Marathi,0.1,100
+Telangana,28,3,KARIMNAGAR,Telugu,92.1,Urdu,5.4,Lamani/Lambadi,1.4,Hindi,0.5,Tamil,0.1,Marathi,0.1,100
 Telangana,28,4,NIZAMABAD,Telugu,76.6,Urdu,16.0,Lamani/Lambadi,3.9,Marathi,1.5,Hindi,0.7,Kannada,0.3,100
 Telangana,28,5,ZAHIRABAD,Telugu,70.0,Urdu,13.2,Lamani/Lambadi,8.3,Kannada,4.2,Marathi,2.9,Hindi,0.7,100
-Telangana,28,6,MEDAK,Telugu,84.5,Urdu,8.9,Lamani/Lambadi,3.4,Hindi,1.2,Odia,0.4,Marathi,0.4,100
-Telangana,28,7,MALKAJGIRI,Telugu,53.9,Urdu,32.8,Hindi,5.5,Marathi,1.8,Kannada,1.2,Lamani/Lambadi,1.2,100
-Telangana,28,8,SECUNDERABAD,Urdu,49.8,Telugu,44.0,Hindi,2.2,Lamani/Lambadi,1.1,Marathi,0.8,Kannada,0.5,100
-Telangana,28,9,HYDERABAD,Urdu,50.2,Telugu,43.6,Hindi,2.2,Lamani/Lambadi,1.1,Marathi,0.7,Kannada,0.5,100
-Telangana,28,10,CHEVELLA,Telugu,64.9,Urdu,24.4,Lamani/Lambadi,5.1,Hindi,2.7,Marathi,0.9,Kannada,0.6,100
+Telangana,28,6,MEDAK,Telugu,84.6,Urdu,8.9,Lamani/Lambadi,3.4,Hindi,1.2,Odia,0.5,Marathi,0.4,100
+Telangana,28,7,MALKAJGIRI,Telugu,54.8,Urdu,31.2,Hindi,5.9,Marathi,1.9,Kannada,1.3,Lamani/Lambadi,1.2,100
+Telangana,28,8,SECUNDERABAD,Urdu,50.0,Telugu,43.9,Hindi,2.2,Lamani/Lambadi,1.1,Marathi,0.7,Kannada,0.5,100
+Telangana,28,9,HYDERABAD,Urdu,50.7,Telugu,43.4,Hindi,2.1,Lamani/Lambadi,1.1,Marathi,0.7,Kannada,0.5,100
+Telangana,28,10,CHEVELLA,Telugu,65.0,Urdu,23.9,Lamani/Lambadi,5.1,Hindi,2.8,Marathi,1.0,Kannada,0.7,100
 Telangana,28,11,MAHBUBNAGAR,Telugu,79.1,Urdu,10.3,Lamani/Lambadi,7.9,Kannada,1.2,Hindi,0.6,Marathi,0.4,100
 Telangana,28,12,NAGARKURNOOL,Telugu,85.9,Lamani/Lambadi,7.4,Urdu,5.8,Hindi,0.3,Kannada,0.2,Marathi,0.1,100
 Telangana,28,13,NALGONDA,Telugu,79.1,Lamani/Lambadi,13.9,Urdu,6.2,Hindi,0.3,Marathi,0.1,Tamil,0.0,100
-Telangana,28,14,BHONGIR,Telugu,89.0,Lamani/Lambadi,4.8,Urdu,4.7,Hindi,0.6,Marathi,0.2,Odia,0.2,100
-Telangana,28,15,WARANGAL,Telugu,85.9,Urdu,7.1,Lamani/Lambadi,4.9,Hindi,0.6,Marathi,0.3,Tamil,0.0,100
+Telangana,28,14,BHONGIR,Telugu,89.7,Lamani/Lambadi,4.9,Urdu,4.1,Hindi,0.5,Odia,0.2,Marathi,0.2,100
+Telangana,28,15,WARANGAL,Telugu,85.7,Urdu,7.3,Lamani/Lambadi,4.8,Hindi,0.6,Marathi,0.3,Tamil,0.0,100
 Telangana,28,16,MAHABUBABAD,Telugu,71.3,Lamani/Lambadi,15.5,Koya,6.8,Urdu,2.9,Hindi,0.5,Odia,0.1,100
-Telangana,28,17,KHAMMAM,Telugu,80.0,Lamani/Lambadi,9.4,Urdu,5.7,Koya,3.9,Hindi,0.6,Tamil,0.1,100
+Telangana,28,17,KHAMMAM,Telugu,80.0,Lamani/Lambadi,9.3,Urdu,5.7,Koya,3.8,Hindi,0.6,Marathi,0.1,100
 Andhra Pradesh,28,18,ARAKU,Telugu,83.3,Odia,6.4,Urdu,0.1,Hindi,0.1,Tamil,0.1,Koya,0.0,100
 Andhra Pradesh,28,19,SRIKAKULAM,Telugu,91.0,Odia,7.2,Urdu,0.2,Hindi,0.1,Tamil,0.0,Lamani/Lambadi,0.0,100
 Andhra Pradesh,28,20,VIZIANAGARAM,Telugu,98.7,Urdu,0.5,Hindi,0.2,Odia,0.1,Koya,0.0,Marathi,0.0,100
-Andhra Pradesh,28,21,VISAKHAPATNAM,Telugu,91.8,Hindi,1.6,Odia,1.1,Tamil,0.5,Urdu,0.5,Kannada,0.1,100
-Andhra Pradesh,28,22,ANAKAPALLE,Telugu,97.4,Hindi,0.5,Urdu,0.4,Odia,0.4,Tamil,0.1,Kannada,0.0,100
-Andhra Pradesh,28,23,KAKINADA,Telugu,98.4,Urdu,1.1,Hindi,0.2,Odia,0.0,Tamil,0.0,Lamani/Lambadi,0.0,100
+Andhra Pradesh,28,21,VISAKHAPATNAM,Telugu,91.9,Hindi,1.6,Odia,1.1,Tamil,0.5,Urdu,0.5,Kannada,0.1,100
+Andhra Pradesh,28,22,ANAKAPALLE,Telugu,97.1,Hindi,0.5,Odia,0.4,Urdu,0.4,Tamil,0.2,Kannada,0.0,100
+Andhra Pradesh,28,23,KAKINADA,Telugu,98.3,Urdu,1.2,Hindi,0.2,Odia,0.0,Tamil,0.0,Lamani/Lambadi,0.0,100
 Andhra Pradesh,28,24,AMALAPURAM,Telugu,98.9,Urdu,0.8,Hindi,0.1,Odia,0.0,Tamil,0.0,Marathi,0.0,100
 Andhra Pradesh,28,25,RAJAHMUNDRY,Telugu,97.5,Urdu,1.8,Hindi,0.2,Tamil,0.1,Koya,0.1,Odia,0.1,100
 Andhra Pradesh,28,26,NARSAPURAM,Telugu,98.7,Urdu,0.9,Hindi,0.1,Tamil,0.0,Lamani/Lambadi,0.0,Odia,0.0,100
-Andhra Pradesh,28,27,ELURU,Telugu,94.8,Urdu,2.6,Koya,1.8,Lamani/Lambadi,0.3,Hindi,0.2,Sugali,0.1,100
-Andhra Pradesh,28,28,MACHILIPATNAM,Telugu,92.7,Urdu,6.1,Lamani/Lambadi,0.4,Hindi,0.2,Sugali,0.1,Tamil,0.1,100
-Andhra Pradesh,28,29,VIJAYAWADA,Telugu,90.3,Urdu,6.6,Lamani/Lambadi,1.8,Sugali,0.5,Hindi,0.2,Odia,0.1,100
-Andhra Pradesh,28,30,GUNTUR,Telugu,86.3,Urdu,12.2,Hindi,0.3,Lamani/Lambadi,0.3,Tamil,0.1,Sugali,0.1,100
+Andhra Pradesh,28,27,ELURU,Telugu,94.8,Urdu,2.5,Koya,1.8,Lamani/Lambadi,0.3,Hindi,0.2,Sugali,0.1,100
+Andhra Pradesh,28,28,MACHILIPATNAM,Telugu,93.5,Urdu,5.6,Lamani/Lambadi,0.2,Hindi,0.1,Sugali,0.1,Tamil,0.1,100
+Andhra Pradesh,28,29,VIJAYAWADA,Telugu,90.4,Urdu,6.8,Lamani/Lambadi,1.5,Sugali,0.3,Hindi,0.3,Odia,0.1,100
+Andhra Pradesh,28,30,GUNTUR,Telugu,86.4,Urdu,12.0,Hindi,0.3,Lamani/Lambadi,0.3,Tamil,0.1,Sugali,0.1,100
 Andhra Pradesh,28,31,NARASARAOPET,Telugu,87.1,Urdu,9.9,Sugali,1.9,Lamani/Lambadi,0.5,Hindi,0.1,Tamil,0.1,100
 Andhra Pradesh,28,32,BAPATLA,Telugu,93.4,Urdu,5.7,Tamil,0.2,Hindi,0.1,Lamani/Lambadi,0.1,Odia,0.0,100
 Andhra Pradesh,28,33,ONGOLE,Telugu,93.7,Urdu,5.3,Sugali,0.4,Tamil,0.1,Hindi,0.1,Lamani/Lambadi,0.1,100
 Andhra Pradesh,28,34,NANDYAL,Telugu,80.8,Urdu,17.4,Sugali,0.8,Marathi,0.2,Hindi,0.2,Lamani/Lambadi,0.2,100
 Andhra Pradesh,28,35,KURNOOL,Telugu,78.3,Urdu,14.4,Kannada,5.2,Marathi,0.7,Hindi,0.6,Sugali,0.2,100
-Andhra Pradesh,28,36,ANANTAPUR,Telugu,84.6,Urdu,9.5,Kannada,3.3,Sugali,1.0,Marathi,0.5,Lamani/Lambadi,0.3,100
-Andhra Pradesh,28,37,HINDUPUR,Telugu,79.1,Urdu,11.0,Kannada,6.5,Sugali,2.1,Lamani/Lambadi,0.5,Marathi,0.2,100
-Andhra Pradesh,28,38,KADAPA,Telugu,86.1,Urdu,12.2,Sugali,0.4,Lamani/Lambadi,0.3,Hindi,0.1,Marathi,0.1,100
+Andhra Pradesh,28,36,ANANTAPUR,Telugu,84.5,Urdu,9.6,Kannada,3.3,Sugali,1.0,Marathi,0.5,Lamani/Lambadi,0.3,100
+Andhra Pradesh,28,37,HINDUPUR,Telugu,79.2,Urdu,10.9,Kannada,6.5,Sugali,2.1,Lamani/Lambadi,0.5,Marathi,0.2,100
+Andhra Pradesh,28,38,KADAPA,Telugu,86.0,Urdu,12.3,Sugali,0.4,Lamani/Lambadi,0.3,Hindi,0.1,Marathi,0.1,100
 Andhra Pradesh,28,39,NELLORE,Telugu,87.4,Urdu,10.4,Tamil,0.6,Hindi,0.3,Marathi,0.0,Odia,0.0,100
 Andhra Pradesh,28,40,TIRUPATI,Telugu,89.1,Tamil,5.2,Urdu,4.4,Hindi,0.3,Odia,0.2,Kannada,0.1,100
 Andhra Pradesh,28,41,RAJAMPET,Telugu,82.1,Urdu,16.1,Sugali,0.7,Lamani/Lambadi,0.3,Tamil,0.3,Kannada,0.2,100
-Andhra Pradesh,28,42,CHITTOOR,Telugu,74.9,Tamil,17.0,Urdu,6.9,Kannada,0.5,Sugali,0.2,Hindi,0.2,100
+Andhra Pradesh,28,42,CHITTOOR,Telugu,74.7,Tamil,17.2,Urdu,6.9,Kannada,0.5,Sugali,0.3,Hindi,0.2,100
 Arunachal Pradesh,12,1,ARUNACHAL,Nissi/Dafla,38.0,Talgalo,8.3,Tagin,8.1,Bhotia,8.0,Apatani,5.7,Nepali,5.2,100
 Arunachal Pradesh,12,2,ARUNAHCAL,Adi,15.6,Nepali,10.8,Wancho,9.4,Chakma,8.4,Assamese,6.8,113 Others,5.0,100
 Bihar,10,1,Valmiki Nagar,Bhojpuri,92.8,Urdu,2.7,Hindi,2.4,Bengali,1.1,Khortha/Khotta,0.0,Magadhi/Magahi,0.0,100
@@ -87,9 +87,9 @@ Chhattisgarh,22,1,Surguja,Surgujia,60.3,Hindi,10.1,Sadan/Sadri,9.2,Kurukh/Oraon,
 Chhattisgarh,22,2,Raigarh,Chhattisgarhi,50.5,Sadan/Sadri,18.6,Kurukh/Oraon,13.0,Odia,8.0,Hindi,6.1,Bhojpuri,1.0,100
 Chhattisgarh,22,3,Janjgir-Champa,Chhattisgarhi,95.6,Hindi,3.2,Odia,0.3,Telugu,0.2,Kurukh/Oraon,0.1,Marwari,0.1,100
 Chhattisgarh,22,4,Korba,Chhattisgarhi,56.9,Hindi,19.5,Surgujia,14.7,Bagheli/Baghel Khandi,1.4,Kurukh/Oraon,1.2,Bhojpuri,0.9,100
-Chhattisgarh,22,5,Bilaspur,Chhattisgarhi,84.2,Hindi,11.6,Sindhi,0.8,Bengali,0.6,Telugu,0.5,Urdu,0.4,100
+Chhattisgarh,22,5,Bilaspur,Chhattisgarhi,83.9,Hindi,11.8,Sindhi,0.8,Bengali,0.6,Telugu,0.5,Urdu,0.4,100
 Chhattisgarh,22,6,Rajnandgaon,Chhattisgarhi,88.7,Hindi,6.8,Gondi,2.0,Marathi,1.1,6 Others,0.3,Urdu,0.2,100
-Chhattisgarh,22,7,Durg,Chhattisgarhi,70.8,Hindi,17.9,Telugu,2.0,Odia,1.9,Marathi,1.5,Bhojpuri,1.4,100
+Chhattisgarh,22,7,Durg,Chhattisgarhi,70.7,Hindi,17.9,Telugu,2.0,Odia,1.9,Marathi,1.6,Bhojpuri,1.4,100
 Chhattisgarh,22,8,Raipur,Chhattisgarhi,67.8,Hindi,21.5,Odia,2.6,Sindhi,1.7,Marathi,1.1,Bengali,1.0,100
 Chhattisgarh,22,9,Mahasamund,Chhattisgarhi,77.3,Odia,15.2,Hindi,5.6,Sindhi,0.2,Marathi,0.1,Urdu,0.1,100
 Chhattisgarh,22,10,Bastar,Gondi,33.1,Halabi,31.4,Bhatri,11.0,Hindi,7.8,Chhattisgarhi,3.7,Telugu,2.8,100
@@ -101,9 +101,9 @@ Gujarat,24,2,Banaskantha,Gujarati,97.4,Hindi,1.1,Marwari,0.8,Sindhi,0.2,Urdu,0.1
 Gujarat,24,3,Patan,Gujarati,98.8,Hindi,0.8,Sindhi,0.2,Urdu,0.1,Marwari,0.0,Kachchhi,0.0,100
 Gujarat,24,4,Mahesana,Gujarati,97.5,Hindi,1.9,Sindhi,0.1,Marwari,0.1,Rajasthani,0.1,Marathi,0.1,100
 Gujarat,24,5,Sabarkantha,Gujarati,97.9,Hindi,1.5,Marwari,0.1,Sindhi,0.1,Marathi,0.1,Bengali,0.0,100
-Gujarat,24,6,Gandhinagar,Gujarati,87.0,Hindi,6.8,Marathi,0.7,Marwari,0.3,Malayalam,0.3,Punjabi,0.2,79
+Gujarat,24,6,Gandhinagar,Gujarati,86.9,Hindi,6.9,Marathi,0.7,Marwari,0.3,Malayalam,0.3,Punjabi,0.2,79
 Gujarat,24,7,Ahmedabad East,Gujarati,86.7,Hindi,6.7,Marathi,0.6,Marwari,0.5,Sindhi,0.2,Punjabi,0.2,41
-Gujarat,24,8,Ahmedabad,Gujarati,73.9,Hindi,11.7,Marathi,1.2,Marwari,0.5,Malayalam,0.4,Bengali,0.3,72
+Gujarat,24,8,Ahmedabad,Gujarati,73.9,Hindi,11.7,Marathi,1.2,Marwari,0.5,Malayalam,0.4,Bengali,0.3,73
 Gujarat,24,9,Surendranagar,Gujarati,98.9,Hindi,0.6,Marathi,0.1,Sindhi,0.0,Malayalam,0.0,Urdu,0.0,100
 Gujarat,24,10,Rajkot,Gujarati,96.2,Hindi,2.1,Sindhi,0.5,Marathi,0.2,Kachchhi,0.2,Bengali,0.1,100
 Gujarat,24,11,Porbandar,Gujarati,97.3,Hindi,0.9,Sindhi,0.5,Kachchhi,0.3,Urdu,0.3,Marathi,0.1,100
@@ -118,9 +118,9 @@ Gujarat,24,19,Dahod,Gujarati,96.6,Bhili/Bhilodi,1.9,Hindi,1.1,Urdu,0.1,Sindhi,0.
 Gujarat,24,20,Vadodara,Gujarati,77.3,Hindi,11.9,Marathi,5.8,Sindhi,1.4,Urdu,0.6,Punjabi,0.5,100
 Gujarat,24,21,Chhota Udaipur,Gujarati,95.9,Hindi,2.4,Marathi,0.6,Urdu,0.2,Bhili/Bhilodi,0.2,Sindhi,0.1,100
 Gujarat,24,22,Bharuch,Gujarati,84.1,Hindi,5.1,Vasava,4.4,Haryanvi,3.2,Marathi,1.0,Urdu,0.4,100
-Gujarat,24,23,Bardoli,Gujarati,58.6,Hindi,9.2,Gamti/Gavit,5.3,Sindhi,4.8,Chodhari,4.5,Vasava,3.5,100
-Gujarat,24,24,Surat,Sindhi,27.0,Gujarati,24.4,Hindi,22.7,Odia,2.4,Bhojpuri,1.8,Marathi,0.8,69
-Gujarat,24,25,Navsari,Gujarati,60.4,Hindi,13.8,Sindhi,11.0,Marathi,2.6,Odia,1.3,Bhojpuri,1.0,57
+Gujarat,24,23,Bardoli,Gujarati,58.5,Hindi,9.2,Gamti/Gavit,5.3,Sindhi,4.8,Chodhari,4.5,Vasava,3.5,100
+Gujarat,24,24,Surat,Sindhi,27.1,Gujarati,24.4,Hindi,22.7,Odia,2.4,Bhojpuri,1.8,Marathi,0.8,69
+Gujarat,24,25,Navsari,Gujarati,60.3,Hindi,13.9,Sindhi,11.1,Marathi,2.6,Odia,1.3,Bhojpuri,1.0,58
 Gujarat,24,26,Valsad,Gujarati,70.8,Hindi,9.0,Dangi,5.9,Varli,4.4,Kokna/Kokni/Kukna,3.4,Marathi,2.0,100
 Haryana,6,1,Ambala,Hindi,85.4,Punjabi,9.2,Haryanvi,2.3,Urdu,0.6,Bhojpuri,0.5,Bengali,0.2,100
 Haryana,6,2,Kurukshetra,Hindi,52.2,Haryanvi,33.5,Punjabi,12.8,6 Others,0.6,Bhojpuri,0.3,Urdu,0.1,100
@@ -173,7 +173,7 @@ Karnataka,29,20,Mandya,Kannada,92.0,Urdu,4.3,Telugu,1.3,Tamil,1.2,Marathi,0.5,Hi
 Karnataka,29,21,Mysore,Kannada,62.2,Urdu,11.0,Malayalam,5.9,Kodava,3.8,Tamil,3.5,Telugu,3.3,100
 Karnataka,29,22,Chamarajanagar,Kannada,89.5,Urdu,3.8,Tamil,2.8,Telugu,2.5,Lamani/Lambadi,0.3,Hindi,0.2,100
 Karnataka,29,23,Bangalore Rural,Kannada,63.9,Urdu,10.4,Telugu,9.7,Tamil,7.7,Hindi,2.5,Malayalam,1.4,100
-Karnataka,29,24,Bangalore North,Kannada,44.9,Tamil,15.3,Telugu,13.2,Urdu,12.3,Hindi,4.6,Malayalam,3.0,100
+Karnataka,29,24,Bangalore North,Kannada,44.8,Tamil,15.3,Telugu,13.2,Urdu,12.3,Hindi,4.6,Malayalam,3.0,100
 Karnataka,29,25,Bangalore Central,Kannada,42.4,Tamil,16.0,Telugu,14.3,Urdu,12.6,Hindi,4.6,Malayalam,3.1,100
 Karnataka,29,26,Bangalore South,Kannada,42.1,Tamil,16.3,Telugu,13.7,Urdu,13.0,Hindi,4.6,Malayalam,3.2,100
 Karnataka,29,27,Chikkballapur,Kannada,64.5,Telugu,17.3,Urdu,9.5,Tamil,4.1,Hindi,1.4,Marathi,0.8,100
@@ -189,15 +189,15 @@ Kerala,32,8,Palakkad,Malayalam,95.8,Tamil,3.0,Telugu,0.4,Tulu,0.2,Kannada,0.1,Hi
 Kerala,32,9,Alathur,Malayalam,93.4,Tamil,5.4,Telugu,0.7,Kannada,0.2,Hindi,0.0,Konkani,0.0,100
 Kerala,32,10,Thrissur,Malayalam,98.9,Tamil,0.5,Hindi,0.1,Konkani,0.1,Telugu,0.0,Kannada,0.0,100
 Kerala,32,11,Chalakudy,Malayalam,98.6,Tamil,0.6,Konkani,0.2,Hindi,0.1,Telugu,0.0,Kannada,0.0,100
-Kerala,32,12,Ernakulam,Malayalam,95.6,Tamil,1.5,Konkani,1.4,Hindi,0.4,Telugu,0.2,Kannada,0.1,100
+Kerala,32,12,Ernakulam,Malayalam,95.5,Tamil,1.5,Konkani,1.4,Hindi,0.4,Telugu,0.2,Kannada,0.1,100
 Kerala,32,13,Idukki,Malayalam,86.8,Tamil,12.5,Kannada,0.1,Telugu,0.1,Hindi,0.0,Konkani,0.0,100
 Kerala,32,14,Kottayam,Malayalam,98.8,Tamil,0.7,Konkani,0.1,Hindi,0.1,Telugu,0.0,Kannada,0.0,100
 Kerala,32,15,Alappuzha,Malayalam,98.9,Konkani,0.6,Tamil,0.2,Hindi,0.1,Telugu,0.0,Kannada,0.0,100
 Kerala,32,16,Mavelikkara,Malayalam,99.2,Tamil,0.5,Hindi,0.1,Konkani,0.0,Telugu,0.0,Kannada,0.0,100
 Kerala,32,17,Pathanamthitta,Malayalam,99.2,Tamil,0.6,Hindi,0.1,Kannada,0.0,Konkani,0.0,Telugu,0.0,100
 Kerala,32,18,Kollam,Malayalam,99.0,Tamil,0.7,Konkani,0.1,Hindi,0.1,Telugu,0.1,Kannada,0.0,100
-Kerala,32,19,Attingal,Malayalam,99.2,Tamil,0.3,Telugu,0.1,Hindi,0.1,Tulu,0.0,Konkani,0.0,100
-Kerala,32,20,Thiruvanantha,Malayalam,89.9,Telugu,3.4,Tulu,1.5,Konkani,1.0,Tamil,0.5,Kannada,0.1,100
+Kerala,32,19,Attingal,Malayalam,99.2,Tamil,0.3,Telugu,0.1,Hindi,0.1,Konkani,0.0,Tulu,0.0,100
+Kerala,32,20,Thiruvanantha,Malayalam,89.7,Telugu,3.5,Tulu,1.5,Konkani,1.0,Tamil,0.5,Kannada,0.1,100
 Madhya Pradesh,23,1,MORENA,Hindi,98.4,Urdu,0.6,Punjabi,0.3,Gujarati,0.0,Bengali,0.0,Bagheli/Baghel Khandi,0.0,100
 Madhya Pradesh,23,2,BHIND,Hindi,97.1,Bundeli/Bundel khandi,2.4,Urdu,0.2,Punjabi,0.1,Sindhi,0.1,Marathi,0.0,100
 Madhya Pradesh,23,3,GWALIOR,Hindi,97.0,Punjabi,0.9,Sindhi,0.5,Marathi,0.4,Bundeli/Bundel khandi,0.3,Urdu,0.3,100
@@ -261,9 +261,9 @@ Maharashtra,27,31,Mumbai South,Marathi,36.0,Hindi,23.0,Urdu,13.5,Gujarati,11.2,T
 Maharashtra,27,32,Raigad,Marathi,86.5,Urdu,8.2,Hindi,1.9,Kannada,0.4,Marwari,0.3,Gujarati,0.3,100
 Maharashtra,27,33,Maval,Marathi,73.3,Hindi,11.9,Urdu,2.8,Kannada,1.5,Gujarati,1.2,Malayalam,1.2,100
 Maharashtra,27,34,Pune,Marathi,67.3,Hindi,13.9,Urdu,3.6,Marwari,2.4,Gujarati,2.0,Telugu,2.0,100
-Maharashtra,27,35,Baramati,Marathi,84.2,Hindi,7.7,Urdu,1.1,Telugu,1.0,Kannada,1.0,Marwari,0.9,100
-Maharashtra,27,36,Shirur,Marathi,82.3,Hindi,8.4,Urdu,1.4,Kannada,1.2,Telugu,1.0,Marwari,1.0,100
-Maharashtra,27,37,Ahmednagar,Marathi,88.3,Hindi,5.0,Urdu,2.5,Telugu,1.0,Marwari,1.0,Vadari,0.5,100
+Maharashtra,27,35,Baramati,Marathi,86.0,Hindi,7.1,Telugu,0.9,Kannada,0.9,Urdu,0.8,Marwari,0.7,100
+Maharashtra,27,36,Shirur,Marathi,81.5,Hindi,8.6,Urdu,1.6,Kannada,1.2,Telugu,1.1,Marwari,1.0,100
+Maharashtra,27,37,Ahmednagar,Marathi,88.3,Hindi,4.9,Urdu,2.5,Telugu,1.0,Marwari,1.0,Vadari,0.5,100
 Maharashtra,27,38,Shirdi,Marathi,89.5,Hindi,4.5,Urdu,3.0,Marwari,0.7,Telugu,0.5,Vadari,0.5,100
 Maharashtra,27,39,Beed,Marathi,83.4,Urdu,8.6,Hindi,4.0,Lamani/Lambadi,2.2,Marwari,0.5,Telugu,0.3,100
 Maharashtra,27,40,Osmanabad,Marathi,85.3,Hindi,6.2,Urdu,4.4,Banjari,1.1,Kannada,0.6,Lamani/Lambadi,0.6,100
@@ -282,7 +282,7 @@ Meghalaya,17,2,TURA,Garo,76.2,Bengali,12.1,Haijong/Hajong,3.1,Koch,2.0,Rabha,1.9
 Mizoram,15,1,Mizoram,Lushai/Mizo,73.0,Chakma,8.9,Mara,3.6,Pawi,2.6,Paite,2.0,Hmar,1.6,100
 Nagaland,13,1,Nagaland,Konyak,12.5,Lotha,9.7,Ao,6.8,26 Others,6.0,Bengali,5.1,Chakru/Chokri,4.6,100
 Odisha,21,1,BARGARH,Sambalpuri,66.1,Odia,20.7,Hindi,3.8,Kisan,1.7,Laria,1.5,Chhattisgarhi,1.2,100
-Odisha,21,2,SUNDARGARH,Odia,44.2,Sadan/Sadri,14.8,Munda,8.7,Hindi,7.0,Kurukh/Oraon,5.6,Kisan,4.7,100
+Odisha,21,2,SUNDARGARH,Odia,44.2,Sadan/Sadri,14.8,Munda,8.7,Hindi,7.0,Kurukh/Oraon,5.6,Kisan,4.6,100
 Odisha,21,3,SAMBALPUR,Odia,72.0,Sambalpuri,14.7,Kisan,3.2,Munda,2.4,Hindi,2.3,Sadan/Sadri,1.4,100
 Odisha,21,4,KEONJHAR,Odia,76.8,Ho,10.3,Santali,5.1,Hindi,1.6,Munda,1.6,Kurmali Thar,1.2,100
 Odisha,21,5,MAYURBHANJ,Odia,52.8,Santali,28.3,Ho,6.7,Mundari,3.6,Kurmali Thar,2.4,Bengali,1.4,100
@@ -305,8 +305,8 @@ Odisha,21,21,KORAPUT,Odia,48.9,Kui,22.7,Telugu,7.2,Proja (Ori),6.0,Desia,4.4,Sav
 Punjab,3,1,Gurdaspur,Punjabi,95.4,Hindi,2.4,Bhojpuri,0.0,Rajasthani,0.0,Bagri Rajasthani,0.0,Haryanvi,0.0,100
 Punjab,3,2,Amritsar,Punjabi,93.7,Hindi,5.3,Rajasthani,0.1,Bhojpuri,0.1,Bagri Rajasthani,0.0,Haryanvi,0.0,100
 Punjab,3,3,Khadoor Sahib,Punjabi,97.2,Hindi,2.3,Bhojpuri,0.1,Rajasthani,0.0,Bagri Rajasthani,0.0,Haryanvi,0.0,100
-Punjab,3,4,Jalandhar,Punjabi,88.2,Hindi,9.8,Bhojpuri,0.3,Rajasthani,0.1,Haryanvi,0.0,Bagri Rajasthani,0.0,100
-Punjab,3,5,Hoshiarpur,Punjabi,93.6,Hindi,5.3,Bhojpuri,0.3,Rajasthani,0.0,Haryanvi,0.0,Bagri Rajasthani,0.0,100
+Punjab,3,4,Jalandhar,Punjabi,88.1,Hindi,9.9,Bhojpuri,0.3,Rajasthani,0.1,Haryanvi,0.0,Bagri Rajasthani,0.0,100
+Punjab,3,5,Hoshiarpur,Punjabi,93.7,Hindi,5.3,Bhojpuri,0.3,Rajasthani,0.0,Haryanvi,0.0,Bagri Rajasthani,0.0,100
 Punjab,3,6,Anandpur Sahib,Punjabi,89.0,Hindi,9.7,Bhojpuri,0.2,Rajasthani,0.1,Haryanvi,0.0,Bagri Rajasthani,0.0,100
 Punjab,3,7,Ludhiana,Punjabi,75.0,Hindi,22.4,Bhojpuri,0.9,Rajasthani,0.3,Haryanvi,0.1,Bagri Rajasthani,0.0,100
 Punjab,3,8,Fatehgarh Sahib,Punjabi,90.2,Hindi,8.8,Bhojpuri,0.3,Rajasthani,0.1,Haryanvi,0.0,Bagri Rajasthani,0.0,100
@@ -320,8 +320,8 @@ Rajasthan,8,2,Bikaner,Rajasthani,75.7,Hindi,6.6,Marwari,5.6,Punjabi,5.1,Bagri,3.
 Rajasthan,8,3,Churu,Rajasthani,92.0,Marwari,2.4,Hindi,2.3,Bagri,1.7,Urdu,0.3,Punjabi,0.2,100
 Rajasthan,8,4,Jhunjhunu,Rajasthani,85.1,Hindi,8.9,Marwari,3.2,Urdu,1.9,Bengali,0.0,Punjabi,0.0,100
 Rajasthan,8,5,Sikar,Rajasthani,87.8,Dhundhari,5.0,Hindi,3.6,Marwari,1.8,Urdu,1.6,Sindhi,0.0,100
-Rajasthan,8,6,Jaipur Rural,Rajasthani,45.0,Hindi,42.7,Dhundhari,8.7,Marwari,1.3,Urdu,0.9,Sindhi,0.2,100
-Rajasthan,8,7,Jaipur,Hindi,47.0,Rajasthani,22.2,Dhundhari,19.5,Urdu,3.7,Marwari,3.1,Sindhi,0.6,100
+Rajasthan,8,6,Jaipur Rural,Rajasthani,46.6,Hindi,42.3,Dhundhari,7.9,Marwari,1.1,Urdu,0.7,Sindhi,0.2,100
+Rajasthan,8,7,Jaipur,Hindi,47.2,Rajasthani,22.0,Dhundhari,19.5,Urdu,3.7,Marwari,3.1,Sindhi,0.6,100
 Rajasthan,8,8,Alwar,Hindi,82.9,Mewati,10.4,Punjabi,2.6,Rajasthani,0.4,Sindhi,0.3,Marwari,0.2,100
 Rajasthan,8,9,Bharatpur,Hindi,66.5,Brajbhasha,27.0,Mewati,4.7,Punjabi,0.8,Urdu,0.6,Bagri,0.1,100
 Rajasthan,8,10,Karauli,Hindi,98.5,Brajbhasha,0.8,Urdu,0.4,Rajasthani,0.1,6 Others,0.0,Punjabi,0.0,100
@@ -391,7 +391,7 @@ Uttar Pradesh,9,6,Moradabad,Hindi,84.8,Urdu,14.3,Punjabi,0.6,Bengali,0.1,Awadhi,
 Uttar Pradesh,9,7,Rampur,Hindi,73.7,Urdu,23.3,Punjabi,2.4,Bengali,0.4,Bhojpuri,0.0,Awadhi,0.0,100
 Uttar Pradesh,9,8,Sambhal,Hindi,80.6,Urdu,19.4,Punjabi,0.0,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,9,Amroha,Hindi,80.1,Urdu,19.6,Punjabi,0.2,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,100
-Uttar Pradesh,9,10,Meerut,Hindi,84.8,Urdu,14.0,Punjabi,0.5,Bengali,0.1,Bhojpuri,0.0,Awadhi,0.0,100
+Uttar Pradesh,9,10,Meerut,Hindi,84.8,Urdu,14.1,Punjabi,0.5,Bengali,0.1,Awadhi,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,11,Baghpat,Hindi,94.5,Urdu,4.9,Bengali,0.0,Punjabi,0.0,Awadhi,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,12,Ghaziabad,Hindi,92.6,Urdu,4.9,Punjabi,0.6,Bengali,0.4,Bhojpuri,0.3,Awadhi,0.0,100
 Uttar Pradesh,9,13,Gautam Buddha,Hindi,92.4,Urdu,3.6,Bengali,0.8,Bhojpuri,0.7,Punjabi,0.6,Awadhi,0.0,100
@@ -399,14 +399,14 @@ Uttar Pradesh,9,14,Bulandshahr,Hindi,94.0,Urdu,5.9,Bengali,0.0,Punjabi,0.0,Awadh
 Uttar Pradesh,9,15,Aligarh,Hindi,91.8,Urdu,6.5,Brajbhasha,1.5,Punjabi,0.1,Bengali,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,16,Hathras,Hindi,96.1,Urdu,2.2,Brajbhasha,1.7,Punjabi,0.0,Bhojpuri,0.0,Bengali,0.0,100
 Uttar Pradesh,9,17,Mathura,Hindi,75.8,Brajbhasha,21.7,Urdu,0.8,Bengali,0.4,Punjabi,0.1,Bhojpuri,0.0,100
-Uttar Pradesh,9,18,Agra,Hindi,96.0,Brajbhasha,1.7,Urdu,1.2,Punjabi,0.3,Bengali,0.1,Bhojpuri,0.0,100
+Uttar Pradesh,9,18,Agra,Hindi,96.1,Brajbhasha,1.7,Urdu,1.3,Punjabi,0.3,Bengali,0.1,Awadhi,0.0,100
 Uttar Pradesh,9,19,Fatehpur Sikri,Hindi,99.0,Brajbhasha,0.7,Urdu,0.1,Bengali,0.0,Punjabi,0.0,Awadhi,0.0,100
 Uttar Pradesh,9,20,Firozabad,Hindi,97.0,Urdu,2.7,Brajbhasha,0.3,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,21,Mainpuri,Hindi,99.5,Urdu,0.3,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,Brajbhasha,0.0,100
 Uttar Pradesh,9,22,Etah,Hindi,94.4,Urdu,5.4,Bengali,0.0,Punjabi,0.0,Bhojpuri,0.0,Awadhi,0.0,100
 Uttar Pradesh,9,23,Badaun,Hindi,92.4,Urdu,7.5,Bengali,0.0,Brajbhasha,0.0,Punjabi,0.0,Awadhi,0.0,100
-Uttar Pradesh,9,24,Aonla,Hindi,90.4,Urdu,9.3,Punjabi,0.1,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,100
-Uttar Pradesh,9,25,Bareilly,Hindi,90.6,Urdu,8.4,Punjabi,0.6,Bengali,0.2,Bhojpuri,0.0,Awadhi,0.0,100
+Uttar Pradesh,9,24,Aonla,Hindi,90.4,Urdu,9.4,Punjabi,0.1,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,100
+Uttar Pradesh,9,25,Bareilly,Hindi,90.6,Urdu,8.3,Punjabi,0.6,Bengali,0.2,Awadhi,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,26,Pilibhit,Hindi,84.0,Urdu,9.5,Punjabi,3.1,Bengali,2.5,Bhojpuri,0.8,Awadhi,0.0,100
 Uttar Pradesh,9,27,Shahjahanpur,Hindi,90.6,Urdu,7.3,Punjabi,1.6,Bengali,0.2,Bhojpuri,0.2,Awadhi,0.0,100
 Uttar Pradesh,9,28,Kheri,Hindi,92.8,Urdu,2.5,Punjabi,2.3,Bhojpuri,2.0,Bengali,0.1,Awadhi,0.1,100
@@ -415,8 +415,8 @@ Uttar Pradesh,9,30,Sitapur,Hindi,89.9,Urdu,8.3,Awadhi,1.2,Bhojpuri,0.2,Punjabi,0
 Uttar Pradesh,9,31,Hardoi,Hindi,97.4,Urdu,2.5,Punjabi,0.1,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,32,Misrikh,Hindi,97.6,Urdu,2.1,Awadhi,0.2,Punjabi,0.1,Bengali,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,33,Unnao,Hindi,97.5,Urdu,2.3,Awadhi,0.1,Punjabi,0.0,Bengali,0.0,Bhojpuri,0.0,100
-Uttar Pradesh,9,34,Mohanlalganj,Hindi,94.6,Urdu,4.2,Awadhi,0.4,Punjabi,0.2,Bengali,0.1,Bhojpuri,0.1,100
-Uttar Pradesh,9,35,Lucknow,Hindi,87.8,Urdu,10.2,Punjabi,0.6,Bengali,0.4,Bhojpuri,0.1,Awadhi,0.0,100
+Uttar Pradesh,9,34,Mohanlalganj,Hindi,94.6,Urdu,4.4,Awadhi,0.4,Punjabi,0.2,Bengali,0.1,Bhojpuri,0.1,100
+Uttar Pradesh,9,35,Lucknow,Hindi,87.7,Urdu,10.1,Punjabi,0.6,Bengali,0.4,Bhojpuri,0.1,Awadhi,0.0,100
 Uttar Pradesh,9,36,Rae Bareli,Hindi,95.3,Awadhi,3.4,Urdu,1.1,Punjabi,0.0,Bengali,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,37,Amethi,Hindi,83.0,Awadhi,14.8,Urdu,1.9,Bhojpuri,0.0,Bengali,0.0,Brajbhasha,0.0,100
 Uttar Pradesh,9,38,Sultanpur,Hindi,71.1,Awadhi,24.5,Urdu,4.2,Bhojpuri,0.1,Punjabi,0.0,Bengali,0.0,100
@@ -425,22 +425,22 @@ Uttar Pradesh,9,40,Farrukhabad,Hindi,95.7,Urdu,4.0,Punjabi,0.1,Brajbhasha,0.0,Bh
 Uttar Pradesh,9,41,Etawah,Hindi,98.0,Urdu,1.9,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,Brajbhasha,0.0,100
 Uttar Pradesh,9,42,Kannauj,Hindi,97.8,Urdu,1.9,Bengali,0.0,Bhojpuri,0.0,Awadhi,0.0,Brajbhasha,0.0,100
 Uttar Pradesh,9,43,Kanpur,Hindi,89.2,Urdu,8.1,Punjabi,1.2,Bengali,0.4,Bhojpuri,0.2,Awadhi,0.0,100
-Uttar Pradesh,9,44,Akbarpur,Hindi,93.7,Urdu,4.8,Punjabi,0.7,Bengali,0.3,Bhojpuri,0.1,Bundeli/Bundel khandi,0.0,100
+Uttar Pradesh,9,44,Akbarpur,Hindi,93.8,Urdu,4.7,Punjabi,0.6,Bengali,0.3,Bhojpuri,0.1,Bundeli/Bundel khandi,0.0,100
 Uttar Pradesh,9,45,Jalaun,Hindi,96.5,Bundeli/Bundel khandi,2.2,Urdu,1.2,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,100
-Uttar Pradesh,9,46,Jhansi,Hindi,89.3,Bundeli/Bundel khandi,9.4,Urdu,0.5,Punjabi,0.1,Bengali,0.0,Awadhi,0.0,100
+Uttar Pradesh,9,46,Jhansi,Hindi,89.3,Bundeli/Bundel khandi,9.4,Urdu,0.5,Punjabi,0.1,Bengali,0.1,Awadhi,0.0,100
 Uttar Pradesh,9,47,Hamirpur,Hindi,72.7,Bundeli/Bundel khandi,25.6,Urdu,1.4,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,48,Banda,Hindi,83.8,Bundeli/Bundel khandi,14.8,Awadhi,0.7,Urdu,0.4,Bengali,0.0,Bhojpuri,0.0,100
 Uttar Pradesh,9,49,Fatehpur,Hindi,97.5,Urdu,2.5,Bengali,0.0,Awadhi,0.0,Bhojpuri,0.0,Brajbhasha,0.0,100
 Uttar Pradesh,9,50,Kaushambi,Hindi,95.3,Urdu,2.3,Awadhi,2.1,Bhojpuri,0.1,Bengali,0.0,Punjabi,0.0,100
-Uttar Pradesh,9,51,Phulpur,Hindi,91.7,Awadhi,4.2,Urdu,3.6,Bengali,0.1,Punjabi,0.1,Bhojpuri,0.1,100
-Uttar Pradesh,9,52,Allahabad,Hindi,97.2,Urdu,1.9,Awadhi,0.3,Bhojpuri,0.1,Bengali,0.1,Punjabi,0.1,100
+Uttar Pradesh,9,51,Phulpur,Hindi,91.6,Awadhi,4.2,Urdu,3.7,Bengali,0.1,Punjabi,0.1,Bhojpuri,0.1,100
+Uttar Pradesh,9,52,Allahabad,Hindi,97.3,Urdu,1.9,Awadhi,0.3,Bhojpuri,0.1,Bengali,0.1,Punjabi,0.1,100
 Uttar Pradesh,9,53,Barabanki,Hindi,91.7,Urdu,6.1,Awadhi,2.1,Bhojpuri,0.1,Punjabi,0.0,Bengali,0.0,100
-Uttar Pradesh,9,54,Faizabad,Hindi,87.6,Awadhi,7.7,Urdu,4.4,Punjabi,0.0,Bengali,0.0,Bhojpuri,0.0,100
+Uttar Pradesh,9,54,Faizabad,Hindi,87.6,Awadhi,7.7,Urdu,4.4,Bhojpuri,0.0,Punjabi,0.0,Bengali,0.0,100
 Uttar Pradesh,9,55,Ambedkar Nagar,Hindi,76.6,Awadhi,15.5,Urdu,7.3,Bhojpuri,0.5,Punjabi,0.0,Bengali,0.0,100
 Uttar Pradesh,9,56,Bahraich,Hindi,89.4,Urdu,6.6,Bhojpuri,1.9,Awadhi,1.7,Punjabi,0.1,Bengali,0.0,100
 Uttar Pradesh,9,57,Kaiserganj,Hindi,82.2,Awadhi,13.0,Urdu,4.5,Bhojpuri,0.2,Bengali,0.0,Punjabi,0.0,100
 Uttar Pradesh,9,58,Shrawasti,Hindi,87.6,Awadhi,9.9,Urdu,2.3,Bhojpuri,0.1,Bengali,0.0,Brajbhasha,0.0,100
-Uttar Pradesh,9,59,Gonda,Hindi,84.5,Awadhi,11.1,Urdu,4.1,Bhojpuri,0.2,Punjabi,0.0,Bengali,0.0,100
+Uttar Pradesh,9,59,Gonda,Hindi,84.5,Awadhi,11.2,Urdu,4.1,Bhojpuri,0.2,Punjabi,0.0,Bengali,0.0,100
 Uttar Pradesh,9,60,Domariyaganj,Hindi,80.1,Bhojpuri,10.3,Urdu,4.7,Awadhi,4.7,Bengali,0.0,Brajbhasha,0.0,100
 Uttar Pradesh,9,61,Basti,Hindi,79.4,Awadhi,14.0,Bhojpuri,4.3,Urdu,2.2,Punjabi,0.0,Bengali,0.0,100
 Uttar Pradesh,9,62,Sant Kabir Nagar,Hindi,46.6,Bhojpuri,44.8,Urdu,6.8,Awadhi,1.7,Bengali,0.0,Brajbhasha,0.0,100
@@ -462,11 +462,11 @@ Uttar Pradesh,9,77,Varanasi,Hindi,78.4,Bhojpuri,15.1,Urdu,5.1,Bengali,0.5,Punjab
 Uttar Pradesh,9,78,Bhadohi,Hindi,78.6,Bhojpuri,11.1,Awadhi,8.3,Urdu,1.8,Bengali,0.0,Brajbhasha,0.0,100
 Uttar Pradesh,9,79,Mirzapur,Hindi,80.9,Bhojpuri,18.4,Urdu,0.4,Awadhi,0.2,Bengali,0.0,Brajbhasha,0.0,100
 Uttar Pradesh,9,80,Robertsganj,Hindi,81.1,Bhojpuri,17.6,Urdu,0.2,Awadhi,0.2,Bengali,0.1,Punjabi,0.0,100
-Uttarakhand,5,1,Tehri Garhwal,Garhwali,44.4,Hindi,36.5,Jaunpuri/Jaunsari,7.8,Nepali,2.6,Urdu,2.5,Punjabi,1.6,100
+Uttarakhand,5,1,Tehri Garhwal,Garhwali,44.5,Hindi,36.6,Jaunpuri/Jaunsari,7.8,Urdu,2.6,Nepali,2.5,Punjabi,1.6,100
 Uttarakhand,5,2,Garhwal,Garhwali,78.1,Hindi,14.0,Kumauni,3.1,Urdu,1.2,Nepali,1.1,Punjabi,0.7,100
 Uttarakhand,5,3,Almora,Kumauni,87.9,Hindi,8.0,Garhwali,1.7,Nepali,0.8,Urdu,0.3,Bhojpuri,0.2,100
 Uttarakhand,5,4,Nainital- Udham,Hindi,54.0,Kumauni,20.7,Punjabi,7.3,Urdu,6.2,Bengali,5.5,Bhojpuri,2.7,100
-Uttarakhand,5,5,Hardwar,Hindi,79.8,Urdu,8.0,Garhwali,7.1,Punjabi,1.7,Nepali,0.9,Bhojpuri,0.5,100
+Uttarakhand,5,5,Hardwar,Hindi,79.8,Urdu,7.9,Garhwali,7.0,Punjabi,1.7,Nepali,1.0,Bhojpuri,0.5,100
 West Bengal,19,1,COOCHBEHAR,Bengali,94.8,2 Others,1.8,Rajbangsi,1.3,Hindi,1.2,Sadan/Sadri,0.2,Bhojpuri,0.2,100
 West Bengal,19,2,ALIPURDUARS,Bengali,52.9,Sadan/Sadri,17.9,Nepali,9.1,2 Others,3.5,Hindi,3.3,Rajbangsi,2.7,100
 West Bengal,19,3,JALPAIGURI,Bengali,74.4,Sadan/Sadri,8.0,Hindi,4.4,2 Others,3.8,Nepali,3.1,Rajbangsi,2.7,100
@@ -491,9 +491,9 @@ West Bengal,19,21,DIAMOND,Bengali,93.0,Hindi,5.2,Urdu,1.2,Odia,0.2,Nepali,0.1,Bh
 West Bengal,19,22,JADAVPUR,Bengali,86.2,Hindi,8.5,Urdu,4.1,Odia,0.2,Bhojpuri,0.1,Nepali,0.1,100
 West Bengal,19,23,KOLKATA,Bengali,63.2,Hindi,21.3,Urdu,12.3,Odia,0.6,Bhojpuri,0.3,Nepali,0.2,100
 West Bengal,19,24,KOLKATA UTTAR,Bengali,61.5,Hindi,22.3,Urdu,12.9,Odia,0.6,Bhojpuri,0.3,Nepali,0.2,100
-West Bengal,19,25,HOWRAH,Bengali,71.1,Hindi,20.8,Urdu,6.0,Odia,0.5,Bhojpuri,0.2,Santali,0.1,100
+West Bengal,19,25,HOWRAH,Bengali,72.0,Hindi,20.2,Urdu,5.8,Odia,0.5,Bhojpuri,0.2,Santali,0.1,100
 West Bengal,19,26,ULUBERIA,Bengali,99.0,Hindi,0.7,Odia,0.1,Urdu,0.0,Santali,0.0,Nepali,0.0,100
-West Bengal,19,27,SREERAMPUR,Bengali,80.8,Hindi,14.4,Urdu,3.0,Odia,0.5,Santali,0.3,Bhojpuri,0.2,100
+West Bengal,19,27,SREERAMPUR,Bengali,80.1,Hindi,14.9,Urdu,3.2,Odia,0.5,Santali,0.3,Bhojpuri,0.2,100
 West Bengal,19,28,HOOGHLY,Bengali,85.0,Hindi,7.7,Santali,4.5,Urdu,2.0,Odia,0.2,Bhojpuri,0.1,100
 West Bengal,19,29,ARAMBAG,Bengali,97.5,Santali,1.9,Hindi,0.6,Rajbangsi,0.0,2 Others,0.0,Bhojpuri,0.0,100
 West Bengal,19,30,TAMLUK,Bengali,99.2,Hindi,0.6,Santali,0.1,Odia,0.0,Khortha/Khotta,0.0,Rajbangsi,0.0,100
@@ -509,11 +509,11 @@ West Bengal,19,39,BARDHAMAN,Bengali,85.5,Hindi,8.5,Santali,4.6,Urdu,0.3,Bhojpuri
 West Bengal,19,40,ASANSOL,Bengali,52.6,Hindi,29.8,Urdu,9.9,Santali,4.7,Bhojpuri,0.6,Odia,0.4,100
 West Bengal,19,41,BOLPUR,Bengali,93.2,Santali,5.7,Hindi,0.7,Kurukh/Oraon,0.1,Khortha/Khotta,0.0,Rajbangsi,0.0,100
 West Bengal,19,42,BIRBHUM,Bengali,92.6,Santali,5.5,Hindi,1.0,Khortha/Khotta,0.5,Kurukh/Oraon,0.0,Urdu,0.0,100
-Delhi,7,1,Chandni Chowk,Hindi,80.4,Urdu,6.8,Punjabi,6.4,Bhojpuri,1.1,Bengali,0.7,Haryanvi,0.5,100
-Delhi,7,2,North East Delhi,Hindi,84.7,Urdu,9.2,Punjabi,1.9,Bengali,0.8,Bhojpuri,0.8,Maithili,0.4,100
-Delhi,7,3,East Delhi,Hindi,80.5,Urdu,6.2,Punjabi,5.0,Bengali,2.1,Malayalam,1.0,Bhojpuri,0.8,100
-Delhi,7,4,New Delhi,Hindi,73.0,Punjabi,7.9,Urdu,7.9,Bengali,2.0,Bhojpuri,1.2,Tamil,1.0,100
-Delhi,7,5,North West Delhi,Hindi,85.5,Punjabi,4.3,Haryanvi,1.9,Bhojpuri,1.9,Urdu,1.7,Maithili,1.1,100
-Delhi,7,6,West Delhi,Hindi,79.5,Punjabi,9.1,Bhojpuri,1.8,Haryanvi,1.2,Bengali,1.1,Urdu,1.0,100
-Delhi,7,7,South Delhi,Hindi,81.4,Urdu,4.1,Punjabi,3.4,Bhojpuri,1.9,Bengali,1.9,Maithili,1.1,100
+Delhi,7,1,Chandni Chowk,Hindi,81.1,Punjabi,5.3,Urdu,5.3,Bengali,1.3,Bhojpuri,1.3,Maithili,0.7,100
+Delhi,7,2,North East Delhi,Hindi,81.3,Punjabi,5.2,Urdu,5.2,Bhojpuri,1.3,Bengali,1.3,Maithili,0.7,100
+Delhi,7,3,East Delhi,Hindi,81.1,Punjabi,5.3,Urdu,5.3,Bengali,1.3,Bhojpuri,1.3,Maithili,0.7,100
+Delhi,7,4,New Delhi,Hindi,81.1,Punjabi,5.3,Urdu,5.3,Bengali,1.3,Bhojpuri,1.3,Maithili,0.7,100
+Delhi,7,5,North West Delhi,Hindi,81.6,Punjabi,5.0,Urdu,4.9,Bhojpuri,1.3,Bengali,1.3,Haryanvi,1.0,100
+Delhi,7,6,West Delhi,Hindi,81.5,Punjabi,5.0,Urdu,5.0,Bhojpuri,1.3,Bengali,1.3,Haryanvi,0.9,100
+Delhi,7,7,South Delhi,Hindi,81.1,Punjabi,5.3,Urdu,5.3,Bhojpuri,1.3,Bengali,1.3,Maithili,0.7,100
 Puducherry,34,1,Puducherry,Tamil,88.3,Telugu,6.0,Malayalam,3.8,Urdu,0.7,Hindi,0.5,Odia,0.2,100

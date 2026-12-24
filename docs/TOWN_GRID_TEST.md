@@ -48,3 +48,7 @@ The grid is better in both cities and about halves the median error in each.
 Bangalore's three seats now come out at 130,000 to 277,000 and Srinagar's Central Shalteng at 111,000. The equal-size check got slightly worse overall: better in Karnataka (34 to 25 seats over 30%) and J&K (32 to 27), worse in Telangana (14 to 23), Tamil Nadu (17 to 23), Delhi (34 to 39) and Maharashtra (50 to 56). Hyderabad's seats move towards the grid (Malakpet 272,000 to 146,000 against 112,000 in the grid) but Uppal grows to 861,000 against 482,000. The grid is built from the same Census, so agreement with it is a weaker test than the two truth cities; the truth cities did not change. The Mumbai test now uses six of the nine seats (`core/test_city_truth.py`): the order's ward numbers for seats 158, 163 and 177 include a number that the Census table does not have.
 
 **Not fixed.** Delhi (old 134-ward numbering, no ward shapes), the Vijayawada seats, Pimpri (SC) and Kothrud (Pune), and Bangalore South remain far from the grid (list in `docs/GRID_CROSSCHECK.md`).
+
+## Third step: same-name towns are pooled (24 Dec 2026, evening)
+
+See `docs/GRID_CROSSCHECK.md` (update after pooling). Towns of one district with the same base name and 100,000 people or more together are pooled before the grid split (Vijayawada, Pune, Hyderabad parts and similar); for Delhi all towns are one pool. Seats more than 2 times from the grid went from 13 to 5, and the truth tests did not change.

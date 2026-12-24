@@ -8,5 +8,6 @@
  "range_sc_st": 25,
  "census_state_id": "07",
  "coverage_pct": 99.95,
- "seats_in_outline_file": 70
+ "seats_in_outline_file": 70,
+ "pool_all_towns": true
 }

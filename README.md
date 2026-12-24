@@ -19,7 +19,7 @@ Bihar (10), Gujarat (24), Karnataka (29), Kerala (32), Maharashtra (27). Planned
 ## What is here so far
 - `core/` – checks that run for every state (boundary join, Census code join).
 - `states/<code>/config.json` – one small config per state.
-- `core/run_all_states.py` – re-estimates every state. Towns that touch several seats are split by the CIESIN/SEDAC 1 km 2011 population grid (set `TOWN_GRID_DIR` to the folder of its state GeoTIFFs; Balk et al. 2020, not stored here); without it the estimator splits towns by area. See `docs/TOWN_GRID_TEST.md` and the per-seat check in `docs/GRID_CROSSCHECK.md` (`core/grid_crosscheck.py`).
+- `core/run_all_states.py` – re-estimates every state. Towns that touch several seats are split by the CIESIN/SEDAC 1 km 2011 population grid (set `TOWN_GRID_DIR` to the folder of its state GeoTIFFs; Balk et al. 2020, not stored here); without it the estimator splits towns by area. See `docs/TOWN_GRID_TEST.md` and the per-seat check in `docs/GRID_CROSSCHECK.md` (`core/grid_crosscheck.py`; `core/inspect_seat_grid.py` shows which towns make up one seat's estimate). Same-name towns are pooled before the split (`TOWN_POOL`, Delhi as one pool).
 - `data/audit/` – results of the source audit (which boundary and Census files join, and how well).
 - `DATA_GAPS.md` – what is missing or unverified, kept in the open.
 - `GOVERNANCE.md` – the rules every state follows.
