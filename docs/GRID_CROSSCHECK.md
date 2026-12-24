@@ -6,12 +6,12 @@
 
 | State | Seats off by 2x | Cause (as far as we can tell) |
 |---|---|---|
-| Karnataka | 5 | Bangalore: seats 171-173 are merged-outline seats with no separate figure (estimate near zero by design); Bommanahalli 0.10 and Bangalore South 0.23 are the old 100-ward Bangalore numbering problem (`docs/LIMITATIONS_AND_BLOCKERS.md`) |
+| Karnataka | 5 | Bangalore: Padmanaba Nagar, B.T.M Layout and Jayanagar (171-173) get only 55 to 101 people although the grid has 200,000 to 330,000 in each outline, so the town shape does not reach them (cause not settled); Bommanahalli 0.10 and Bangalore South 0.23 are low too. The order's Bangalore seats use the old 100-ward numbering (`docs/LIMITATIONS_AND_BLOCKERS.md`) |
 | Andhra Pradesh / Telangana | 7 | Vijayawada seats 198-200 (city wards, no ward shapes); Gannavaram 3.5 times too large as the neighbour of that city; Hyderabad: Serilingampally low, Malakpet and Secunderabad Cantt. high |
 | Delhi | 5 | Seats built on old 134-ward numbering, no ward shapes; Delhi Cantt, Kasturba Nagar and Mehrauli low, Ambedkar Nagar and Greater Kailash high |
 | Jammu and Kashmir | 4 | Srinagar: Habbakadal, Chanapora, Central Shalteng low; Jammu: Bahu low. See below |
 | Maharashtra | 1 | Pimpri (SC), Pune region, estimate 72,000 against 481,000 in the grid |
-| Others | 1 each | Punjab Amritsar South, Mizoram Aizawl West-I, Madhya Pradesh Gwalior East, Gujarat Vadodara City (SC) (a ward-built seat with no outline people) |
+| Others | 1 each | Punjab Amritsar South, Mizoram Aizawl West-I, Madhya Pradesh Gwalior East, Gujarat Vadodara City (SC) (1,688 against 111,768; cause not looked at) |
 
 ## Dhanbad (Jharkhand seat 40) and Jharia (41)
 
