@@ -15,6 +15,10 @@ Rule used for every source: credit is not permission to redistribute. A file wit
 | Guwahati seats 33, 35, 36 (Assam repo) | OpenCity, GMC, ASDMA atlas | OpenCity "Guwahati Ward Boundaries 2022" and "Proposed Wards Map by GMDA" (KML, Public Domain); GMC notification of 24 Jan 2022 (60 wards); ASDMA atlas says the 31-ward GIS was supplied by GMC | The shell cannot reach data.opencity.in. The 31-ward GIS is not public. Which ward set the 2023 order cites still has to be checked against its text. | Pending: needs host access (section C). |
 | Raster for city seats (built-up or population grid) | GHSL, WorldPop, CIESIN/SEDAC | GHS-POP and GHS-BUILT-S (100 m); WorldPop India 100 m (2020); CIESIN 1 km 2011 census grid | The shell cannot reach jeodpp.jrc.ec.europa.eu, data.worldpop.org or sedac.ciesin.columbia.edu (proxy refuses). | Pending: needs host access (section C). |
 
+## A2. Resolved after the files were supplied (24 Dec)
+
+- **Chennai (Tamil Nadu seats 11-26): done.** The OpenCity 2008 ward map (155 wards, CC BY-NC-SA 4.0, credit Arun Ganesh) uses the same numbering as the order and the Census. Seats now have exact people, SC and ST and ward-built shapes (`states/33/README.md`).
+
 ## B. Found but not suitable
 
 - **DataMeet Bangalore `BBMP.geojson`**: 243 wards (the 2022 scheme), CC BY 4.0 per the project page. The 2008 order uses the 198-ward scheme, so it does not fit. The 198-ward map (2015) is on OpenCity (licence not shown on the page we saw).

@@ -10,3 +10,5 @@ Built on the work of:
 More are added per state as they are used.
 
 - **Election Commission of India**: Delimitation of Parliamentary and Assembly Constituencies Order, 2008 (consolidated), source of Table B (parliamentary constituencies) used in `data/pc_2008/`.
+
+- Chennai 2008 ward polygons (Tamil Nadu seats 11-26): "Chennai GCC Ward Map - 2008", OpenCity, credit Arun Ganesh, CC BY-NC-SA 4.0 (data/outlines/sources/chennai_gcc_wards_2008_opencity.kml). Census 2011 ward counts: Office of the Registrar General and Census Commissioner, India.
