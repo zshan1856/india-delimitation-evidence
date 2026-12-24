@@ -161,6 +161,11 @@ function showState(){
       +'<tr><td>Spread of seat sizes (std. dev. / mean)</td><td class="num">'+f('before_cv')+'</td><td class="num">'+f('after_cv')+'</td></tr>'
       +[['muslim','Muslim'],['hindu','Hindu'],['christian','Christian'],['sc','Scheduled Caste'],['st','Scheduled Tribe']].filter(x=>b['after_'+x[0]+'_dissim']!==undefined&&b['after_'+x[0]+'_dissim']!==null).map(x=>'<tr><td>'+x[1]+' dissimilarity</td><td class="num">'+f('before_'+x[0]+'_dissim')+'</td><td class="num">'+f('after_'+x[0]+'_dissim')+'</td></tr>').join('')
       +'</table><p class="note">Both columns use the 2011 Census, on the pre-2008 map and on the 2008 map, so growth since 2001 is in both. Typical new seat took '+pc(b.after_median_area_share_in_main_old_seat)+' of its area from one old seat. The old map is a corrected research map (Sukhtankar and Patnam) with rough edges; a difference of a few hundredths in dissimilarity is within that noise and is not evidence by itself.</p>';
+    if(b.nm){const L={muslim:'Muslim',hindu:'Hindu',christian:'Christian',sc:'Scheduled Caste',st:'Scheduled Tribe'};
+      h+='<h3 style="font-size:15px;margin:12px 0 4px">Against random equal-size seats</h3><table><tr><th>Dissimilarity</th><th class="num">Pre-2008</th><th class="num">2008 seats</th><th class="num">Random equal-size</th></tr>'
+        +Object.keys(L).filter(g=>b.nm[g]).map(g=>{const v=b.nm[g];return '<tr><td>'+L[g]+'</td><td class="num">'+v[0].toFixed(3)+'</td><td class="num">'+v[1].toFixed(3)+'</td><td class="num">'+v[2].toFixed(3)+' ('+v[3].toFixed(3)+'-'+v[4].toFixed(3)+')</td></tr>'}).join('')
+        +'<tr><td>Seat size spread</td><td class="num">'+b.nm_cv[0].toFixed(2)+'</td><td class="num">'+b.nm_cv[1].toFixed(2)+'</td><td class="num">'+b.nm_cv[2].toFixed(2)+'</td></tr></table><p class="note">Same villages and towns on each map (towns as points), so these numbers differ slightly from the table above. Random maps: 40 compact, equal-population seat maps kept inside districts (mean and 5th to 95th percentile). They ignore the order\'s unit lists, roads and rivers, and are more equal in size than real maps, so a gap of a few thousandths means little.</p>';
+    }
   }
   $('panel').innerHTML=h;
 }

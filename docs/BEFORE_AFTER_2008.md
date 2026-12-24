@@ -16,7 +16,8 @@ Files: `states/<code>/before_2008/` (estimates on the old seats), `states/<code>
 - **A typical current seat took 59% of its area from one old seat** (median); 67 of Bihar's 243 seats took 70% or more from one old seat. Some seats were built from several old ones (see the per-seat file).
 
 ## What this does and does not show
-- It does not show intent or bias. A small, consistent rise in dissimilarity could come from equalising sizes (merging and splitting along existing district and religious lines) as easily as from design. To say more we need a comparison with plausible alternative maps of equal size, which is not built.
+- Equal-size check (docs/NULL_MODEL_2008.md): random equal-size compact maps give about the old map's concentration, and the 2008 map sits a few thousandths above them (median +0.003 to +0.007, -0.001 for Scheduled Tribe). So the small rise is not just equal sizes, but it is also small enough to come from keeping blocks and tehsils whole.
+- It does not show intent or bias. A small, consistent rise in dissimilarity could come from equalising sizes (merging and splitting along existing district and religious lines) as easily as from design. The random-map comparison is built (see above); a random map made of whole Census units is not.
 - Both sides use the 2011 Census; the Commission used 2001. Growth since 2001 is in both columns, so the fall in CV is not the Commission's own test.
 - The old map is a corrected research map with rough edges (rubber-sheeted). Delhi and Goa have three old seats each with no people in our estimate; they are left out of those states' numbers. Differences of a few hundredths in dissimilarity are within that noise.
 - Redistribution: the old outlines are not stored and there is no before/after map in the explorer until the authors permit it.

@@ -16,6 +16,9 @@ Bihar (10), Gujarat (24), Karnataka (29), Kerala (32), Maharashtra (27). Planned
 ## Draft explorer
 `site/index.html` shows the draft seat tables for 29 states and union territories on a map, with error ranges and caveats. Rebuild its data with `python3 core/build_site_data.py`, then `python3 core/add_pcs_to_site.py` (adds the 518 Lok Sabha seats of 28 states and UTs from `data/pc_2008/pc_estimates_2008.csv`). When GitHub Pages is on (Settings, Pages, deploy from branch `main`, folder `/ (root)`) it is public at https://zshan1856.github.io/india-delimitation-evidence/. All states are unreviewed drafts. How the error ranges were measured: `docs/RANGES.md` (people against registered electors, shares against whole Census units, one city truth test).
 
+## Before and after 2008 (24 Dec 2026)
+The 2011 Census on the pre-2008 seats and on the 2008 seats: seat sizes became much more equal, group concentration barely moved, and random equal-size maps sit at the old level, a few thousandths below the 2008 map. Details and limits: `docs/BEFORE_AFTER_2008.md`, `docs/NULL_MODEL_2008.md`. The pre-2008 outlines are not stored (`data/outlines/SOURCE_PRE2008.md`).
+
 ## What is here so far
 - `core/` – checks that run for every state (boundary join, Census code join).
 - `states/<code>/config.json` – one small config per state.

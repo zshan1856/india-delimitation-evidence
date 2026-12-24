@@ -26,6 +26,14 @@ Rule used for every source: credit is not permission to redistribute. A file wit
 
 - **Dhanbad and Jharia (Jharkhand seats 40, 41): outlines.** The order (Schedule XIII, 1976 lists still in force) defines the two seats by police stations (Dhanbad, Putki, Kenduadih; Jharia, Jorapokhar). Searched: web, DataMeet, LGD assembly layer (same shapes as DataMeet), Susewind 2014 (different split, does not fit the electorate), Wikipedia police-station lists (names only). No police-station or Dhanbad Municipal Corporation ward-to-police-station map is public. The Census has one row for Dhanbad (M Corp.), 1.16 million people, across both seats. Handled by splitting the pair's joint total by registered electors (2024), not by geometry (`docs/GRID_CROSSCHECK.md`). Needs: DMC ward map with ward numbers per police station, or police-station boundaries.
 
+## A3. Round 2 (24 Dec, step 5): nothing new found
+Searched again for each blocked item. No open ward or police-station polygons exist for them.
+- **Dhanbad / Jharia (seats 40, 41):** only the ML Infomap 2011 Dhanbad ward layer (restricted) and Wikipedia's DMC ward table (55 wards, 2015 election; neighbourhood names only; a police station is named for just two wards). Ward-to-police-station assignment cannot be built from it without guessing, so the split stays at the electors ratio.
+- **Ahmedabad, Surat:** same sources as round 1 (AMC had 43 wards until 2008, 64 from 2008 to 2015; the 2001 and 2011 ward layers are ML Infomap, Biond or MIT, all restricted). No change.
+- **Indore:** nothing. **Delhi 1997 wards:** only the SEC Delhi PDFs and today's ward maps; nothing new.
+- **Bangalore:** Wikipedia has the 100 old BMP wards (2001 population, assembly seat, zone) and OpenCity has a constituency-to-ward table for 198 and 243 wards, but no table linking old BMP ward numbers to 198-ward numbers, and no old-ward polygons (a datameet thread confirms none is published). The assembly seat alone cannot split a seat's wards. Still blocked.
+- What would unblock: request the files from the corporations or state election commissions (not online), or trace the ward maps in the 2007 and 2008 orders by hand.
+
 ## B. Found but not suitable
 
 - **DataMeet Bangalore `BBMP.geojson`**: 243 wards (the 2022 scheme), CC BY 4.0 per the project page. The 2008 order uses the 198-ward scheme, so it does not fit. The 198-ward map (2015) is on OpenCity (licence not shown on the page we saw).

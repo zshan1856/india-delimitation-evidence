@@ -10,6 +10,7 @@ python3 core/grid_crosscheck.py                                   # seat estimat
 python3 core/build_pc_estimates.py data/pc_2008/pc_estimates_2008.csv   # Lok Sabha seats from Table B of the 2008 order
 python3 core/run_before_2008.py                                  # 2011 people on the pre-2008 seats (numbers only); needs inputs/old_ac
 python3 core/compare_before_after.py                              # before and after 2008: seat sizes, group concentration, area lineage
+python3 core/null_model_2008.py 40                                # equal-size random seats for the before/after comparison
 python3 core/electors_test.py                                     # people against registered electors (needs data/electors, committed)
 python3 core/truth_units.py                                       # share estimates against sums of whole Census units listed by the order
 python3 core/calibrate_ranges.py                                  # working error ranges into states/*/config.json, docs/RANGES_summary.csv
