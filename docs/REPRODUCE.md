@@ -35,7 +35,8 @@ Other outlines, patches and order text that the pipeline needs are in `data/outl
 6. `electors_test.py`, `truth_units.py`, `calibrate_ranges.py`: the error tests and the working ranges written into `states/*/config.json` (docs/RANGES.md).
 7. `build_indicators.py`: size, shape, neighbour, district, reservation and group indicators.
 8. `build_site_data.py`, `add_pcs_to_site.py`, `add_indicators_to_site.py`, `add_electors_to_site.py`, `add_before_after_to_site.py`: the explorer's data.
-9. `check_outputs.py`: scripts compile, no workspace paths, state files and site data complete, credit files clean (also runs in CI, which has no inputs).
+9. `test_new_map_tool.py`: the new-map tool (docs/NEW_MAP_TOOL.md) must reproduce the published Bihar before/after row.
+10. `check_outputs.py`: scripts compile, no workspace paths, state files and site data complete, credit files clean (also runs in CI, which has no inputs).
 
 ## Not part of the one-command rebuild
 

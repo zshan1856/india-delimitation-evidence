@@ -20,6 +20,7 @@ python3 core/add_pcs_to_site.py
 python3 core/add_indicators_to_site.py
 python3 core/add_electors_to_site.py
 python3 core/add_before_after_to_site.py
+python3 core/test_new_map_tool.py                                # the new-map tool must reproduce the published Bihar before/after row
 python3 core/check_outputs.py
 if [ "${1:-}" = "--check" ]; then
   if [ -n "$(git status --porcelain states data site docs)" ]; then echo "REBUILD DIFFERS from the committed files:"; git status --short states data site docs | head -30; exit 1; fi
