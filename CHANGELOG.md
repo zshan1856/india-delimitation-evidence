@@ -3,6 +3,8 @@
 Releases are tagged by hand by the maintainer. Dates are 2026.
 
 ## Unreleased
+- Fix: Punjab, Haryana, Delhi and Puducherry did not load (their data files held NaN, invalid JSON, for states with no ST population); the loader also now ignores a slow earlier state load. `check_outputs.py` rejects NaN in site data.
+- "Find a seat" moved up beside the other selectors.
 - Map zoom and pan: + / - / Reset buttons, mouse wheel, drag, pinch on phones.
 
 ## v0.1.0 (25 Dec)

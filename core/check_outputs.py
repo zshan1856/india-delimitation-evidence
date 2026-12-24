@@ -28,7 +28,8 @@ for cf in sorted(glob.glob('states/*/config.json')):
     if not os.path.exists(sj): fail(f'{sj} missing')
     else:
         try:
-            s=json.load(open(sj))
+            def _bad(x): raise ValueError('NaN/Infinity is not valid JSON: '+x)
+            s=json.load(open(sj),parse_constant=_bad)
             if len(s['seats'])<1 or 'ind' not in s: fail(f'{sj}: no seats or no indicators')
         except Exception as e: fail(f'{sj} does not parse')
 for f in ('CITATION.cff','CREDITS.md','LICENSE','DATA_LICENSE.md'):

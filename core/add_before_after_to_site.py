@@ -14,7 +14,7 @@ for p in sorted(glob.glob('site/data/[0-9][0-9].json')):
         r=S[code]; keep={k:(float(v) if v not in('',None) else None) for k,v in r.items() if k not in('state','code')}
         d['ba']=dict(name=r['state'],combined=('+' in r['code']),**keep)
         if code in NM:   # equal-size comparison (core/null_model_2008.py): old, new, mean and 5-95% range of 40 random equal-size compact maps (kept inside districts), per group
-            n=NM[code]; d['ba']['nm']={g:[float(n[g+'_old']),float(n[g+'_new']),float(n[g+'_nullB_mean']),float(n[g+'_nullB_p5']),float(n[g+'_nullB_p95'])] for g in('muslim','hindu','christian','sc','st') if n.get(g+'_old') not in('',None)}; d['ba']['nm_cv']=[float(n['cv_old']),float(n['cv_new']),float(n['cv_null_B'])]
+            n=NM[code]; d['ba']['nm']={g:[float(n[g+'_old']),float(n[g+'_new']),float(n[g+'_nullB_mean']),float(n[g+'_nullB_p5']),float(n[g+'_nullB_p95'])] for g in('muslim','hindu','christian','sc','st') if n.get(g+'_old') not in('',None) and n.get(g+'_old')!='nan' and float(n[g+'_old'])==float(n[g+'_old'])}; d['ba']['nm_cv']=[float(n['cv_old']),float(n['cv_new']),float(n['cv_null_B'])]
     f=f'states/{code}/before_after_2008.csv'
     if os.path.exists(f):
         B={int(x['seat']):x for x in csv.DictReader(open(f))}

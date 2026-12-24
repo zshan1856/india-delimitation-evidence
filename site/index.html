@@ -62,6 +62,7 @@ a{color:var(--accent)}
 <option value="indent">Signal: shape indentation (100 minus hull fill, %)</option>
 <option value="nsig">Signal: number of signals on the seat</option>
 </select></label>
+<label>Find a seat<select id="seatpick"></select></label>
 </div>
 </header>
 <main>
@@ -72,7 +73,7 @@ a{color:var(--accent)}
 <div class="note" id="bordernote" style="display:none;border:1px solid #b45309;padding:8px;margin:6px 0"></div>
 <div class="panel" id="panel"><p class="note">Pick a state, then click a seat on the map or choose one below.</p></div>
 </div>
-<p><label>Find a seat<select id="seatpick"></select></label></p>
+
 </main>
 <footer>
 <p><a href="about.html">How to read this page, what it cannot tell you, credits and corrections</a>. Seat outlines are redrawn from open data and are not an official map; do not use them to show India's borders.</p>
@@ -235,8 +236,12 @@ function pick(n){
   h+='<p class="note">The range is the estimate plus or minus the error that 90% of tested seats stayed within (percentage points), for '+(RG.urb?'urban seats (30% or more urban)':'rural seats')+', cut off at 0 and 100. '+(RG.urb?'Urban Scheduled Caste shares are far less certain than rural ones (a city-wide rate is used inside cities: Chennai test, p90 12 points), and religion inside a city cannot be tested because no ward-level religion exists. ':'')+(un?'<b>Parts of this state\'s range are untested</b> and keep an older, wider working value. ':'')+'It is a measured typical error, not a confidence interval, and it holds for seats well inside their units: seats that cut through a sub-district or town can be worse'+(D.stress&&D.stress.sc!==null?'. If the outlines are 5 km off, the shares move by up to '+[D.stress.rel!=null?D.stress.rel+' points (religion)':null,D.stress.sc+' (SC)',D.stress.st+' (ST)'].filter(Boolean).join(', ')+' in 9 seats out of 10 (stress test, not an error)':'')+'. A difference smaller than the range says nothing. Method and numbers: docs/RANGES.md.</p>';
   $('panel').innerHTML=h;
 }
+let loadTok=0;
 async function load(code){
-  D=await (await fetch('data/'+code+'.json')).json(); sel=null; selpc=null;
+  const tok=++loadTok; let DD;
+  try{DD=await (await fetch('data/'+code+'.json')).json()}catch(e){if(tok===loadTok)$('panel').innerHTML='<p class="note">Could not load this state\'s data. Please reload the page.</p>';return}
+  if(tok!==loadTok)return;
+  D=DD; sel=null; selpc=null;
   {const bn=$('bordernote'),B={'01':'Jammu and Kashmir','12':'Arunachal Pradesh'};if(B[D.code]){bn.style.display='block';bn.textContent='Caution about borders: the outlines on this page are redrawn from open data and are only a rough guide to where seats lie. They are not an official map. Their depiction of the external boundary of India in and around '+B[D.code]+' has not been checked against the official depiction of India by the Survey of India, and should not be used as one.'}else bn.style.display='none'}
   const pp=$('pcpick'); pp.innerHTML=(D.pcs&&D.pcs.length)?'<option value="">Choose a Lok Sabha seat…</option>'+D.pcs.map(c=>'<option value="'+c.pc+'">'+c.pc+' '+c.name+(c.res?' ('+c.res+')':'')+'</option>').join(''):'<option value="">Not available for this state</option>'; pp.disabled=!(D.pcs&&D.pcs.length); pp.onchange=()=>{if(pp.value)pickPC(+pp.value)};
   const relOpts=['muslim','hindu','christian'];
