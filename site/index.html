@@ -22,6 +22,8 @@ svg{width:100%;height:auto;max-height:70vh;display:block}
 svg path{stroke:#fff;stroke-width:var(--sw,.01);stroke-linejoin:round;cursor:pointer}
 svg path:hover,svg path.sel{stroke:#111;stroke-width:var(--sws,.03)}
 svg path.dim{opacity:.18}
+svg path.inpc{stroke:#111;stroke-width:var(--sws,.03)}
+button.link{font:inherit;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
 svg path:focus{outline:none}
 .legend{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin-top:6px}
 .bar{height:10px;flex:1;border-radius:3px;background:linear-gradient(90deg,#eef3f8,#1d4e89)}
@@ -44,6 +46,7 @@ a{color:var(--accent)}
 <div class="banner"><b>Unreviewed draft.</b> These are estimates, not official counts, and no one outside the project has checked them yet. Every figure carries an error range. Corrections are welcome in the repository's issues. Non-commercial use only.</div>
 <div class="controls">
 <label>State<select id="state"></select></label>
+<label>Lok Sabha seat<select id="pcpick"></select></label>
 <label>Show on map<select id="ind">
 <option value="muslim">Muslim share of people (%)</option>
 <option value="hindu">Hindu share of people (%)</option>
@@ -67,12 +70,12 @@ a{color:var(--accent)}
 <footer>
 <p><b>How these numbers are made.</b> The Census 2011 counts people by village and town. Each village is placed on the seat outlines by area overlap, and takes its sub-district's religion and mother-tongue mix; towns take their own language counts. Scheduled Caste and Scheduled Tribe counts are the Census's own, village by village. The ranges come from tests described in each state's folder in the repository: they are working placeholders, not statistical confidence intervals. These are 2011 people on the current seat outlines, not the counts the Delimitation Commission used.</p>
 <p><b>Sources.</b> Census of India 2011 (Office of the Registrar General and Census Commissioner); village outlines from SHRUG (Development Data Lab); seat outlines from DataMeet (built from Election Commission of India data). Full credits and licences are in the repository: <a href="https://github.com/zshan1856/india-delimitation-evidence">github.com/zshan1856/india-delimitation-evidence</a>. Code under PolyForm Noncommercial 1.0.0; data tables CC BY-NC-SA 4.0.</p>
-<p>The Assam pilot, with its own method and tests, is at <a href="https://zshan1856.github.io/assam-delimitation-evidence/">the Assam explorer</a>.</p>
+<p>Lok Sabha seats are the 2008 order's (Table B), as sums of the assembly-seat estimates; J&amp;K, Assam and the union territories are not included yet. The Assam pilot, with its own method and tests, is at <a href="https://zshan1856.github.io/assam-delimitation-evidence/">the Assam explorer</a>.</p>
 </footer>
 <script>
 const $=id=>document.getElementById(id);
 const IND={muslim:'Muslim share',hindu:'Hindu share',christian:'Christian share',sc:'Scheduled Caste share',st:'Scheduled Tribe share',urban:'Urban share',people:'People'};
-let D=null,sel=null;
+let D=null,sel=null,selpc=null;
 const fmt=n=>n.toLocaleString('en-IN');
 function color(t){const a=[238,243,248],b=[29,78,137];return 'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*t)).join(',')+')'}
 function getv(s,k){return s[k]}
@@ -92,15 +95,37 @@ function draw(){
     svg.appendChild(p);
   });
   $('mapnote').textContent=D.seats.some(s=>s.covers)?'Grey shapes cannot be shown as single seats: the outline file has no separate outlines for the city seats inside them.':'';
-  if(sel!==null) mark();
+  if(sel!==null||selpc!==null) mark();
 }
 function scaleStroke(){const svg=$('map'),k=D.viewBox[2]/(svg.clientWidth||600);svg.style.setProperty('--sw',(0.7*k).toFixed(5));svg.style.setProperty('--sws',(2*k).toFixed(5))}
 window.addEventListener('resize',()=>{if(D)scaleStroke()});
-function mark(){document.querySelectorAll('#map path').forEach(p=>p.classList.toggle('sel',+p.dataset.n===sel))}
+function mark(){
+  const P=selpc===null?null:(D.pcs||[]).find(x=>x.pc===selpc);
+  document.querySelectorAll('#map path').forEach(p=>{const n=+p.dataset.n;p.classList.toggle('sel',n===sel);p.classList.toggle('dim',!!P&&!P.seats.includes(n));p.classList.toggle('inpc',!!P&&P.seats.includes(n))});
+}
+function pcOf(n){return (D.pcs||[]).find(x=>x.seats.includes(n))}
+function pcLine(n){const c=pcOf(n);return c?'<p class="note">Lok Sabha seat: <button class="link" onclick="pickPC('+c.pc+')">'+c.name+(c.res?' ('+c.res+')':'')+'</button></p>':''}
+function pickPC(k){
+  selpc=k; sel=null; $('pcpick').value=k; $('seatpick').value=''; mark();
+  const c=D.pcs.find(x=>x.pc===k), rr=D.range_religion, rs=D.range_sc_st;
+  let h='<h2>'+c.name+'<span class="chip">Lok Sabha seat '+c.pc+'</span>'+(c.res?'<span class="chip">reserved '+c.res+'</span>':'')+'</h2>';
+  h+='<p class="note">The 2008 order puts '+c.seats.length+' assembly seats in this Lok Sabha seat; they are outlined on the map. Its figures are the sums of those seats\' estimates (2011 Census people on the 2008 outlines).</p>';
+  const avg=D.pcs.reduce((a,x)=>a+x.people,0)/D.pcs.length;
+  h+='<p class="note">2011 Census people placed: about '+fmt(c.people)+' (state average per Lok Sabha seat: '+fmt(Math.round(avg))+')</p>';
+  if(c.flags) h+='<p class="warn"><b>Limit:</b> '+c.flags+'.</p>';
+  if(c.relcov!==null&&c.relcov<100) h+='<p class="warn">Religion shares cover only '+c.relcov+'% of this seat\'s people (the rest are in seats without a religion table).</p>';
+  h+='<table><tr><th>Group</th><th class="num">This seat</th><th class="num">Plausible range</th><th class="num">State</th></tr>';
+  const row=(lab,k,r)=>{if(c[k]===null||(!D.has_rel&&['hindu','muslim','christian','other'].includes(k)))return '';const v=c[k],lo=Math.max(0,v-r),hi=Math.min(100,v+r);return '<tr><td>'+lab+'</td><td class="num">'+v.toFixed(1)+'%</td><td class="num">'+Math.round(lo)+' to '+Math.round(hi)+'%</td><td class="num">'+D.ref[k]+'%</td></tr>'};
+  h+=row('Hindu','hindu',rr)+row('Muslim','muslim',rr)+row('Christian','christian',rr)+row('Other religions','other',rr)+row('Scheduled Caste','sc',rs)+row('Scheduled Tribe','st',rs)+row('Urban people','urban',rs)+'</table>';
+  h+='<p class="note">Assembly seats: '+c.seats.map(n=>{const s=D.seats.find(x=>x.n===n);return s?'<button class="link" onclick="pick('+n+')">'+n+' '+s.name+'</button>':(D.wseats||[]).some(x=>x.n===n)?'<button class="link" onclick="pickW('+n+')">'+n+' '+D.wseats.find(x=>x.n===n).name+'</button>':n}).join(', ')+'</p>';
+  h+='<p class="note">The range is the state\'s working range for assembly seats, used here unchanged: errors of the seats partly cancel in a sum, but this has not been tested. It is a placeholder, not a confidence interval.</p>';
+  $('panel').innerHTML=h;
+}
 function pickW(n){
-  sel=null; mark(); $('seatpick').value='w'+n;
+  sel=null; selpc=null; $('pcpick').value=''; mark(); $('seatpick').value='w'+n;
   const s=D.wseats.find(x=>x.n===n);
   let h='<h2>'+s.name+'<span class="chip">seat '+s.n+'</span>'+(s.res?'<span class="chip">reserved '+s.res+'</span>':'')+'<span class="chip">built from wards</span></h2>';
+  h+=pcLine(n);
   h+='<p class="note">This seat has no shape on the map. Its counts are the 2011 Census counts of '+s.city+' municipal wards '+s.wards.split(' ').join(', ')+', the wards the 2008 order lists for it (matched by ward number, not by boundary).</p>';
   const avg=D.seats.reduce((a,x)=>a+x.people,0)/D.seats.length;
   h+='<p class="note">2011 Census people in those wards: '+fmt(s.people)+' (state average per seat: '+fmt(Math.round(avg))+')</p>';
@@ -110,9 +135,10 @@ function pickW(n){
   $('panel').innerHTML=h;
 }
 function pick(n){
-  sel=n; mark(); $('seatpick').value=n;
+  sel=n; selpc=null; $('pcpick').value=''; mark(); $('seatpick').value=n;
   const s=D.seats.find(x=>x.n===n), rr=D.range_religion, rs=D.range_sc_st;
   let h='<h2>'+s.name+'<span class="chip">seat '+s.n+'</span>'+(s.res?'<span class="chip">reserved '+s.res+'</span>':'')+'</h2>';
+  h+=pcLine(n);
   if(s.covers){
     h+='<div class="warn">The seat outlines in our source file do not separate the city seats '+s.covers+'. This shape is only part of that group, so its numbers are <b>not</b> a figure for this single seat. Leave it out of any comparison.</div>';
   }
@@ -133,11 +159,12 @@ function pick(n){
   $('panel').innerHTML=h;
 }
 async function load(code){
-  D=await (await fetch('data/'+code+'.json')).json(); sel=null;
+  D=await (await fetch('data/'+code+'.json')).json(); sel=null; selpc=null;
+  const pp=$('pcpick'); pp.innerHTML=(D.pcs&&D.pcs.length)?'<option value="">Choose a Lok Sabha seat…</option>'+D.pcs.map(c=>'<option value="'+c.pc+'">'+c.pc+' '+c.name+(c.res?' ('+c.res+')':'')+'</option>').join(''):'<option value="">Not available for this state</option>'; pp.disabled=!(D.pcs&&D.pcs.length); pp.onchange=()=>{if(pp.value)pickPC(+pp.value)};
   const relOpts=['muslim','hindu','christian'];
   [...$('ind').options].forEach(o=>{o.hidden=o.disabled=(!D.has_rel&&relOpts.includes(o.value))});
   if(!D.has_rel&&relOpts.includes($('ind').value))$('ind').value='sc';
-  $('panel').innerHTML='<p class="note">'+D.name+': '+D.seats.length+' of '+D.seats_expected+' seats shown.'+(D.note?' '+D.note:'')+' Click a seat on the map.'+((D.wseats&&D.wseats.length)?' '+D.wseats.length+' more city seats are built from ward tables: choose them in the list.':'')+'</p>';
+  $('panel').innerHTML='<p class="note">'+D.name+': '+D.seats.length+' of '+D.seats_expected+' seats shown.'+(D.note?' '+D.note:'')+' Click a seat on the map'+((D.pcs&&D.pcs.length)?', or choose a Lok Sabha seat':'')+'.'+((D.wseats&&D.wseats.length)?' '+D.wseats.length+' more city seats are built from ward tables: choose them in the list.':'')+'</p>';
   const sp=$('seatpick'); sp.innerHTML='<option value="">Choose a seat…</option>'+D.seats.map(s=>'<option value="'+s.n+'">'+s.n+' '+s.name+'</option>').join('')+((D.wseats&&D.wseats.length)?'<optgroup label="City seats built from Census wards (no map shape)">'+D.wseats.map(s=>'<option value="w'+s.n+'">'+s.n+' '+s.name+'</option>').join('')+'</optgroup>':'');
   sp.onchange=()=>{if(!sp.value)return; if(sp.value[0]==='w')pickW(+sp.value.slice(1)); else pick(+sp.value)};
   draw();
