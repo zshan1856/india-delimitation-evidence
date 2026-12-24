@@ -203,3 +203,7 @@ Findings:
 | Manipur | 60 | 164 | 23.2% |
 
 Nagaland seats 1-42 are now covered (earlier only 43-60). Arunachal and Manipur score low: many seats list towns, wards or circles, and the Manipur outline may follow different seat boundaries from this text (seat 60: 85 names, none inside). Not yet explained; treat as unresolved, not as evidence of a boundary error. Files: `states/12|13|14/order_villages_2008text.txt`, `village_name_check_orderpdf.csv`.
+
+### Manipur follow-up (24 Dec)
+
+The low Manipur score was partly a text-cutting fault: seat 60's table text runs on into the order's Appendix, and many hill seats list their villages only there ("villages in X sub-division included in NN constituency"). `core/build_manipur_appendix_villages.py` cuts seat 60 off at the Appendix and gives each appendix block's villages to the seat it names. Result: 306 names matched, 39.9% inside the listed seat (before: 23.2%). Still low. Seat-by-seat, hill villages in seats 30-34 land in seats 35-36 and valley names often land in a neighbouring seat, so the order's village lists and the DataMeet Manipur outline disagree, or the many repeated village names are matched to the wrong place. Unresolved; no outline change is made on this evidence.

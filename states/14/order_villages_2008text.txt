@@ -3,10 +3,10 @@
 3|Khurai    Konsam Leikai;Khurai Sajor Leikai;Khurai Thongam Leikai;Chingangbam Leikai;Waiton;Heikak Pourabi;Keibi Heikak Mapan;Keibi Khullen Sawombung;Khetri Bangun;Wakha;Top Dusara;Top Dusara;Khaidem Leikai villsges;Imphal East
 4|Khetrigao     Khetri Bangun;Wakha;Top Dusara;Top Dusara;Khaidem Leikai;Imphal East
 5|Kiyamgei;Kiyamgei;Lilong Hao;Imphal East
-6|Kiyamgei;Kiyamgei;Lilong Hao;Thiyam Konjin;Imphal East;Manipur Central;Lilong Kabui;Phunal Maring;Keirao Chingdong;Leiphrok Maring;Lemba Khul;Waithou Chiru;Saman Tangkhul;Poirou Tangkhul;Kaprang;Manipur North
+6|Kiyamgei;Kiyamgei;Lilong Hao;Thiyam Konjin;Imphal East;Manipur Central;Lilong Kabui;Phunal Maring;Keirao Chingdong;Leiphrok Maring;Lemba Khul;Waithou Chiru;Saman Tangkhul;Poirou Tangkhul;Kaprang;Manipur North;Keirao;Phunal Maring;Lemba Khul;Keirao Chingdong;Waithou Chiru;Lephrok Maring;SamanTangkhul;Sandangsemba Maring;Poirou Tangkhul;Karpur Sungba  Kabui;Kaprang;Khullen
 7|Imphal East
-8|Imphal East;Manipur Central;Tombihangbuk   Heinoupokpi;Thayong;Ayokpa Kabu;Nungkot Kom;Nungkot Khuman;Nongmaiching;Nongmaipal;Nongmaiching-khong;Khalong Chingtek;Luwang Pukhri;Uran Chiru;Sadar Hills East;Manipur North
-9|Imphal municipality;Manipur Central;Tharon;Langol Tarun;Sadar Hills West;Manipur North
+8|Imphal East;Manipur Central;Tombihangbuk   Heinoupokpi;Thayong;Ayokpa Kabu;Nungkot Kom;Nungkot Khuman;Nongmaiching;Nongmaipal;Nongmaiching-khong;Khalong Chingtek;Luwang Pukhri;Uran Chiru;Sadar Hills East;Manipur North;Lamlai;Tombihangbuk;Nongmaiching;Heinoupokpi;Nongmaipal;Thayong;Nongmaiching Khong;Ayokpa Kabui;Khalong Chingtek;Nungkot Kom;Luwang Pukhri;Nungkot Khuman;Uran Chiru
+9|Imphal municipality;Manipur Central;Tharon;Langol Tarun;Sadar Hills West;Manipur North;Thangmoiband;Tharon;Langol Tarun
 10|Imphal municipality;Iroisemba;Imphal;Imphal West
 11|Imphal municipality
 12|Imphal municipality
@@ -17,20 +17,20 @@
 17|Senjam Khunou;Loitang Khunou;Koutruk;Lairensajik;Fhumlou;Kadangpal;Kangchup;Khalairen Kabi;Sanjenbam;-Pheiyeng;Polangsoi;Kangdabi;Atong Khuman;Haorang Koireng;Imphal      I;Imphal West
 18|Naharup      VI;Yarou Bamdier;Imphal      II   II;Imphal West
 19|Parts II;III;Imphal      I;Imphal West sub- division
-20|III;Imphal      II;Chajing   II;Karam;Chajing   I;Haoreibi;Ahalup      II;Imphal West;Manipur Central;Langthabal Chingthak;Langthabal Chingkha;Langthabal Khoubam;Sadar Hills East;Manipur North
+20|III;Imphal      II;Chajing   II;Karam;Chajing   I;Haoreibi;Ahalup      II;Imphal West;Manipur Central;Langthabal Chingthak;Langthabal Chingkha;Langthabal Khoubam;Sadar Hills East;Manipur North;Langthabal;Langthabal Chingthak;Langthabal Khoubum;Langthabal Chingkha
 21|Imphal      II;Imphal      II Pakhanglakpa;Imphal West sub- division
 22|Karam;Chajing   I;Haoreibi;Ahalup      I;Imphal West
 23|Imphal Ahalup      VI;Imphal West
-24|Sadu Koireng;Namoikhul;Leimaram;Bishenpur sub- division;Manipur Central;Phoijing Tongba;Maibam Lokpaching;Manipur North
-25|Sadu Koireng;Namoikhul;Leimaram;Bishenpur;Manipur Central;Chingkha Oinam Kabui;Sadar Hills West;Manipur North
+24|Sadu Koireng;Namoikhul;Leimaram;Bishenpur sub- division;Manipur Central;Phoijing Tongba;Maibam Lokpaching;Manipur North;Nambol;Phoijing Tongba;Maibam Lokpaching
+25|Sadu Koireng;Namoikhul;Leimaram;Bishenpur;Manipur Central;Chingkha Oinam Kabui;Sadar Hills West;Manipur North;Oinam;Chingkha Oinam Kabui;TABLE - B;Inner Manipur;Khundrakpam;Heingang;Khurai;Khetrigao;Thongju;Keirao;Andro;Lamlai;Thangmeiband;Uripok;Sagolband;Keisamthong;Singjamei;Yaiskul;Wangkhei;Sekmai  SC;Lamsang;Konthoujam;Patsoi;Langthabal;Naoriya;Pakhanglakpa;Wangoi;Mayang Imphal;Nambol;Oinam;Bishenpur;Moirang;Thanga;Kumbi;Lilong;Thoubal and;Wangkhem;Outer Manipur  ST;Heirok;Wanging Tentha;Khangabok;Wabgai;Kakch ng;Hiyanglam;Sugnoo;Jiribam;i Chandel  ST;Tengnoupal  ST;Phungyar  ST;Ukhrul  ST;Chingai  ST;Saikul  ST;Karong  ST;Mao  ST;Tadubi  ST;Kangpokpi;Saitu  ST;Tamei;Tamenglong  ST;Nungba  ST;Tipaimukh  ST;Thanlon  ST;Henglep  ST;Churachandpur  ST;Saikot  ST  and;Singhat;division on the;st day of August;Constitueucies Order;for the State of Manipur
 26|Bishenpur
 27|Torbung;-Saiton    Moirang   I;-Khoiru Oksongbung;Thamnapokpi;Bishenpur
 28|Moirang   I;Khoiru Oksongbung;Thamnapokpi;Kha Thinungei;Bishenpur sub- division
 29|Kha Thinungei;Torbung;Saiton;Bishenpur
-30|Leisangthem;-Thoudam;Irong Thokchom;Irong Chesaba;Thoubal;Manipur Central;Chingkham Kabui;Sadar Hills East;Manipur North
+30|Leisangthem;-Thoudam;Irong Thokchom;Irong Chesaba;Thoubal;Manipur Central;Chingkham Kabui;Sadar Hills East;Manipur North;Lilong;Chingkham Kabui
 31|Thoubal   Leisangthem;Thoudam;Irongthokchom;Yaithibi;Haokha;Haokha Mamang;Kiyamsiphai;Kairembi;Thoubal
-32|Yaithibi;Haokha;Haokha Mamang;Kiyam Siphai;Kairembi;Pechi;Ukhongsang;Lourembam;Langmeithet;Thokchom;Bengi;--Bamon Leikai;Kekru;Khoirom;Thoubal;Manipur Central;Chaobok Kabui;Lisamlok;Sadar Hills East;Manipur North
-33|Bamon Leikai;Kekru;Khoirom;Pechi;Ukhongsang;Lourembam    Langmeithet;Thokchom;Bengi;Chingdompok;Purna Heituppokpi;Wangjing;Kairembikhok Kangdabi;Thoubal;Manipur Central;Saram Tangkhul;-A Kwarok Maring;Sadar Hills East;Manipur North
+32|Yaithibi;Haokha;Haokha Mamang;Kiyam Siphai;Kairembi;Pechi;Ukhongsang;Lourembam;Langmeithet;Thokchom;Bengi;--Bamon Leikai;Kekru;Khoirom;Thoubal;Manipur Central;Chaobok Kabui;Lisamlok;Sadar Hills East;Manipur North;Wangkhent;Chaobok Kabui;Lisamlok
+33|Bamon Leikai;Kekru;Khoirom;Pechi;Ukhongsang;Lourembam    Langmeithet;Thokchom;Bengi;Chingdompok;Purna Heituppokpi;Wangjing;Kairembikhok Kangdabi;Thoubal;Manipur Central;Saram Tangkhul;-A Kwarok Maring;Sadar Hills East;Manipur North;Heirok;Saram Tangkhul;Kwarok Maring
 34|Tentha;Chingdompok;Purna Heituppokpi;Wangjing;Kairam-bikhok- Kangdabi;Thoubal
 35|Thoubal
 36|Hiyanglam   I;Hiyanglam   II;Kakching Wairi   I;Kakching Khullen   I;-Laphupat;Irong Chesaba;Thoubal
@@ -42,18 +42,18 @@
 42|Tengnoupal;Phunal Sambum;Khudei Khunou;Unapal;Litan;Purum Tampak;Liwachangning;Komlathabi;Penaching;Puram Chumbang
 43|Ukhrul South;Phungyar Phaisat;Kamjong   sub- divisions
 44|item;Appendix
-45|Ukhrul North;item
+45|Ukhrul North;item;Chingai ST;Huime;Somdal Kasom;Kachai;Phadang;Thikhor;Tolloi;Shimphungram;Tolloi Phungton;Nagmrei;Huining;Phumtha;Ngaimu;Maichon;Tuinem;Tora;Sirarkhong;Champhung;Tungou;Somdal Christian;Tungou Nagalungtang;MANIPUR NORTH DISTRICT
 46|items;Appendix
-47|item;Appendix;item;Appendix
-48|Mao-Maram   as are specified;item;Appendix
-49|Mao-Maram          specified;items;Appendix;item;Appendix
-50|item;Appendix
+47|item;Appendix;item;Appendix;Karong;Phaikon;Jhang Karong;Aisen Khuman;Gallam;Songbem;Somphung;Thangj am  Khullen;Denglian;Thingpha Yangmol;Yangnoi;Karong;Phuba;Purul Akutpa;Phuba Chozafi;Purul Atongba;Phuba Thapham;Rosofri;Maiba;Sirong;Koide;Kodom;Kapofi;Lakhamei;Phaibung Khyllen;Leishangphung;Phaibung Khunou;Changsan;Bataisi;Khamsom;Thingba Khunou;Khamsom Makha;Halwa;Ngatan;Thingba Khullen;Sorbung;Rafri;Karong;Oinam;Selsi;Khongdai;Khabung;Khongdai Somphung;Kathikho;Khongdai Khuman;Khailungdi Senapathi;Thiwa;Sadim Pukhri;Songdo;Khongnem;Ngawar Tangkhul;Khongnem Phoibi;Ngawar Kuki Chalbang;Ngamju Changsang;Ngamju Christian Chingjapao;Tinsong Changsang Solat;Tinsong Khunou;Ngari Khunou;Washangphung;Ngari Khullen
+48|Mao-Maram   as are specified;item;Appendix;Mao;Puddunamei;Tungam Khullen;Punanamei;Tabumei;Rubunamei;Tungam Khurou;Chawainu;Efei;Kalinamei;Makufir;Songsong;Tungjoy;Makhel Khullen;Liyai;Makhel Keibi;Liyai Khunou;Makhel Sajouba;Kataphumei;Saranamei;Laii;Kharakho;Chingmei Khullen;Chingmei Khunou
+49|Mao-Maram          specified;items;Appendix;item;Appendix;Tadubi;Laikot;Thonglang Akutpa;Phailenkot;Thonglang Atongba;Songtun;Tuyang Waichong;Taphou kuki;Gelnal;Changoubung North;Kotlen;Changoubung South;Songuang Pakang;Lungphou;Selsi;Maohing;Chalwa;Turibari;Gelbung
+50|item;Appendix;Kangpokpi;Tumayon Khunou;Daili;Kangpokpi;Kalapahar Upper;Irang  Part I;Kalapahar Lower;Makui Khunou;Tumnoupokpi;Makui Khullen;Keithelmanbi M C;Laloi;Tuyang  Part-I;Makui Mayankhang;Tuyang  Part-II;Makui Chaljang;Sajal;Irang  Part II;Chanmari;Tapon;Bolsang;Haipi;Tokpa;Thunamba
 51|items
 52|Tamenglong North;Tamenglong West
 53|Tamenglong
 55|Tipaimukh          specified;item;Appendix
 56|Thanlon;Tipaimukh   as are specified;item;Appendix
-57|Henglep;item;Appendix
-58|Churachandpur;item;Appendix
+57|Henglep;item;Appendix;Henglep;Ngarian;Molsang;Bishenpur Kabui;Bijang;Chothe Sanareng;Thongjao Uyungmakhong;Chehjang;Gelmol Khunou;Thengjang;Laika Muolsao;Louchulbung;Molngat  Machet;Chaiba;Tharoilok;Aimol;Geljang;Keirap Khunthak;Pholjang;Keirap Khunkha;Phoisenbung;Thum Khonglok;Thoukaithang Songdo;Keirup Khullen Haotak;Phoisenphai;Laimanai Kabui;Ukha Tampak;Laimanai Khongjai;Kangvai;Yaingang Khuman;Molhoi;Langjing Manbi;Khongkho Tampak K;Khoirentak Khunou Kotlien;Khoirentak Khuman;Yongmakot;Khousabung;Matijang;Bunglon;Pengjang;Phung Chongjang;Torbung;Kangathei;S  Kotlien;Sempangyal;Gothol;Uyungmakhong;Kangoi Paolen;Bijang Tampak;Khupkhosat;Thongkhopao
+58|Churachandpur;item;Appendix;Chura chandpur;Tolnom;Hongkot;Tangmual;Ponpi;Phaihel;Molkon;Lingsiphai;Pearsonmun;Bisanmol;Takvom;Mata;Salva Hlanbung;Bollen;Saplamtang;Matamoltam;Langlakhot;Geljang Hlangbung;Bungmuol;Churachandpur Hill;Ngathel;Town  outside Notified;Kawnpui;Area;Thingkangphai;Churachandpur old mission;Lanva;compound;Songsibok;Songpi;Lamzang;Bualkot
 59|items;Appendix
-60|Singhat;item;Ukhrul Central   included;Sadar Hills East   included;Sadar Hills East   included;Sadar Hills East   included;Sadar Hills East   included;Lilong       Chingkham Kabui;Sadar Hills East   included;Sadar Hills East   included;Mao Maram   included;Mao-Maram   included;Sadar Hills West   included;Sadar Hills West   included;Sadar Hills West   included;Sadar Hills West   included;Tipaimukh   included;Churachandpur   included;Churachandpur   included;Churachandpur   included;Sadar Hills East   included;Sadar Hills West   included;Heingang;Khurai;Khetrigao;Thongju;Keirao;Andro;Lamlai;Thangmeiband;Uripok;Sagolband;Keisamthong;Singjamei;Yaiskul;Wangkhei;Sekmai;Lamsang;Konthoujam;Patsoi;Langthabal;Naoriya Pakhanglakpa;Wangoi;Mayang Imphal;Nambol;Oinam;Bishenpur;Moirang;Thanga;Kumbi;Lilong;Thoubal;Wanging Tentha;Khangabok;Wabgai;Kakch ng;Hiyanglam;Sugnoo;Jiribam;i Chandel;Tengnoupal;Phungyar      Ukhrul;Chingai;Saikul;Karong;Mao;Tadubi;-Kangpokpi;Saitu;Tamei;Tamenglong;Nungba;Tipaimukh;Thanlon;Henglep;Churachandpur;Saikot;this   to a;August;above Order for   State;Delimitation;Parliamentay;Assembly Constitueucies Order;for   State;Manipur
+60|Singhat;item;Ukhrul Central   included;Sadar Hills East   included;Sadar Hills East   included;Sadar Hills East   included;Singha;Mualbem;Tuitum  Zoukhup;Tuibul Tuibulhang;Sangaikot;Tuitengphai;Mongbung;Dumsaomual;Khonom;Tuikham Daijang;Lunggil;Thenmual;Pantha;Tuinou Mauden;Makhau;Songpek;Makhaubungmol;Songpek Khunou;Dongjang;B  Kaljang;Hengken;G  Khonom;Lamlai;Salva;Molvom;Monglen;Kwan;Tuningkhal;Gangpimol;Salem;Saibok;Loikon;Songgol;Hongbung;Old Khoukol;New Khaukol;Singheu;Khoinoi;Hita Khunou;Bijang;Tuitum Khongkhai;Kotlien Tampak;Khuang Khaijang
