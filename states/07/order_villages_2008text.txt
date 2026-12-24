@@ -1,0 +1,35 @@
+1|DMC-;Bankner;Ghoga;Sanoth;Lam Pur;Mamoor Pur;Singhola;Tikri Khurd;Kureni;Ali Pur;Singhu;Hamid Pur;Taj Pur Kalan;Akbar Pur Majra;Palla;Qullak Pur;Jhangola;SungerPur Shahdara;Sunger Pur Delhi;Tigi Pur;Fateh Pur Jat;Bakhtawar Pur;Bankauli;Kham Pur;Shah Pur Garhi;Rajpur Kalan;Iradat Nagar alias Naya Bans;Holambi Khurd;Holambi Kalan;Zind Pur;Hiranki;Mohd  Pur Ramzan Pur;Tehri Daulat Pur;Bodh Pur Bija Pur;Khera Kalan vilages
+2|DMC-           Burari;Jharoda Majra Burari;Bhalswa Jahangir Pur;Ibrahim Pur;Garhi Khasru;Mukhmel Pur;Qadi Pur;Nangli Poona;Sanjarpur;Salem Pur Majra Burari;Badar Pur Majra Burari;Jagat Pur ilaqa Shahdara;Jagat Pur ilaqa Delhi;Kamal Pur Majra Burari;Mukand Pur
+5|DMC-          E B;-    Libas Pur
+6|DMC-          EB       -
+7|Pehlad Pur Bangar;Begum Pur;Pooth Kalan;Pansali;Barwala   DMC-        Bawana;Nangal Thakran;Pooth Khurd;Darya Pur Kalan;Hareoli;Ochandi;Mungesh Pur;Katewara;Bazid Pur Thakran;Sultan Pur Dabas;Qutab Garh;Punjab Khor;Jat Khor;Salah Pur Majra;Budhan Pur;Chand Pur
+8|DMC-          Kanjhawala;Karala;Mohammad Pur Majri;Madan Pur Dabas;Lad Pur;Chatesar;Jonti;Garhi Rindhala;-   Gheora;Rani Khera;Rasool Pur;Saoda;Neel Wal
+9|Nithari;Mubarak Pur Dabas
+12|Puri DMC-            E B
+13|DMC-          E B       -;-    DMC-          E B
+16|-    DMC-
+18|-     DMC-
+23|Bagh   DMC-           E B;-    DMC-           E B   -
+24|-     DMC-           EB
+28|Nagar DMC-          E B;-     DMC-          E;B      -;-    DMC-
+31|DMC-;Raja Pur Khurd;Bakkar Wala;Tilang Pur Kotla;Shafi Pur Ranhola
+32|Nagar DMC-
+34|DMC-          Dindar Pur;Kharkhari Nahar;Kharkhari Jatmal;Khera Dabar;Goela Khurd;Qutab Pur;Taj Pur Khurd;Rewla Kham Pur;Pindwala Kalan;Darya Pur Khurd;Sher Pur Deri;Kharkhari Rond;Daulat Pur;Pindwala Khurd;Goman Hera;Jhuljhuli;Sarang Pur;Ghalib Pur;Raota;Kangan Heri;Raghu Pur;Badhosra;Nanak Heri;Jhatikra;Asalat Pur Khawad;Shikar Pur;Jain Pur
+35|Dichaon Kalan;Mitraon;Surakh Pur;Kair;Mundhela Khurd;Mundhela Kalan;Jaffar Pur Kalan;Surera;Ujwa;Samas Pur Khalsa;Baqar Garh;Isa Pur;Qazi Pur;Malik Pur zer-Najafgarh;Dhansa
+36|Kapas Hera
+37|DMC-          E B
+42|-    DMC-         E B       -
+44|Puram DMC-          E B;Moradabad Pahari
+46|DMC-        Sultan Pur;Asola;Bhati;Jona Pur;Gadai Pur;Aya Nagar;Mandi;Raj Pur Khurd;Satberi;Shahur Pur;Chandan Hola;Fateh Pur Beri;Dera;Chattar Pur
+50|-     DMC-
+51|DMC-         EB     -;-    DMC-         EB      -
+52|DMC-          EB       -
+53|DMC-          EB;-    Molar Band;Mithe Pur;Jait Pur;Tajpul
+54|DMC-         EB     -;-    DMC-          EB     -;-     Saidabad;Kotla Mahigiram;Aali
+61|-    DMC-          E B     -;-    DMC-          E B
+63|DMC-           E B
+66|Ziauddin Pur
+67|DMC-         E B;Babarpur
+68|Jiwan Pur alias Johri Pur;Ziauddin Pur;Gokal Pur
+69|-    DMC-        Mustafabad;Ziauddin Pur   DMC;Baqiabad EB   -
+70|Saba Pur Shahdara;Pur Delhi;Mir Pur Turk   Tukhmir Pur;Bihari Pur;Sher Pur

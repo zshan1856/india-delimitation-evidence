@@ -1,0 +1,60 @@
+1|-Nartiang       -Moodymmai;-Wahiajer;-Nartiang;-Rakabah;-Mynkrem;-Khanduli;-Nonglatem;- Moobakhon;-Namdong G S  Circles;Thadlaskein C D
+2|-Jowai       -Sohmynting;-Thadlaskein;-Ialong G S  Circles;Thadlaskein C D;Jowai
+3|-Raliang       -Raliang;-Shangpung;-Kyndongtuber;-Mynso;-Thadmuthlong;-Khliehrangnah G S  Circles;Laskein C D;-Nongbah;-Nongjngi G S  Circles;Thadlaskein C D
+4|-Mowkaiaw       -Mowkaiaw;-Laskein;-Iooksi;-Saphai;-Sahsniang;-Thadbamon;-Shilliang Myntang;-Barato;-Mukroh G S  Circles;Laskein C D
+5|-Lumshnong;-Umkiang;-Tong Seng;-Ratacherra;-Borghat;-Huroi;-Sutnga G S  Circles;Khliehriat C D
+6|-Khliehriat       -Khliehriat;-Wapung;-Mukhaialong;-Bataw;-Rymbai;-Musniang;-Byndihati;-Iapmala G S  Circles;Khliehriat C D
+7|-Amlarem      Amlarem C D;-Mustem G S
+8|-Mawhati       -Umsiang;-Umlaper;-Mawhati;-Raitong;-Mawlyngkhung;-Mawlasnai;-Tyrso G S  Circles;Umsning C D
+9|-Nongpoh       -Umling;-Nongpoh;-Marngar;-Mawlong;-Umsawnongbri;-Pahamrioh;-Umden;-Marmain G  S Circles;Umling C  D;Nongpoh
+10|-Jirang      Jirang C  D;-Nerbong;-Killing;-Pilangkata;-Byrnihat G S Circles;Umling C D
+11|-Umsning       -Umsning;-Zero Point;-Umsawlum;-Mawlyndep G S  Circles;Umsning C  D;-Mawtnum;-Umdihar;-Mawsyntai G S Circles;Umling C D;Nongpoh
+12|-Umroi        -Umiam;-Umroi;-Bhoilymbong;-Kyrdem G S  Circles
+13|-Mawryngkneng     -Nonghali;-Diengpasoh;-Lumdiengsai;-Mawsharoh;-Tynring;-Mawlynrei;-Puriang;-Mawryngkneng;-Pomlahier;-Sohryngkham G S  Circles;Mawryngkneng C D;-Mawdiangdiang;Mylliem C D
+14|Mylliem C D;Pynthorumkhrah;Nongmynsong
+15|-Mawlai       -Mawtawar;-Umthlong;Mylliem C D       Mawlai
+16|Shillong           to;Shillong;Mylliem C D
+17|Shillong           to;Shillong;Mylliem C D
+18|Shillong;Shillong;Mylliem C D
+19|Shillong          to;Shillong;Mylliem C D;Shillong Cantt
+20|-Pomlum;-Mylliem;- Mawkhar G S  Circles;Mylliem C D
+21|Nongrah;-Nongthymmai G  S  Circles
+22|-Nongkrem        -Umphyrnai;-Nongkrem;-Umphrup   G S  Circles;Mawryngkneng C D;-Laitkor;- Umsaw G S  Circles;Mylliem C D;Madanrting
+23|-Sohiong       -Kynroh;-Krang;-Rynli;-Lyngkhoi;-Weilyngkut;- Sohiong;-Mawkneng;-Mawlyngthoh;-Rangshken G S  Circles;Mawphlang C D;-Shilliangum G S;Mylliem C D
+24|-Mawphlang       -Pyndenlitha;-Nongspung;-Mawngap;-Mawreng;- Lyngiong;-Mawphlang G  S Circles;Mawphlang C D;-Mawkriah G S;Mylliem C D;Laitkroh;Mawbeh G  S  Circles;Khatar Shnong C  D;-Tyrsad G S;Mawsynram C D
+25|-Mawsynram         Mawsynram;Mawsynram;Phlangmawsyrpat;Lawbah;Thyllaw;Phlangwanbroi;Mawpen;Phutstein;Dangar;Peppara;Sonatola;Rongku;Hatmawdon;Sawsymper G S  Circles;Mawsynram C D
+26|-Shella       -Nongsteng;-Laitduh;-Mawsahew;-  Hqr  G  S   - Sohra;Nongthymmai;-Sohbar;- Mawsiangei;-Mawlong;-Ichamati;-Tyrna;-Laitkynsew;-Mustoh;-Bholaganj;-Shella G S  Circles;Shella Bholaganj C D;-Nongjri;-Umniuh G S  Circles;Pynursla C D
+27|-Pynursla       -Pomlum;-Lyngkyrdem;-Wahlyngkhat;-Pynursla;-Urksew;-Mawpran;-Mawlyndun;-Pyrnai;-Nongshken;-Nohwet;-Nongtyngur;-Pomshutia;-Mawriang G S  Circles;Pynursla C D
+28|Shella Bholaganj C D;Sohra;Laitlyngkot;Nongkynrih;Iew Mawlong;Mawjrong Mawkdok;Swer;Pyrda Kukon;Ladmawphlang;Kshaid;Khrang;Nongbah;Laitmawsiang;Sder;Sohra Rim G  S  Circles;Khatar Shnong C D
+29|-Mawkynrew      Mawkynrew C D;-Smit;-Umsaw G S  Circles
+30|-Mairang         Umpdem;Dongki - Ingding;Mawkarah;Nongkhlaw;Mawnai;Head Quarter;Mairang;Laitdom;Pyndengnongbri;Nongthliew G  S  Circles;Mairang C  D;Mairang  - -    N  Bynther;M  Bynther   U  Bynther
+31|-Mawthadraishan     -Kynshi;-Myriaw;-Nongjlak;-Pariong;-Mawkyllei;-Umkrem;-Nongsillong;-Lawbyrtun;-Nonkasen G S  Circles;Mawthadraishan C D;Kynrut;Mawkohmit;Wahrit;Nongum;Bynther G S  Circles;Mairang C D;Mairang  -   i e  N Bynther;M Bynther   U Bynther
+32|-Nongstoin         Nongstoin;Nongrangngoi;Mawthungkper;Mawkadiang;Byrki;Pyndengrei G  S  Circles;Nongstoin C  D;Nongstoin;-Tyllang;-Mawiaweet;-Laitkseh;-Marngor G S Circles;Mawthadraishan C D
+33|Jyrngam       Mawlieh;Rambrai;Mawdoh;Mawthir;Kyrshai G  S  Circles;Nongstoin C  D;Kyrdum;Langja;Aradonga;Malanggona;Langdongdai G  S  Circles;Mawshynrut C D;-Nongriat;-Mawlangsu G  S  Circles;Mawthadraishan C D
+34|-Mawshynrut         Riangdo;Seinduli;Porla;Nongjri;Umsohpieng;Umdang;Shallang;Nong Shlram;Riang;Riangmaw G S Circles;Mawshynrut C D;Wahlyngdoh;Umthli;Maweit G S  Circles;Nongstoin C D
+35|-Ranikor      Ranikor C D;Rangthong G  S;Mawkyrwat C D;Warsanlyngdoh G S;Nongstoin C D
+36|-Mawkyrwat         Mawkyrwat;Mawlangwir;Rangmaw;Jakrem;Photjaud;Mawbri;Pawphlang;Laitlawsnai;Nong Synrieh;Shngimawlein;Mawthawpdah;Rangblang;Mawsaw;Umdohlun G  S  Circles
+37|Kharkutta C D
+38|- Mongpangro;- Manikganj;- Damash;- Bangsi Apal G S  Circles;Resubelpara C D;Resubelpara
+39|- Mendudam;- Berubari;- Thapa Darenchi G S  Circles;Resubelpara C D;Raja Apal;Doba Apal G  S  Circles;Songsak C  D;Resubelpara  -
+40|-Achotchonggre;-Gosingpita;- Bakenang;- Gokulgre;-Sualmari G  S  Circles;Resubelpara C D;-Rari Gram Sevak;-Gabil;-Mendal G S  Circles;Songsak C D
+41|-Barikgiri;-Nengsat;-Sokadam;-Dobu;-Rongrong;-Napak;-Norek Nengsamgre;-Snal Dajreng;-Asil G S  Circles;Songsak C D;-Simseng Rongal;-Cheran G S Circles;Dambo-Rongjeng C  D;-Kalak;-Megagiri;-Ampanggiri;-Bawegiri G S  Circles;Samanda C D
+42|-Rongjeng       -Rongjeng;-Jambal;- Nongchram;-Darugiri;- Mansang;- Nongbak;-Ronga Agal;-Datang Agal;-Rongmil;-Baringgre Wadro;-Chikal Songma;-Rongchek Akong;-Dambo Mrok G S Circles;Dambo-Rongjeng C D
+43|Nagar         Samanda;Rongsak;Rongchek-Manda;Dinaminggiri Sevak;Rongreng Baiza;Bolkingriri;Rongongre;Rongbinggiri;Dawa-Gittinggiri;Dorengkigiri;Nengkra G  S  Circles;Samanda C D
+44|-Raksamgre         Photamati;Bondukmali;Naguapara;Hatogaon;Rengsingpara;Pedaldoba;Dobokjakolgre;Lower Kongrapara;Bollonggitok;Lower Watregre;Raksamgre;Jangrapara G  S  Circles;Tikrikila C D
+45|-Tikrikila        Odalguri;Tikrikilla;Nogorgaon G  S  Circles;Tikrikila C D;Paham G S;Selsella C D;Cheran Songma;Matramchigre;Debragre;Rongbok Kosakgre G S  Circles;Dadenggre C D
+46|-Phulbari        Phulbari G S;Selsella C D;Nalsa Mronggre;Rondupara;Janjallagre;Bikkonggre;Rongkongre G S  circles;Dadenggre C D
+47|-Rajabala       Wadagokgre;Darenggre;Balachanda;Bhaitbari  G  S  Circles;Selsella C D
+48|-Selsella         Damjonggre;Selsella   Headquarter;Wajadagre;Sasatgre;Marok;Rochonpara;Hallidayganj G  S  Circles;Selsella C D
+49|-Dadenggre         Dadenggre;Sadolpara;Romgre;Damal Asim;Magalpara;Aigre Apal   G  S  Circles;Dadenggre C D;Rongbakgre;Rombagre;Anogre;Rongdenggre;Baljek -Akal;Aguragre;Waram - Asim;Marakapara G S  Circles;Rongram C D
+50|Tura         Headquarter G S;Chandigre;Babadam;Galwanggre;Gongrongggre;Edenbari G S  Circles;Rongram C D;Tura
+51|-SouthTura           to;Tura;Rongram C D
+52|-Rangsakona         Mukdangra;Garobadha G  S  Circles;Selsella C D;Watregre;Rangsakona;Tangabari;Dengnakpara;Damalgre;Chisregre G  S  Circles;Betasing C D;Rongkhongre G  S;Rongram C D
+53|Kumli;Ampati;Demdema;Dalbotpara;Rongsanggre;Mahisbatanpara;Borkona;Monabari G  S  Circles;Betasing C D
+54|Majjerchor;Kalaichar;Nogorpara;Kodaldowa;Katuli;Tewaligre;Boldamgre G  S  Circles;Zikzak C D
+55|Gopinathkilla;Tarapara;Rongkaigre;Salmanpara;Santogre;Anangpara G  S  Circles;Zikzak C D;Halchati;Chongnapara;Jarangkona G S  Circles;Dalu C D
+56|-Gambegre     Gambegre C D;Gonchudaregre;Posenggagre;Sananggre;Kherapara;Rimrangpara G  S  Circles;Dalu C D
+57|Rengrampara;Thallanggre;Josipara;Chandapara;Sesengpara;Rengsipara G  S  Circles
+58|Nongal Bibra;Darang Boldak;Era - Aning;Rongdong;Siju;Emangre;Nengkhong;Rongchekgre;Karukol G  S  Circles;Baghmara C D
+59|-Chokpot      Chokpot C  D;Ruga;Dasing Bibra;Rangmai;Tenakgre;Attabengga G S  Circles;Gasuapara C D
+60|-Baghmara          Mindikgre;Gittinggre;Bajragre;Chambilgre;Nilwagre;Headquarter G  S  Circles;Baghmara C D;Baghmara;Gasupara;Sempara;Jatrkona;Dimapara;Kapasipara;Mekaadu;Tellekali;Rongchong;Ranmchengnga;Sibari G S  Circles;Gasuapara C D

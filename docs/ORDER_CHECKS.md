@@ -234,3 +234,17 @@ Not errors (the order itself splits the unit, or the unit system differs):
 - Balangir (Odisha): the order lists blocks (Balangir block to seat 68, Loisingha block to 66); the Census unit is the whole tahasil.
 - Rajahmundry Rural: city overlap, not a clear error.
 Still open: Tikrikilla block (Meghalaya, outline 61% in seat 40; the order's list for 44 and 45 uses village names), North Thingdawl (Mizoram).
+
+## Village-level checks: Meghalaya, Mizoram, Delhi (24 Dec)
+
+Same method as for Nagaland, Arunachal and Manipur (`core/build_order_villages.py`, `check_villages_by_name.py`, `check_village_distance.py`); lists and results in `states/<code>/order_villages_2008text.txt` and `village_name_check_orderpdf.csv`.
+
+| State | names matched | inside listed seat | within 5 km |
+|---|---|---|---|
+| Meghalaya | 243 | 68.3% | 86.0% |
+| Mizoram | 680 | 86.6% | 96.6% |
+| Delhi (villages and census towns) | 152 | 90.1% | 100% |
+
+- **North Thingdawl block (Mizoram):** resolved. Seats 4, 5 and 6 list its villages by name; 15 of 15, 6 of 7 and 18 of 18 matched names fall in the right seat. The earlier 85% concentration in seat 40 came from comparing at block level; at village level the outline follows the order.
+- **Tikrikilla block (Meghalaya):** unresolved, weak evidence. The order gives the block (by Gram Sevak circles) to seats 44 and 45 only, and lists none of it under seat 40, yet the outline puts 61% of its rural people in Bajengdoba (40). Only a few circle names match village names (seat 44: 4 of 8 land in seat 40, 3 in 44; seat 45: 2 of 6 in 45, 2 in Phulbari 46). Circle names are not village names, so no patch is made; the block is flagged for a ward/circle map.
+- **Delhi:** same result as the earlier check (89.7% then, 90.1% now, all misses within 5 km). Seats 54 and 68 have only three matched names each. The **ward lists** (MCD ward numbers, NDMC charges and election blocks of the 70 seats) cannot be checked: no ward polygons or ward populations for the 2007 MCD wards are in the repo, and Census 2011 carries no ward table for Delhi's urban areas. Needs a ward boundary file supplied by hand.
