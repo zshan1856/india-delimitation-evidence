@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to read the India delimitation evidence explorer</title>
+<style>
+:root{--ink:#1f2933;--muted:#5f6b76;--line:#d9dee3;--bg:#fafaf8;--accent:#1d4e89;--warnbg:#fff4d6}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:760px;margin:0 auto;padding:8px 18px 50px}
+h1{font-size:26px;margin:22px 0 6px} h2{font-size:20px;margin:28px 0 6px} h3{font-size:16px;margin:16px 0 2px}
+.banner{background:var(--warnbg);border:1px solid #ecd28a;border-radius:8px;padding:10px 14px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0} td,th{padding:6px 8px;border-bottom:1px solid #e3e6e9;text-align:left;vertical-align:top}
+a{color:var(--accent)} .note{color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<p><a href="index.html">&larr; Back to the explorer</a></p>
+<h1>How to read this explorer</h1>
+<div class="banner"><b>Unreviewed draft.</b> The figures are estimates made from public data. No outside expert has checked them. They show evidence to look at; they never say a map is, or is not, gerrymandered.</div>
+
+<h2>What it is</h2>
+<p>For each state it takes the 2011 Census (who lives where) and lays it over the Assembly seats in force today. Then it shows, seat by seat: how many people live there, how the seat is shaped, which communities (Scheduled Castes, Scheduled Tribes, religion, mother tongue) make it up, and how that changed when the seats were last redrawn in 2008. The same method is meant to be run on the new seats once they are published, so that people can compare.</p>
+<p>It is a non-commercial public project. Every dataset is credited in the <a href="https://github.com/zshan1856/india-delimitation-evidence/blob/main/CREDITS.md">credits</a>, and each number can be rebuilt from the code in the repository.</p>
+
+<h2>Three kinds of numbers</h2>
+<table>
+<tr><th>Tag</th><th>Meaning</th></tr>
+<tr><td><b>Counted</b></td><td>The Census gives it for whole villages or towns, and the seat contains the whole unit. Scheduled Caste and Scheduled Tribe numbers are mostly of this kind.</td></tr>
+<tr><td><b>Estimated</b></td><td>A unit is cut by a seat line, or the Census does not publish the figure that fine (religion and language are published for sub-districts and towns, not villages). We spread the unit over the seats by area, and show a range.</td></tr>
+<tr><td><b>Not available</b></td><td>Not in the Census 2011 (for example OBC and other castes), or not yet built (votes).</td></tr>
+</table>
+<p>The ranges are working numbers from tests described in the repository (<code>docs/RANGES.md</code>); they are not formal confidence intervals. City seats are the weakest: cities are spread over their seats using a 1-km population grid, not ward maps.</p>
+
+<h2>What the signals mean</h2>
+<p>Each seat can carry short signals: <b>SIZE</b> (30% or more away from the state's average seat), <b>SHAPE</b> (very indented), <b>NEIGHBOUR</b> (under half or over twice the size of the seats around it), <b>RESERVED_LOW</b> (a reserved seat whose Scheduled Caste or Tribe share is below the state median), <b>SPANS_DISTRICTS</b>. A signal is a reason to look, not proof of anything. Rivers, hills, district borders, reservation rules and growth since 2001 (the Commission used the 2001 Census) produce them without anyone intending it. The same tests, with the same wording, are run for every state and every party.</p>
+
+<h2>Reading the before-and-after panels</h2>
+<p><b>Dissimilarity</b> says how unevenly a group is spread over the seats: 0 means every seat has the state's mix, 1 means no seat is shared. Between the maps before and after 2008 it moved by a few thousandths in most states. We also build random maps of equal-size compact seats; the 2008 maps sit a few thousandths above those. That is small, and it can come from keeping blocks and tehsils whole. Both maps use the 2011 Census, so the fall in unequal seat sizes is not the Commission's own test, which used 2001.</p>
+
+<h2>What this cannot tell you</h2>
+<ul>
+<li>Intent. No score, no verdict.</li>
+<li>Who voted how. Votes are not part of this explorer yet.</li>
+<li>Caste groups other than Scheduled Castes and Tribes.</li>
+<li>Exact seat populations in cities, hill areas or where our outlines are rough (Manipur, Arunachal, parts of Jammu and Kashmir).</li>
+</ul>
+<p>The list of known gaps is in <a href="https://github.com/zshan1856/india-delimitation-evidence/blob/main/docs/LIMITATIONS_AND_BLOCKERS.md">the repository</a>.</p>
+
+<h2>Maps and borders</h2>
+<p>Seat outlines are redrawn from open datasets (DataMeet and others) and simplified. They are not an official map of India, and their depiction of India's external borders has not been checked against the official one. Do not use the maps to show borders.</p>
+
+<h2>Credits and licences</h2>
+<p>Census of India 2011 (Office of the Registrar General and Census Commissioner); village outlines from SHRUG (Development Data Lab); seat outlines from DataMeet, the Election Commission of India's orders, and several credited volunteers and researchers; electors from the Trivedi Centre for Political Data (Ashoka University) and the Election Commission's reports; the pre-2008 comparison uses a corrected map by Sandip Sukhtankar and Manasa Patnam (numbers only, outlines not redistributed). Code: PolyForm Noncommercial 1.0.0. Our data tables: CC BY-NC-SA 4.0. Inputs keep their own licences.</p>
+
+<h2>Corrections</h2>
+<p>If a number is wrong, a seat name is misspelled or a boundary looks off, open an issue at <a href="https://github.com/zshan1856/india-delimitation-evidence/issues">github.com/zshan1856/india-delimitation-evidence/issues</a> with the state, seat and what you saw. Corrections are published in the repository with the date.</p>
+<p class="note">To cite: India delimitation evidence (zshan1856), version and date as shown in the repository's CITATION file.</p>
+</main>
+</body>
+</html>

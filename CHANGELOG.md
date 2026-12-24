@@ -1,0 +1,11 @@
+# Changelog
+
+Releases are tagged by hand by the maintainer. Dates are 2026.
+
+## Unreleased (25 Dec)
+- Evaluation tool for any proposed seat map (`core/evaluate_new_map.py`, docs/NEW_MAP_TOOL.md).
+- Before and after the 2008 delimitation for 23 state groups; random equal-size comparison (docs/BEFORE_AFTER_2008.md, docs/NULL_MODEL_2008.md).
+- Measured error ranges replace placeholders (docs/RANGES.md), including Andhra Pradesh and Telangana.
+- Reproducible rebuild (`core/reproduce.sh --check`), inputs pinned by checksum.
+- Explorer: indicators, order-based extent score, Lok Sabha seats, electors, before/after panels, "How to read this page".
+- 30 states and union territories as unreviewed drafts.
